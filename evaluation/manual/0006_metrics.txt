@@ -1,0 +1,11 @@
+PAIR: 0006
+RATER: Aiden
+
+visual_fit (1-6): 5
+hireability (1-6): 5
+resume_fidelity (1-6): 6
+portfolio_fidelity (1-6): 2
+natural_language (1-6): 6
+factual_accuracy (1-6): 5
+
+NOTES: A polished dark-theme portfolio that covers the full resume in first-person paragraphs, but it barely overlaps with the real AI/blockchain-focused portfolio and adds a few small made-up details.
