@@ -1,0 +1,11 @@
+PAIR: 0003
+RATER: Alyssa
+
+visual_fit (1-6): 5
+hireability (1-6): 5
+resume_fidelity (1-6): 6 
+portfolio_fidelity (1-6): 4 
+natural_language (1-6): 6
+factual_accuracy (1-6): 6
+
+NOTES: Some aspects missing from portfolio, but they were also lacking from original resume. Overall, very good.
