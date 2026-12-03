@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jack Parsons - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #444;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            margin: 0 10px;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .project p {
+            margin-bottom: 0;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+            section {
+                margin: 10px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .project {
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .project:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Jack Parsons</h1>
+        <p>Computer Science Student</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I'm a highly motivated Computer Science student at the University of Alberta, passionate about building innovative and efficient software solutions.  I'm currently pursuing a BSc. Honors degree with a strong foundation in core computer science principles, including algorithms, data structures, and software engineering. I'm eager to apply my skills and contribute to challenging projects.</p>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <div>
+            <h3>Okta – Software Engineer Intern</h3>
+            <p>May 2023 - August 2023</p>
+            <ul>
+                <li>Co-led a significant code refactor project encompassing over 4,000 lines of code, successfully migrating over 1 million database entries seamlessly to users.</li>
+                <li>Built 2 complex internal RESTful endpoints in response to high user demand for a critical feature.</li>
+                <li>Collaborated with a cross-functional team of 10 engineers in an agile environment, ensuring seamless software delivery to users while maximizing the impact on user experience.</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Psystem – Fullstack Developer Intern</h3>
+            <p>May 2022 - August 2022</p>
+            <ul>
+                <li>Architected a 3-tier app platform for the company founder, delivering seamless performance and user experience.</li>
+                <li>Deployed and scaled MVP to 10 beta testers, gathering valuable feedback for iterative improvements.</li>
+                <li>Designed and developed a RESTful API using Node.js, Express, and Mongoose, ensuring efficient data transmission and seamless integration.</li>
+                <li>Constructed CI/CD pipeline with GitHub Actions, accelerating development time by 30% for rapid, error-free software delivery.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Get Your Groceries</h3>
+            <p>Designed a comprehensive Android app using Java and Android Studio, empowering users to effortlessly manage ingredients, recipes, meal plans, and shopping lists. Implemented various design patterns, including Singleton and Adapter patterns, to enhance the app’s functionality and maintain code efficiency. Worked with a team of 6 to plan, design, code, test, and pitch our app using Scrum Agile methodologies.</p>
+            <a href="https://github.com/CMPUT301F22T14/GetYourGroceries">GitHub</a>
+        </div>
+        <div class="project">
+            <h3>Health Fusion</h3>
+            <p>Mobile app geared for users managing medications, reducing cognitive overhead with a simple design. Competing against 250+ developers, the app was produced over 24 hours, with a team of 4, during HackED 2022.</p>
+            <a href="https://github.com/jackparsonss/health-fusion">GitHub</a>
+        </div>
+        <div class="project">
+            <h3>Flavour Flow</h3>
+            <p>Constructed a website for users to enter ingredients and generate recipes for $0. Product was fully manufactured in 36 hours, competing against over 1600 competitors during the Hack the North 2021 hackathon.</p>
+            <a href="https://github.com/jackparsonss/Flavour-Flow">GitHub</a>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Languages: Python, JavaScript/Typescript, C/C++, Golang, Java, MIPS Assembly, SQL, Matlab</li>
+            <li>Technologies: Git, Unix, Docker, Node.js, Next.js, React.js, React Native, Firebase, PostgreSQL, MongoDB</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:jparsons@ualberta.ca">jparsons@ualberta.ca</a></p>
+        <p>GitHub: <a href="https://github.com/jackparsonss">jackparsonss</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/jack-parsonss/">jack-parsonss</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Jack Parsons</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmanuel Maduakor - Frontend Developer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #444;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px 0;
+        }
+
+        section h2 {
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #fff;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            nav a {
+                display: block;
+                padding: 10px;
+            }
+        }
+
+        /* Animations */
+        .project {
+            transition: transform 0.3s ease;
+        }
+
+        .project:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Emmanuel Maduakor</h1>
+            <p>Frontend Developer</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Self-taught web developer with 2 years of hands-on expertise building interactive SPAs using React + TypeScript. Skilled in NextJS and passionate about collaborating in diverse, dynamic teams. Committed to continuous learning and delivering high-quality code to drive impactful results. Ready to contribute and excel in a stimulating environment.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills">
+                <ul>
+                    <li>Typescript</li>
+                    <li>React</li>
+                    <li>NextJS</li>
+                    <li>JavaScript</li>
+                    <li>Redux Tool-kit</li>
+                    <li>Tailwind CSS</li>
+                    <li>Framer Motion</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Personal Portfolio</h3>
+                <p>Developed using React, TypeScript, and minimalistic animations with Framer Motion. It presents my projects and skills, providing visitors with an engaging window into my work</p>
+            </div>
+            <div class="project">
+                <h3>DevJobs</h3>
+                <p>A responsive job search application built with React, featuring search filters and seamless page navigation using React Router. Developed as a challenge project from Frontend Mentor.io, it showcases my proficiency in React and demonstrates my ability to create user-friendly web experiences.</p>
+            </div>
+            <div class="project">
+                <h3>Wind-BnB</h3>
+                <p>Built a responsive web application for house hunting for short stays, allowing users to search and filter through a database of houses.</p>
+            </div>
+            <div class="project">
+                <h3>Space Tourism site</h3>
+                <p>I completed a frontendmentor.io challenge and built a space tourism site. I Implemented responsive design and efficient state management techniques. I was also able to gather stronger experience with tailwind css building this project.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <p><strong>Federal University Of Technology, Owerri</strong> - Geology, Nigeria</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:emma080355@gmail.com">emma080355@gmail.com</a></p>
+            <p>Phone: +2347069039202</p>
+            <p><a href="https://github.com/emmaGH1">GitHub</a> | <a href="https://www.linkedin.com/in/maduakor-emmanuel-5a141b245/">LinkedIn</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Emmanuel Maduakor</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple animation example (can be expanded)
+        const projects = document.querySelectorAll('.project');
+        projects.forEach(project => {
+            project.addEventListener('mouseover', () => {
+                project.style.transform = 'scale(1.05)';
+                project.style.transition = 'transform 0.3s ease';
+            });
+            project.addEventListener('mouseout', () => {
+                project.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+
+</body>
+</html>

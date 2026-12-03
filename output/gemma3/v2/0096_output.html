@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zayar Shein - Full-Stack Developer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #282828;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #64ffda;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #9cdcfe;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        .project {
+            border: 1px solid #444;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            background-color: #1e1e1e;
+        }
+
+        .project h3 {
+            font-size: 1.4em;
+            margin-bottom: 5px;
+            color: #64ffda;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .skill-list li {
+            background-color: #333;
+            color: #fff;
+            padding: 5px 10px;
+            margin-right: 5px;
+            margin-bottom: 5px;
+            border-radius: 4px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #282828;
+            border-radius: 8px;
+        }
+
+        a {
+            color: #64ffda;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+
+        /* Animation */
+        .container {
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Zayar Shein</h1>
+            <p>Full-Stack Developer</p>
+        </header>
+
+        <section>
+            <h2>Summary</h2>
+            <p>Full-Stack Developer with a strong foundation in Next.js, Typescript, React, and Python. Proven track record of building user-centric applications, including a SaaS platform for job tracking and Al-driven legal-tech solutions. Recently completed a high-impact internship at Temasek Polytechnic, delivering production-ready code and optimizing application architecture. Passionate about leveraging modern frameworks to solve real-world problems.</p>
+        </section>
+
+        <section>
+            <h2>Work Experience</h2>
+            <div>
+                <h3>Full-Stack Developer (Contract) - Temasek Polytechnic</h3>
+                <p>April 2026 - Present</p>
+                <ul>
+                    <li>Architected a privacy-first AI agent using OpenClaw and local Ollama models to automate legal onboarding for migrant workers, securing sensitive data by eliminating reliance on external cloud models.</li>
+                    <li>Engineered a dynamic, AI-driven interview interface that intelligently gathers necessary legal information directly from end-users, significantly reducing manual administrative workflows.</li>
+                    <li>Built an automated document generation pipeline that processes locally-inferred interview data to instantly compile and format legally accurate affidavits.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Full-Stack Developer Intern - Temasek Polytechnic</h3>
+                <p>Sept 2025 - March 2026</p>
+                <ul>
+                    <li>Engineered a full-stack legal-tech SaaS using Django and JavaScript, enabling law firms to efficiently retrieve, analyze, and summarize case laws.</li>
+                    <li>Developed a specialized "Legal Search" engine capable of indexing over 10,000 Singapore case laws, implementing custom relevance scoring and decision date sorting to significantly accelerate case retrieval workflows for legal professionals.</li>
+                    <li>Engineered an interactive RAG-powered Chatbot using the RAGFlow SDK, enabling users to perform natural language queries and receive real-time, context-aware summaries with direct citations to source documents.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Relevant Projects</h2>
+            <div class="project">
+                <h3>Flux - Job Application Tracking SaaS</h3>
+                <p>Engineered a full-stack SaaS platform using Next.js and Supabase, designing a centralized workflow that replaces manual spreadsheets and streamlines the application process for job seekers. Developed an interactive Kanban board interface, implementing drag-and-drop state management to allow users to visually track and organize the lifecycle of applications (from "Applied" to "Offer"). Implemented secure user authentication using Supabase Auth, creating protected routes and persistent sessions to ensure safe access to private job data.</p>
+            </div>
+            <div class="project">
+                <h3>Legal Onboarding Agent</h3>
+                <p>Developed an AI agent to automate legal onboarding for migrant workers, streamlining case management and helping pro bono clinics scale by eliminating language and administrative barriers. Engineered an Al-driven intake flow that dynamically adapts interview questions and translates native-language inputs into English in real-time, automatically generating structured case summaries and draft legal affidavits. Architected a secure, multi-tenant backend system that isolates user sessions by Telegram ID and automatically extracts and files uploaded evidence, saving lawyers hours of manual administrative intake time per case.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>Python</li>
+                <li>HTML5</li>
+                <li>CSS</li>
+                <li>React.js</li>
+                <li>Next.js</li>
+                <li>TailwindCSS</li>
+                <li>shadcn/ui</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>Django</li>
+                <li>Prisma</li>
+                <li>Supabase</li>
+                <li>Firebase</li>
+                <li>PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>MySQL</li>
+                <li>RAG</li>
+                <li>OpenClaw</li>
+                <li>OpenRouter</li>
+                <li>Docker</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Postman</li>
+                <li>Ollama</li>
+                <li>AWS</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div>
+                <h3>Diploma in Information Technology - Temasek Polytechnic</h3>
+                <p>Apr 2023 - March 2026</p>
+                <p>CGPA: 3.75/4.0 | Diploma with Merit</p>
+                <p>Director's List (Year 1 & 2) - Ranked in top 10% of the cohort.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Zayar Shein. All rights reserved.</p>
+            <p><a href="https://www.linkedin.com/in/zayar-shein-980bb6286/">LinkedIn</a> | <a href="https://github.com/Sxein">GitHub</a> | <a href="mailto:zayarshein.mmdev@gmail.com">Email</a></p>
+        </footer>
+    </div>
+</body>
+</html>

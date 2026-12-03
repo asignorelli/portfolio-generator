@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankit Raj - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1e1e1e;
+            color: #f0f0f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #282828;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            color: #007bff;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #333;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #222;
+        }
+
+        .project h3 {
+            margin-top: 0;
+            color: #00a86b;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #333;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #282828;
+            padding: 10px;
+            text-align: center;
+        }
+
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .container {
+                padding: 10px;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Ankit Raj</h1>
+        <p>Full Stack Engineer | Passionate about building scalable web applications and AI-powered solutions.</p>
+    </header>
+
+    <section id="about" class="fade-in">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I'm a Computer Science student at IIIT Jabalpur, specializing in full-stack development. I enjoy building scalable web applications and integrating AI solutions. I'm currently interning at NeuralPort Inc, where I'm focused on building analytics dashboards for VR cognitive fatigue platforms.</p>
+        </div>
+    </section>
+
+    <section id="experience" class="fade-in">
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>NeuralPort Inc - Full Stack Engineer Intern</h3>
+            <p><em>January 2026 – Present</em></p>
+            <ul>
+                <li>Architected analytics dashboards for ZEN EYE Pro, serving 200+ users with 1,800+ recorded sessions.</li>
+                <li>Engineered fatigue-metric visualizations in Vue.js/TypeScript, reducing data review time by approximately 40%.</li>
+                <li>Developed 5+ REST APIs using Play Framework (Scala) and PostgreSQL, processing 10K+ data points per session and cutting query downtime by 50%.</li>
+                <li>Improved system reliability across data pipelines with VR engineers and data scientists, eliminating data-loss incidents.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects" class="fade-in">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>PawGle – Pet Recognition Platform</h3>
+                <p>Engineered and deployed a scalable pet image recognition platform using Azure and Cloudflare, serving 100+ users. Implemented ArcFace-based facial recognition with 87%+ accuracy.</p>
+                <a href="https://github.com/WhoamiI00/PawGleFrontend">GitHub</a>
+            </div>
+            <div class="project">
+                <h3>NeoCast – Video Platform</h3>
+                <p>Designed a full-stack screen recording and video-sharing platform supporting 100+ concurrent users. Integrated AI-powered transcript generation, boosting keyword searchability by 40%.</p>
+                <a href="https://github.com/WhoamiI00/NeoChat">GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+        <div class="container">
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>Python</li>
+                <li>Java</li>
+                <li>C++</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>Scala</li>
+                <li>React.js</li>
+                <li>Vue.js</li>
+                <li>Node.js</li>
+                <li>PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>Cloud (Google, Azure)</li>
+                <li>AI/ML</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="certifications" class="fade-in">
+        <div class="container">
+            <h2>Certifications</h2>
+            <ul>
+                <li>Google Cloud Skills Boost Specialist</li>
+                <li>NVIDIA Deep Learning Institute (DLI) - Building LLM Applications with Prompt Engineering</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Ankit Raj. All rights reserved.</p>
+            <p><a href="mailto:ankit098.com123@gmail.com">Email</a> | <a href="https://www.linkedin.com/in/ankit-raj-8043a32ba">LinkedIn</a> | <a href="https://github.com/WhoamiI00">GitHub</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

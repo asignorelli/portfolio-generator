@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fernando Morenilla Rivero - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #f0f0f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #282828;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            color: #007bff;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #333;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+            color: #007bff;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #333;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #282828;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .container {
+                padding: 10px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .code-highlight {
+            background-color: #282828;
+            padding: 5px;
+            border-radius: 5px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fernando Morenilla Rivero</h1>
+        <p>Software Developer</p>
+    </header>
+
+    <section id="about" class="fade-in">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>A Software Developer with a solid background in the full development cycle, from designing robust architectures and integrating Generative Artificial Intelligence solutions to designing and implementing visual interfaces. Specialized in the Python (FastAPI, Django), Node.js, React and TypeScript ecosystem.</p>
+        </div>
+    </section>
+
+    <section id="experience" class="fade-in">
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>Agencia Tributaria AEAT (Axpe Consulting)</h3>
+            <p><strong>BackEnd Engineer</strong> - Madrid, España (Junio 2026 – Present)</p>
+            <ul>
+                <li>Designed and developed robust microservices in Python using FastAPI, specializing in the integration of Artificial Intelligence (AI) and Large Language Models (LLMs) in internal tools.</li>
+                <li>Project for the AEAT (Tax Agency) ensuring fault tolerance, high availability and scalability in the processing of public sector data.</li>
+            </ul>
+
+            <h3>Telefónica</h3>
+            <p><strong>FrontEnd Engineer</strong> - Madrid, España (Junio 2025 – Junio 2026)</p>
+            <ul>
+                <li>Designed and implemented End-to-End interfaces using React, with complex state management, real-time conversation flows and integration with Elasticsearch for incident resolution.</li>
+                <li>Participation and knowledge of the complete backend flow using Python and FastAPI to support corporate generative artificial intelligence tools using LangChain.</li>
+            </ul>
+
+            <h3>Sooda</h3>
+            <p><strong>FullStack Developer</strong> - Murcia, España (Enero 2023 – Enero 2025)</p>
+            <ul>
+                <li>Designed and implemented APIs and scalable services using mostly Python, FastAPI and Django, managing relational databases and ensuring data model integrity.</li>
+                <li>End-to-End management, from requirements gathering to deployment and post-launch support.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+        <div class="container">
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>TypeScript</li>
+                <li>React</li>
+                <li>Tailwind</li>
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>Django</li>
+                <li>C</li>
+                <li>Node.js</li>
+                <li>PostgreSQL</li>
+                <li>AWS</li>
+                <li>Git</li>
+                <li>Github</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects" class="fade-in">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>ICE E-Shop</h3>
+                <p>Architected and developed the complete backend for a fully containerized E-Shop Application. Designed a secure RESTful API featuring JWT authentication, relational database mapping via Hibernate, integrated Swagger UI documentation, and connected a modern React frontend.</p>
+                <p class="code-highlight">Technologies: Java, Spring Boot, Docker, JWT, React</p>
+            </div>
+            <div class="project">
+                <h3>DiveScore</h3>
+                <p>A native Android application utilizing modern development practices (Retrofit API) to search, browse, and display real-time movie data. Built entirely with Kotlin and Jetpack Compose, handling asynchronous network requests using the free OMDb API.</p>
+                <p class="code-highlight">Technologies: Kotlin, Jetpack Compose, Retrofit</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="fade-in">
+        <div class="container">
+            <h2>Education</h2>
+            <h3>Universidad Internacional de la Rioja (UNIR)</h3>
+            <p>Bootcamp en Tecnología Aplicada a las Organizaciones del Futuro - Especialización en Desarrollo Frontend (2025 - 2026)</p>
+            <h3>Universidad Católica San Antonio de Murcia (UCAM)</h3>
+            <p>Grado en Comunicación Audiovisual (2017 - 2021)</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Fernando Morenilla Rivero</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for smooth scrolling (optional)
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href^="#"]');
+
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetElement = document.getElementById(targetId);
+
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 50,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

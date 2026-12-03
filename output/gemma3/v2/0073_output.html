@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ouadia El-Ouardy - Full Stack Developer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #222;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin-top: 30px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        .project {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+            background-color: #fff;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+            font-size: 1.4em;
+        }
+
+        .project p {
+            margin-bottom: 0;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .skill {
+            background-color: #4CAF50;
+            color: white;
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 3px;
+        }
+
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            .skills {
+                flex-direction: column;
+            }
+
+            .skill {
+                margin: 5px 0;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .project {
+            transform: translateY(20px);
+            opacity: 0;
+            transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+        }
+
+        .project.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ouadia El-Ouardy</h1>
+            <p>Full Stack Developer</p>
+        </header>
+
+        <section>
+            <h2>About Me</h2>
+            <p>A passionate Full Stack Developer specializing in building and deploying web applications. Experienced in a variety of technologies including React, Python, and cloud platforms like AWS and Azure. Dedicated to creating efficient, scalable, and user-friendly solutions.</p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <div>
+                <h3>Fleet, AI Training Task Designer</h3>
+                <p><em>Remote, Contract (2026.06 – Present)</em></p>
+                <ul>
+                    <li>Design hands-on tasks in virtual environments to train AI models.</li>
+                    <li>Create realistic scenarios to test and improve AI decision-making.</li>
+                    <li>Build structured test cases to guide AI models.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>AtlasLingua, Founder & Full-Stack Web Developer</h3>
+                <p><em>2024.06 – Present</em></p>
+                <ul>
+                    <li>Built and launched a production translation platform with 100–200 daily visitors.</li>
+                    <li>Owned the entire system: frontend (React, Tailwind), backend (Python), database (MySQL), and deployment.</li>
+                    <li>Deployed and maintained the application on DigitalOcean with 100% uptime.</li>
+                    <li>Integrated third-party services (Anthropic, SendGrid, Algolia).</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Super Office KSA, Full-Stack Developer</h3>
+                <p><em>Riyadh, Saudi Arabia, Full-time (2022.12 – 2023.03)</em></p>
+                <ul>
+                    <li>Delivered production features for a real estate admin dashboard.</li>
+                    <li>Translated Figma designs into functional views and backend logic.</li>
+                    <li>Implemented PHP/Laravel workflows for property listings and bookings.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project visible">
+                <h3>AtlasLingua</h3>
+                <p>A real-world translation platform for English and Moroccan Darija.</p>
+            </div>
+            <div class="project visible">
+                <h3>Maghreb Secours Management System</h3>
+                <p>A custom charity management system built for Maghreb Secours.</p>
+            </div>
+            <div class="project visible">
+                <h3>TintAI</h3>
+                <p>A personal productivity tool for managing CSS color variables.</p>
+            </div>
+            <div class="project visible">
+                <h3>Wordleful</h3>
+                <p>A production-ready word game inspired by NYT Wordle.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill">Python</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">TypeScript</div>
+                <div class="skill">SQL</div>
+                <div class="skill">PHP</div>
+                <div class="skill">C#</div>
+                <div class="skill">React.js</div>
+                <div class="skill">Tailwind CSS</div>
+                <div class="skill">Flask</div>
+                <div class="skill">Next.js</div>
+                <div class="skill">Redux</div>
+                <div class="skill">Laravel</div>
+                <div class="skill">WordPress</div>
+                <div class="skill">Git</div>
+                <div class="skill">MySQL</div>
+                <div class="skill">Firestore</div>
+                <div class="skill">SQLite</div>
+                <div class="skill">AWS</div>
+                <div class="skill">Azure</div>
+                <div class="skill">Docker</div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Ouadia El-Ouardy. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        const projects = document.querySelectorAll('.project');
+        projects.forEach((project, index) => {
+            setTimeout(() => {
+                project.classList.add('visible');
+            }, index * 200); // Stagger the animation
+        });
+    </script>
+</body>
+</html>

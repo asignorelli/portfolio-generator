@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahdi Hasan - AI Evaluation & Benchmarking</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            background: #34495e;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background: #4a5f77;
+        }
+
+        section {
+            padding: 20px 0;
+            background: #fff;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+        }
+
+        .project img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 10px;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            header h1 {
+                font-size: 2em;
+            }
+
+            nav a {
+                display: block;
+                padding: 10px;
+                text-align: center;
+            }
+        }
+
+        /* Animations */
+        .container {
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .container:hover {
+            transform: scale(1.02);
+        }
+
+        .project {
+            opacity: 0.8;
+            transition: opacity 0.3s ease-in-out;
+        }
+
+        .project:hover {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Mahdi Hasan</h1>
+            <p>AI Training & Evaluation Specialist</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I'm an AI evaluation contractor with a passion for ensuring the quality and reliability of AI systems.  I've approved over 280 benchmark tasks for platforms like AfterQuery and Snorkel AI, and contribute to coding-agent evaluation at Micro1.  As a Computer Science and Engineering graduate from BRAC University, I'm also a co-author of a preprint exploring lie detection in LLMs.</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>AfterQuery Experts - Contract Engineer, AI Evaluation (2025 – Present)</h3>
+            <p>Developed and approved 130+ SWE-bench-style tasks, focusing on real-world bugs in my own TypeScript/JavaScript and Python repositories.  I ensured each task included fail-to-pass tests, a reference fix, and a pinned Docker image, hardening them against common shortcutting techniques.</p>
+
+            <h3>Micro1 - Coding Agent Evaluator (2026 – Present)</h3>
+            <p>I evaluate coding-agent workflows from leading AI labs, providing in-depth reviews of the complex code changes they generate.</p>
+
+            <h3>Snorkel AI - Benchmark Task Author (2025 – 2026)</h3>
+            <p>Created 30+ Terminal-Bench 2.0 tasks, complete with Docker/Linux environments, realistic failures, and automated grading. I also graded a frontier lab's code-review model on real GitHub PRs, providing rationales for use in RLHF data.</p>
+
+            <h3>Outlier - Training Specialist (Sep 2024 – Sep 2025)</h3>
+            <p>Ranked, rewrote, and critiqued model responses across RLHF projects, focusing on React, JavaScript, and API tasks. I also audited assistant extension calls for accuracy and grounding.</p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception in LLMs</h3>
+                <p>Undergraduate thesis exploring lie detection in LLMs.  I ran the experiments, analysis, and wrote the paper, achieving 0.916 AUROC with a single label-free direction.</p>
+            </div>
+            <div class="project">
+                <h3>Leitmotif</h3>
+                <p>A music tagging and search system using a graph neural network over song structure and BERT over captions.  I identified and reported label leakage, resulting in a more honest performance evaluation.</p>
+            </div>
+            <div class="project">
+                <h3>500 Beginner Python Projects</h3>
+                <p>An open-source project utilizing GitHub Actions to validate, security-scan, and auto-merge contributor PRs.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <ul>
+                <li><b>Evaluation:</b> Benchmark task design, Test harnesses, Difficulty tuning, RLHF ranking, PR review, Tool-use audits</li>
+                <li><b>Code:</b> Python, TypeScript / JavaScript, Bash, C, C++, SQL</li>
+                <li><b>Systems:</b> Linux, Docker, Git, GitHub Actions, pytest, Harbor</li>
+                <li><b>ML:</b> PyTorch, PyTorch Geometric, Hugging Face Transformers, nnsight, scikit-learn, pandas</li>
+                <li><b>Languages:</b> Bengali (native), English (fluent)</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <h3>BRAC University - BSc in Computer Science and Engineering (2022 – 2026)</h3>
+            <p>Coursework included Neural Networks, Artificial Intelligence, Algorithms, Operating Systems, and more.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>business.mahdi.hasan@gmail.com</p>
+            <p><a href="https://www.linkedin.com/in/mahdi-meem">LinkedIn</a> | <a href="https://github.com/404mahdi">GitHub</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Mahdi Hasan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for smooth scrolling (optional)
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('nav a');
+
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.hash.substring(1);
+                    const targetElement = document.getElementById(targetId);
+
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 50,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

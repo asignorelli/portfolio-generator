@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waleed Ahmed - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #282828;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #007bff;
+        }
+
+        section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: #1e1e1e;
+            border-radius: 5px;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            color: #007bff;
+        }
+
+        ul, ol {
+            list-style: disc;
+            padding-left: 20px;
+        }
+
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .project {
+            border: 1px solid #333;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            font-size: 1.4em;
+            margin-bottom: 5px;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .skill-item {
+            background-color: #333;
+            color: #fff;
+            padding: 5px 10px;
+            margin-right: 5px;
+            margin-bottom: 5px;
+            border-radius: 3px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #282828;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Waleed Ahmed</h1>
+            <p>Software Engineer</p>
+        </header>
+
+        <section>
+            <h2>About Me</h2>
+            <p>A passionate Software Engineer with a strong foundation in full-stack development, specializing in JavaScript, React, Node.js, and cloud technologies.  I'm proficient in building scalable web applications and integrating AI solutions.  I'm eager to contribute to innovative projects and continuously expand my skillset.</p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <h3>Assistant Software Engineer - Cubix</h3>
+            <p>Jul 2025 – Oct 2026</p>
+            <ul>
+                <li>Full-stack developer using Next.js, React, Node.js, and MongoDB on CRM, support, and B2B products.</li>
+                <li>Maintained a chat agent panel, bug fixes, and Twilio outbound calling and appointment modules.</li>
+                <li>Integrated senior-built APIs into the Next.js CRM v2, delivering fully functional modules.</li>
+                <li>Built an OpenAI-powered RAG chatbot that answers from a custom knowledge base.</li>
+                <li>Used Claude Code multi-agent workflows with unit tests for fast, reliable delivery.</li>
+                <li>Built B2B company ranking sites (Next.js, Node.js, MongoDB) with a functional admin panel.</li>
+                <li>Wrote scraping scripts and a hybrid AI and manual data sanitization process for clean datasets.</li>
+                <li>Supported senior developers and worked with backend and QA teams in an agile setting.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>CaRent – Full-Stack MERN Car Rental Website</h3>
+                <p>Developed a secure full-stack car rental platform enabling users to rent or lend vehicles. Designed responsive UI/UX components and built custom REST APIs.</p>
+            </div>
+            <div class="project">
+                <h3>ClinicOS – Clinic Management SaaS</h3>
+                <p>Built the frontend of a clinic management SaaS using AI-assisted development. Designed UI for patient records, appointment scheduling, a live front desk queue board, reminders, and role-based access.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skill-list">
+                <div class="skill-item">JavaScript (ES6+)</div>
+                <div class="skill-item">TypeScript</div>
+                <div class="skill-item">C++</div>
+                <div class="skill-item">SQL</div>
+                <div class="skill-item">React</div>
+                <div class="skill-item">Next.js</div>
+                <div class="skill-item">Nuxt.js</div>
+                <div class="skill-item">Tailwind CSS</div>
+                <div class="skill-item">Node.js</div>
+                <div class="skill-item">Express</div>
+                <div class="skill-item">NestJS</div>
+                <div class="skill-item">MongoDB</div>
+                <div class="skill-item">PostgreSQL</div>
+                <div class="skill-item">MySQL</div>
+                <div class="skill-item">AWS (EC2, S3, Lambda, RDS)</div>
+                <div class="skill-item">Docker</div>
+                <div class="skill-item">GitHub Actions</div>
+                <div class="skill-item">CI/CD</div>
+                <div class="skill-item">OpenAI</div>
+                <div class="skill-item">Ollama</div>
+                <div class="skill-item">RAG</div>
+                <div class="skill-item">n8n</div>
+                <div class="skill-item">Puppeteer</div>
+                <div class="skill-item">Cheerio</div>
+                <div class="skill-item">Web Scraping</div>
+                <div class="skill-item">Claude Code</div>
+                <div class="skill-item">Cursor</div>
+                <div class="skill-item">Git</div>
+                <div class="skill-item">Postman</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Certifications</h2>
+            <ul>
+                <li>Scrum Foundation Professional Certification (SFPC)</li>
+                <li>Foundation of User Experience (UX) Design – Google</li>
+                <li>Linux Essentials – Cisco Networking Academy</li>
+                <li>Python Programming – Microsoft Learn Student Community (MAJU)</li>
+                <li>Introduction to MERN Stack – Coursera</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Waleed Ahmed. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

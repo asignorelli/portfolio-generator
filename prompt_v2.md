@@ -10,7 +10,6 @@ look right without them.
 - The site should be responsive and work on desktop and mobile.
 - Respond with only the complete HTML file, from <!DOCTYPE html> to </html>.
 -Use animations relevant to the person's field of work.
--Make the output file a downloadable HTML file
 Content:
 - Include their experience, projects, education, skills, and any other sections present in the resume
 (certifications, awards, etc.).

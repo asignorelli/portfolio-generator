@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuvin Raja - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #444;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px 0;
+            background: #fff;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .project {
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .project:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Yuvin Raja</h1>
+            <p>Software Engineer | AI Enthusiast</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I'm a highly motivated Computer Science and Engineering student at Vellore Institute of Technology, with a strong passion for building innovative and impactful software solutions. I'm eager to apply my skills in full-stack development and AI to create cutting-edge applications.</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>Web Development Intern - Voltaero Technologies Pvt. Ltd.</h3>
+            <p>June 2025 – August 2025 | Vellore, Tamil Nadu</p>
+            <ul>
+                <li>Launched a company website to showcase drone innovations and robotics, enhancing visibility among stakeholders.</li>
+                <li>Developed a responsive UI with dynamic routing and real-time updates using Next.js (App Router) and Tailwind.</li>
+                <li>Integrated Sanity CMS, enabling non-technical staff to update blogs and team pages without developer intervention.</li>
+                <li>Configured Resend API for contact forms, streamlining real-time communication with investors and collaborators.</li>
+            </ul>
+
+            <h3>AI Chatbot Intern - Fundle AI</h3>
+            <p>May 2025 – July 2025 | New Delhi, Delhi</p>
+            <ul>
+                <li>Engineered core chatbot features on WhatsApp to redeem loyalty points, improving user engagement for 3+ malls.</li>
+                <li>Boosted scalability and maintainability by rewriting the webhook backend from PHP to Python, reducing latency.</li>
+                <li>Reduced cloud OCR costs by 60% by integrating Oracle Document Understanding in place of Google Document AI.</li>
+                <li>Collaborated with product team to customize chatbot logic for 5+ malls, aligning reward rules with loyalty programs.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>InvoiceGST W</h3>
+                <p>Built a GST-compliant invoicing platform used by early-stage startups to generate, manage, and export invoices.</p>
+                <ul>
+                    <li>Created REST APIs (auth, invoice CRUD, analytics) using Express.js, JWT, and Prisma, handling 1K+ records.</li>
+                    <li>Developed adaptive forms with conditional rendering based on invoice type and tax rules, reducing errors by 25%.</li>
+                </ul>
+            </div>
+
+            <div class="project">
+                <h3>Forged Image Detector W</h3>
+                <p>Trained a custom CNN on the 5K-image CASIA2 dataset to detect image forgeries, achieving 93.6% test accuracy.</p>
+                <ul>
+                    <li>Applied ELA preprocessing to boost sensitivity to forged regions, improving precision by 6% over baseline.</li>
+                    <li>Built a modular DL pipeline that reduced preprocessing time by 40% through augmentation and denoising.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>Java</li>
+                <li>C++</li>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>Next.js</li>
+                <li>React.js</li>
+                <li>PostgreSQL</li>
+                <li>Prisma</li>
+                <li>Git</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <p>Vellore Institute of Technology</p>
+            <p>Bachelor of Technology in Computer Science and Engineering</p>
+            <p>Sep 2022 – Present | Cumulative GPA: 9.3/10</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:yuvinraja@outlook.com">yuvinraja@outlook.com</a></p>
+            <p><a href="https://www.linkedin.com/in/yuvinraja">LinkedIn</a> | <a href="https://www.github.com/yuvinraja">GitHub</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Yuvin Raja</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for smooth scrolling (optional)
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('nav a');
+
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.hash.substring(1);
+                    const targetElement = document.getElementById(targetId);
+
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 50,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

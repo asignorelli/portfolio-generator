@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cade Kynaston - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .project p {
+            margin-bottom: 0;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            display: inline-block;
+            margin-right: 10px;
+            background-color: #eee;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #fff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .container {
+            animation: fadeIn 1s ease-in;
+        }
+
+        .project {
+            transition: transform 0.3s ease;
+        }
+
+        .project:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Cade Kynaston</h1>
+        <p>Software Engineer</p>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>About Me</h2>
+            <p>Self driven computer science graduate with multiple years of experience seeking to apply my knowledge as a software engineer.</p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <h3>ClearLink | Software Engineer / Front-End Developer</h3>
+            <p>Jan 2018 – Current | Salt Lake City, UT</p>
+            <ul>
+                <li>Received a promotion to Software Engineer.</li>
+                <li>Worked on a CMS using Gatsby + Contentful.</li>
+                <li>Created branded marketing websites using PHP, Handlebars, SCSS, etc.</li>
+                <li>Mentored other developers.</li>
+            </ul>
+
+            <h3>CallDrip | Software Engineer</h3>
+            <p>July 2017 - Jan 2018 | Farmington, UT</p>
+            <p>Worked on a lead generation web application using PHP, Javascript, MySQL, git, Bootstrap and Google Cloud Platform.</p>
+
+            <h3>Hill Air Force Base | Software Engineering Intern</h3>
+            <p>May 2016 - July 2017 | Layton, UT</p>
+            <ul>
+                <li>System design for the f-16 fighter jet.</li>
+                <li>Performed system data analysis with self written software.</li>
+                <li>Maintained a secret security clearance.</li>
+            </ul>
+
+            <h3>Weber State University | Software Development Intern</h3>
+            <p>Dec 2015 – May 2016 | Ogden, UT</p>
+            <ul>
+                <li>Full stack developer working on Weber State’s test taking software.</li>
+                <li>Provided end user support.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Vuer</h3>
+                <p>I wanted to learn Vue so I created a GitHub profile viewing app using Vue, Charts.js, Bulma, and Zeit. <a href="https://vuer.now.sh/">https://vuer.now.sh/</a></p>
+            </div>
+
+            <div class="project">
+                <h3>Dynamic Numbers</h3>
+                <p>Created a script to dynamically swap phone numbers on partner websites for precise tracking of each visitor to the site using vanilla JavaScript and PHP.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills">
+                <ul>
+                    <li>JavaScript</li>
+                    <li>SQL</li>
+                    <li>PHP</li>
+                    <li>HTML5</li>
+                    <li>CSS</li>
+                    <li>C#</li>
+                    <li>Swift</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>GraphQL</li>
+                    <li>React</li>
+                    <li>Vue</li>
+                    <li>Gatsby</li>
+                    <li>jQuery</li>
+                    <li>Handlebars</li>
+                    <li>Pug</li>
+                    <li>Git</li>
+                    <li>Contentful</li>
+                    <li>Netlify</li>
+                    <li>SCSS</li>
+                    <li>NetlifyCMS</li>
+                    <li>GitHub</li>
+                    <li>VS Code</li>
+                    <li>Gulp</li>
+                    <li>Sketch</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Volunteer Experience</h2>
+            <h3>Eagle Scout Project | Children’s Justice Center</h3>
+            <p>March 2011 | Ogden, UT</p>
+            <ul>
+                <li>Gathered donations from local businesses.</li>
+                <li>Cleaned the yard and refurbished the property.</li>
+            </ul>
+
+            <h3>Environmental Ambassador | Weber State University</h3>
+            <p>August 2016 | Ogden, UT</p>
+            <ul>
+                <li>Planted trees and cleaned the property at the Ogden Nature Center.</li>
+                <li>Participated in planning meetings about ways to improve our community and promoted environmentally friendly practices.</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Cade Kynaston. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

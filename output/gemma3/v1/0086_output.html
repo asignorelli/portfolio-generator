@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash Palav - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #eee;
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            list-style: disc;
+            padding-left: 20px;
+        }
+
+        .project {
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: #fff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Yash Palav</h1>
+        <p>Full Stack Developer</p>
+    </header>
+
+    <div class="container">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I'm a passionate and driven developer with a Diploma in Information Technology from Government Polytechnic Mumbai, where I achieved a score of 91.52%. I've gained experience through internships at Talent Corner HR Services and NullClass Edtech, contributing to projects like Sarthi360, a CRM and HR platform, and developing interactive web interfaces. I enjoy building innovative solutions and am proficient in technologies like React, Node.js, and MySQL.</p>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <div>
+                <h3>Talent Corner HR Services Pvt. Ltd</h3>
+                <p><strong>Full Stack Developer – Intern</strong> (June 2025 - Present)</p>
+                <ul>
+                    <li>Developed Sarthi360, a CRM and HR platform with a multi-tenant architecture.</li>
+                    <li>Integrated over six job portals, incorporating payment tracking and analytics.</li>
+                    <li>Designed and optimized a MySQL database with more than 20 tables, focusing on migrations, constraints, and query optimization.</li>
+                    <li>Created reusable React dashboards with Chart.js, ExcelJS & jsPDF for comprehensive reporting.</li>
+                    <li>Implemented over 50 REST API endpoints with JWT authentication and robust error handling.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>NullClass Edtech Pvt. Ltd</h3>
+                <p><strong>Front-End Developer – Intern</strong> (Jan 2025 – Jun 2025)</p>
+                <ul>
+                    <li>Developed and enhanced responsive, user-friendly web interfaces for interactive projects.</li>
+                    <li>Implemented dynamic features, including portfolio tracking, sentiment analysis, and trading simulations, to improve functionality and user experience.</li>
+                    <li>Designed an Analytics Dashboard featuring moving averages, RSI, and volatility metrics.</li>
+                    <li>Built a simulated Algorithmic Trading Bot to automate “buy low, sell high” strategies.</li>
+                    <li>Added User Login & Data Persistence with Firebase for secure access and saved preferences.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Code Editor</h3>
+                <p>A full-fledged code editor built with HTML, CSS, Tailwind CSS, and React, integrating the Monaco Editor for an IDE-like experience. Supports multiple programming languages like Java, C, Python, and JavaScript, with syntax highlighting and real-time code execution.</p>
+            </div>
+            <div class="project">
+                <h3>Notes Manager</h3>
+                <p>A full-stack notes application built with Next.js, React 19, and TypeScript. Features secure user authentication with JWT tokens and bcrypt, full CRUD operations for notes via a RESTful API, and a MySQL backend for data persistence.  The application has a clean, responsive UI.</p>
+            </div>
+            <div class="project">
+                <h3>TradePro</h3>
+                <p>A stock trading simulation platform developed with React, Node.js, and MongoDB.  It features real-time portfolio tracking, trade history, and performance analytics, with intuitive dashboards and chart-based insights to help users practice trading and analyze market trends.</p>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div>
+                <h3>Government Polytechnic Mumbai</h3>
+                <p>Diploma in Information Technology | 91.52% (May 2025)</p>
+            </div>
+            <div>
+                <h3>IES New English School, Mumbai , Maharashtra</h3>
+                <p>Secondary School Certificate (SSC) | 87.40% (June 2022)</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li><strong>Web Development:</strong> HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React.js, Next.js, Three.js, Node.js, Express.js</li>
+                <li><strong>Programming Languages:</strong> Java, Python, C++</li>
+                <li><strong>Databases:</strong> MongoDB, MySQL</li>
+                <li><strong>Tools and Technologies:</strong> Git, GitHub, Vite, Postman, Vercel, Blender</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; 2024 Yash Palav. <a href="mailto:yashpalav100@gmail.com">yashpalav100@gmail.com</a> | [INSERT LINKEDIN LINK HERE] | [INSERT GITHUB LINK HERE] | <a href="https://yash-apexscript.vercel.app/">Portfolio</a> | <a href="https://ledger-notesmanager.vercel.app/">Notes Manager</a> | <a href="https://yash-tradepro.vercel.app/">TradePro</a></p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

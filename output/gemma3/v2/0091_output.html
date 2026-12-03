@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yagyaraj Lodhi - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1, h2, h3 {
+            color: #ddd;
+            margin-bottom: 0.5em;
+        }
+
+        a {
+            color: #64ffda;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .section {
+            margin-bottom: 2em;
+        }
+
+        .project {
+            border: 1px solid #333;
+            padding: 1em;
+            margin-bottom: 1em;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .skill-list li {
+            background-color: #333;
+            color: #fff;
+            padding: 0.5em 1em;
+            margin-right: 0.5em;
+            margin-bottom: 0.5em;
+            border-radius: 5px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .code-highlight {
+            background-color: #282c34;
+            color: #61afef;
+            padding: 0.2em;
+            border-radius: 3px;
+        }
+
+        .icon {
+            width: 24px;
+            height: 24px;
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 5px;
+            background-color: #444;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="fade-in">
+            <h1>Yagyaraj Lodhi</h1>
+            <p>Full-Stack Developer | AI Enthusiast</p>
+            <a href="https://linkedin.com/in/yagyaraj234">LinkedIn</a> | <a href="https://github.com/yagyaraj234">GitHub</a>
+        </header>
+
+        <section class="section fade-in">
+            <h2>About Me</h2>
+            <p>I enjoy building things from scratch, especially AI products and developer tools. I work across the stack, from backend and LLM systems to React/Next.js, and enjoy taking an idea all the way to a working product.</p>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Experience</h2>
+            <h3>Development Engineer - Wavemaker.com</h3>
+            <p>Jan 2025 - Present</p>
+            <ul>
+                <li>Architectured the core system that lets applications created on WaveMaker low-code platform be exported as production-ready React/Next.js applications.</li>
+                <li>Built a plugin that lets teams import and use their own React components inside WaveMaker applications, with data binding, events, and styling.</li>
+                <li>Rebuilt studio preview infrastructure from a hard-reload model (10s, no HMR) to a hot-reload engine with 2-4s cold start and 1-2s HMR, rendering user apps without spinning up per-user containers.</li>
+                <li>Contributed to building AI agents that continuously automate engineering tasks like generating components, fixing bugs, and raising PRs with minimal human intervention.</li>
+            </ul>
+
+            <h3>Founding Engineer - Rava.ai</h3>
+            <p>Jan 2024 - Dec 2024</p>
+            <ul>
+                <li>Owned the production backend from scratch in Node.js/Express on GCP Cloud Run, covering user services, payments, LLM endpoints, and document indexing; also designed a job queue for LLM batch processing with retries, adaptive batch sizing, and persistent job state.</li>
+                <li>Built a config-driven React form system that supported new content workflows with zero frontend changes, while a two-layer caching strategy cut server load 40% and response times 50%.</li>
+                <li>Built a multi-format RAG ingestion pipeline (web, documents, OCR for images) feeding a pgvector retrieval layer: graph nodes for structure, vector search over content history.</li>
+                <li>Implemented token metering and billing system with per-plan credit balances checked and deducted on every LLM call, plus per-user rate limiting; custom auth and a GCS + CDN asset layer.</li>
+            </ul>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Trevyn</h3>
+                <p><a href="https://trevyn.dev">Live</a> | TanStack Start, Hono, Neo4j, Pinecone, Tree-sitter, GCP</p>
+                <p>Developed the GitHub App backend for AI-powered code reviews, with async multi-agent analysis and incremental repository indexing that brings typical PR analysis down to ~30 seconds. Designed the repository indexing system using Tree-sitter for syntax-aware parsing and vector search for repository context, enabling repository-level code reasoning. Added one-click code fixes that let developers apply AI-suggested changes directly from GitHub using @trevyn apply and @trevyn apply-batch.</p>
+            </div>
+            <div class="project">
+                <h3>GhostNote</h3>
+                <p>Live</p>
+                <p>Built a lightweight macOS teleprompter that keeps scripts next to the camera while recording, presenting, with click-through interaction, script tabs, autosave, and fully local storage.</p>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>TypeScript</li>
+                <li>JavaScript</li>
+                <li>Next.js</li>
+                <li>React</li>
+                <li>TailwindCSS</li>
+                <li>TanStack Router</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>Hono</li>
+                <li>FastAPI</li>
+                <li>RAG</li>
+                <li>AI Agents</li>
+                <li>LLM Integration</li>
+                <li>Pinecone</li>
+                <li>pgvector</li>
+                <li>PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>Docker</li>
+                <li>GCP</li>
+                <li>AWS</li>
+            </ul>
+        </section>
+
+        <footer class="fade-in">
+            <p>&copy; 2026 Yagyaraj Lodhi</p>
+        </footer>
+    </div>
+</body>
+</html>

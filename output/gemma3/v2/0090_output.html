@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yared Tekileselassie - Full Stack Developer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #444;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px 0;
+            background: #fff;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        section h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            nav a {
+                display: block;
+                padding: 10px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .project {
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .project:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Yared Tekileselassie</h1>
+            <p>Full Stack Developer</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#awards">Awards</a>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Highly motivated and results-driven Full Stack Developer with 3 years of experience in web and mobile development. I have a solid understanding of front-end and back-end technologies, and I'm adept at meeting client needs and delivering projects on time. I'm passionate about building innovative and user-friendly applications.</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>ExpertAddis - Frontend Developer (Nov 2021 - Present)</h3>
+            <p>Analyzed project specifications and devised technology solutions that exceeded performance expectations. Collaborated with cross-functional teams to design and implement robust solutions for clients. Expertly integrated UI designs into React components, effectively integrating the front-end and back-end to present data in a user-friendly manner.</p>
+            <p><strong>Technologies Used:</strong> React, Redux, Redux-Saga, Formik, Yup, Axios, Postman, Notion, Git, Github</p>
+
+            <h3>Agari - Full Stack Developer (Apr 2020 - June 2021)</h3>
+            <p>Developed a scalable and secure backend API utilizing Node.js, Express.js, and MongoDB. Constructed a visually appealing and functional dashboard using React.js and successfully integrated the backend API with the front-end dashboard. Conducted thorough testing and debugging to ensure the stability and reliability of the solution.</p>
+            <p><strong>Technologies Used:</strong> React, Redux, Redux-Saga, Formik, Yup, Axios, Postman, Git, Github, NodeJs, ExpressJs, MongoDB</p>
+
+            <h3>Qinash - Mobile Application Developer (June 2020 - June 2021)</h3>
+            <p>Built user interfaces from design files, ensuring that the end-product accurately reflected the intended design and aesthetic, and providing a seamless user experience. Translated concepts and ideas into tangible and functional features within the application.</p>
+            <p><strong>Technologies Used:</strong> Flutter</p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Neowise</h3>
+                <p>An online platform that combines a bookstore and book exchange feature, awarded the best project from the College of Computing and Informatics. Offers a user mobile application and an admin web dashboard.</p>
+                <p><strong>Technologies Used:</strong> Flutter, Getx, Google Maps API, React, TailwindCss, Redux, NodeJs, ExpressJs, MongoDB, Git, Github, Netlify, Heroku</p>
+            </div>
+            <div class="project">
+                <h3>Venters</h3>
+                <p>A platform where users can express themselves freely without revealing their identity. Users can engage with each other's vents by commenting, liking, or disliking. <a href="https://venters.vercel.app">Visit Venters</a></p>
+                <p><strong>Technologies Used:</strong> React, Formik, ChakraUI, Redux, NodeJs, ExpressJs, MongoDB, Git, Github, Netlify, Heroku</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills">
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Javascript</li>
+                    <li>ReactJs</li>
+                    <li>NextJs</li>
+                    <li>TailwindCss</li>
+                    <li>ChakraUI</li>
+                    <li>MaterialUI</li>
+                    <li>Bootstrap</li>
+                    <li>Redux</li>
+                    <li>NodeJs</li>
+                    <li>ExpressJs</li>
+                    <li>Firebase</li>
+                    <li>MongoDB</li>
+                    <li>SQL</li>
+                    <li>Java</li>
+                    <li>Python</li>
+                    <li>Flutter</li>
+                    <li>React Native</li>
+                    <li>VSCode</li>
+                    <li>Git</li>
+                    <li>Github</li>
+                    <li>Postman</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <h3>Wolkite University - BSc in Computer Science (Nov 2018 - June 2022)</h3>
+            <p>Key Coursework: Data Structures and Algorithms, Database Systems, Object-Oriented Programming, Operating Systems, Computer Networks, and Web Development.</p>
+            <h3>St. Mary University - BS in Marketing Management (Nov 2019 - June 2023)</h3>
+        </div>
+    </section>
+
+    <section id="awards">
+        <div class="container">
+            <h2>Awards</h2>
+            <p><strong>Wolkite University</strong> - Best undergraduate industrial project award in the College of Computing and Informatics (Jun 2022)</p>
+            <p><strong>United States Embassy In Addis Ababa</strong> - Certificate of Participation from, In recognition of participation in Ethiopia Hacks! 10.0 (Nov 2020)</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Yared Tekileselassie. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Optional JavaScript for animations or interactions
+    </script>
+
+</body>
+</html>

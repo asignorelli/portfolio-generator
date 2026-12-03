@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waqas Sharif - AI Engineer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: #fff;
+            padding: 2em 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 0.5em;
+        }
+
+        .container {
+            width: 80%;
+            margin: 2em auto;
+            background-color: #fff;
+            padding: 2em;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        section {
+            margin-bottom: 2em;
+        }
+
+        section h2 {
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 0.5em;
+            font-size: 1.8em;
+        }
+
+        .project-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .project-list li {
+            margin-bottom: 1em;
+            border-left: 3px solid #eee;
+            padding-left: 1em;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .skill-list li {
+            background-color: #e0e0e0;
+            color: #555;
+            padding: 0.5em 1em;
+            margin: 0.5em;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1em 0;
+            background-color: #333;
+            color: #fff;
+            font-size: 0.8em;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            header h1 {
+                font-size: 2em;
+            }
+
+            .skill-list {
+                flex-direction: column;
+            }
+
+            .skill-list li {
+                margin: 0.5em 0;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Waqas Sharif</h1>
+        <p>AI Engineer | LLM Reliability | Agentic Systems in Production</p>
+    </header>
+
+    <div class="container">
+
+        <section id="summary">
+            <h2>About Me</h2>
+            <p>I'm a Software Engineering graduate specializing in LLM reliability and behavioural testing. I enjoy building AI-native solutions, designing the architecture and algorithms, and leveraging coding agents like Claude Code to accelerate development. I focus on verifying the work of these agents through automated tests and independent audits. I'm passionate about creating robust and reliable AI systems.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <ul class="project-list">
+                <li>
+                    <h3>Rahzaan: AI Career Guidance Platform</h3>
+                    <p>I served as the Primary Architect and Director for Rahzaan, an agentic counselling platform for Pakistani secondary school students. A key achievement was building the platform's evaluation harness, which included 19 behavioural probes, 60 per-turn traces, and 592 automated tests. Through careful analysis, I identified that data completeness, not over-assertion, was the primary driver of system behaviour, leading to a refined fix and a deterministic post-generation gate. The architecture, a LangGraph pipeline of 24 nodes, reduced first-response latency from 20-25 seconds to just 3.7 seconds.</p>
+                </li>
+                <li>
+                    <h3>Job Aggregator: Automated Job Discovery Pipeline</h3>
+                    <p>Currently in development and running in production since September 17, 2026, I'm the Architect and Director of this automated job discovery pipeline. I design the system and its algorithms, delegating implementation to Claude Code. This has cut job discovery time from an estimated three to six days to a median of 5.4 hours across 114 postings, with zero failed requests in 30 production runs. The development process utilizes a four-role AI-native method I designed, involving blueprinting, specification, implementation, and auditing, supported by 62 decision records, 754 tests, and 410 recorded mutations.</p>
+                </li>
+                <li>
+                    <h3>Applied LLM Workflow Research</h3>
+                    <p>I conducted behavioural research identifying reproducible failure modes in production LLM workflows. This resulted in the naming of three failure modes – Optimal Answer Trap, Final Synthesis Bias, and Conversational Gravity – each documented with prompt sequences, sampling experiments, and 1M-token context stress tests.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="experience">
+            <h2>Work Experience</h2>
+            <p>I completed an internship as an AI Automation Engineer at HubIT in Karachi, Pakistan. During this time, I built a Python pipeline to extract recurring utility documents into schema-validated billing records, replacing a manual data entry process. I implemented strict validation with repair and retry mechanisms to ensure data quality before reaching billing.</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <p>I hold a BE in Software Engineering from the Karachi Institute of Economics and Technology (KIET), Karachi, Pakistan, with a CGPA of 3.47/4.0.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>LangGraph</li>
+                <li>Google ADK</li>
+                <li>Gemini API</li>
+                <li>OpenAI API</li>
+                <li>Anthropic API</li>
+                <li>Guardrails</li>
+                <li>Structured Outputs</li>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>Dart</li>
+                <li>C/C++</li>
+                <li>C#</li>
+                <li>Java</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+                <li>Supabase</li>
+                <li>MySQL</li>
+                <li>Docker</li>
+                <li>Railway</li>
+                <li>Render</li>
+                <li>Vercel</li>
+                <li>Git / GitHub</li>
+                <li>GitHub Actions</li>
+                <li>LangSmith</li>
+                <li>Flutter</li>
+                <li>ADRs</li>
+                <li>Mutation Testing</li>
+                <li>Fitness Functions</li>
+                <li>Independent Code Audits</li>
+            </ul>
+        </section>
+
+        <section id="certifications">
+            <h2>Certifications</h2>
+            <p>I have completed the following certifications: 5-Day AI Agents Intensive (Google and Kaggle, 2025), Prompt Engineering Specialization (Vanderbilt, 2025), Google Prompting Essentials (2025), and Python 3 Programming Specialization (Michigan, 2025).</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Waqas Sharif. <a href="[INSERT LINKEDIN LINK HERE]">LinkedIn</a> | <a href="[INSERT GITHUB LINK HERE]">GitHub</a></p>
+    </footer>
+
+    <script>
+        // No JavaScript needed for this simple portfolio
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaibhav Prajapat - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #444;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px 0;
+            background: #fff;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        section h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            nav a {
+                display: block;
+                padding: 10px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Vaibhav Prajapat</h1>
+        <p>Software Developer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Software developer with hands-on experience delivering scalable web applications across domains like health-tech and SaaS. Known for taking ownership of backend architecture and database design, while also contributing across the stack to meet real-world business needs. Passionate about building efficient, user-centric solutions and simplifying complex workflows. Thrives in collaborative environments, adapts quickly to challenges, and brings a strong mix of problem-solving, technical depth, and execution.</p>
+        </section>
+
+        <section id="experience">
+            <h2>Work Experience</h2>
+            <div>
+                <h3>HD Media Network (Full Stack Developer Intern)</h3>
+                <p>May 2025 - Aug 2025</p>
+                <ul>
+                    <li>Designed the system architecture and relational database for Diagnosathi, a full-stack medical diagnostics platform enabling real-time lab test bookings and report management.</li>
+                    <li>Developed robust backend services using Node.js, TypeScript, Prisma, and PostgreSQL, delivering scalable and secure REST APIs.</li>
+                    <li>Contributed to the development of a multi-tenant SaaS billing and invoicing platform with features like GST compliance, role-based access, and automated invoice workflows.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Self Employed (Freelancer)</h3>
+                <p>Dec 2023 - March 2024</p>
+                <ul>
+                    <li>Communicated with the client to understand their needs and successfully influenced their decision to invest in a more professional and scalable solution</li>
+                    <li>Collaborated with a teammate to develop a fully custom website based on the client’s provided design</li>
+                    <li>Built the frontend using React.js, incorporating ShadCN and DaisyUI for clean, responsive UI components</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Bike Price Prediction Model</h3>
+                <p>Built a bike price prediction model using Python, applying linear regression with scikit-learn for supervised learning. Performed data cleaning and preprocessing using Pandas and NumPy to improve model accuracy. Conducted exploratory data analysis (EDA) to identify trends, correlations, and key factors influencing bike prices.</p>
+                <a href="https://drive.google.com/file/d/1-iCOGdrZJfQOf3hNqZ3qpEOWFW_fp_rR/view?usp=sharing">Live Preview</a>
+            </div>
+            <div class="project">
+                <h3>Ecommerce</h3>
+                <p>Led backend team for full-stack eCommerce platform. Designed and executed RESTful APIs. Orchestrated server-side cart functionality. Optimized database performance for scalability.</p>
+                <a href="https://ecom-colab-a.vercel.app/">Live Preview</a>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills">
+                <ul>
+                    <li>Typescript</li>
+                    <li>Javascript</li>
+                    <li>Python</li>
+                    <li>C++</li>
+                    <li>React.js</li>
+                    <li>Next.js</li>
+                    <li>Node.js</li>
+                    <li>Express.js</li>
+                    <li>MongoDB</li>
+                    <li>Postgress</li>
+                    <li>Prisma</li>
+                    <li>Git</li>
+                    <li>Github</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="certifications">
+            <h2>Certifications</h2>
+            <p>Full Stack Web Development (Physics Wallah / Jan 2023 - Oct 2023)</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>vaibhav.prajapat.7725@gmail.com</p>
+            <p>+91 9571421300</p>
+            <a href="https://www.linkedin.com/in/vaibhavprajapat/">LinkedIn</a>
+            <a href="https://github.com/vai7725">Github</a>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Vaibhav Prajapat. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Simple JavaScript for smooth scrolling (optional)
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('nav a');
+
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.hash;
+                    const targetElement = document.querySelector(targetId);
+
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 50,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

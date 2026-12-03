@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emanuel Giraldo Herrera - Full-Stack Developer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #f0f0f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #282828;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #007bff;
+        }
+
+        section {
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 0.5rem;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .skill-item {
+            background-color: #333;
+            color: #fff;
+            padding: 0.5rem 1rem;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #282828;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .container {
+                padding: 1rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .rotate {
+            animation: rotate 5s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="fade-in">Emanuel Giraldo Herrera</h1>
+        <p>Full-Stack Developer</p>
+    </header>
+
+    <section>
+        <div class="container">
+            <h2 class="fade-in">About Me</h2>
+            <p>Computer Engineer specialized in software development, with a strong background in full-stack programming and agile methodologies. I'm driven by a passion for open-source software, web accessibility and technological innovation. I'm looking for a pleasant work environment that supports continuous growth.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="fade-in">Education</h2>
+            <ul>
+                <li><strong>Master's Degree in Software Development</strong> - University of Granada (2024 – 2025)</li>
+                <li><strong>Bachelor's Degree in Computer Engineering</strong> - University of Granada (2020 – 2024)</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="fade-in">Skills</h2>
+            <div class="skill-list">
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">TypeScript</div>
+                <div class="skill-item">PHP</div>
+                <div class="skill-item">HTML</div>
+                <div class="skill-item">CSS</div>
+                <div class="skill-item">Python</div>
+                <div class="skill-item">Java</div>
+                <div class="skill-item">C#</div>
+                <div class="skill-item">C++</div>
+                <div class="skill-item">Dart</div>
+                <div class="skill-item">React</div>
+                <div class="skill-item">Tailwind</div>
+                <div class="skill-item">Astro</div>
+                <div class="skill-item">Three.js</div>
+                <div class="skill-item">Flutter</div>
+                <div class="skill-item">MySQL</div>
+                <div class="skill-item">Unity</div>
+                <div class="skill-item">Git</div>
+                <div class="skill-item">GitHub</div>
+                <div class="skill-item">Docker</div>
+                <div class="skill-item">Figma</div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="fade-in">Soft Skills</h2>
+            <ul>
+                <li>Teamwork</li>
+                <li>Proactivity</li>
+                <li>Continuous learning</li>
+                <li>Effective communication</li>
+                <li>Self-management</li>
+                <li>Interdisciplinary approach</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="fade-in">Languages</h2>
+            <ul>
+                <li>Spanish (Native)</li>
+                <li>English (Proficient)</li>
+                <li>French (Basic)</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Emanuel Giraldo Herrera</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple animation trigger
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('.fade-in');
+            elements.forEach(element => {
+                element.classList.add('fade-in');
+            });
+        });
+    </script>
+
+</body>
+</html>

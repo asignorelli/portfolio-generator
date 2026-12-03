@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Carvalho - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #444;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+
+            section {
+                margin: 10px;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Gabriel Carvalho</h1>
+        <p>Computer Engineering Student | Full-Stack Developer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Computer Engineering student at CEFET-MG with a passion for designing scalable and efficient systems. Practical experience with C, Java, Python, and JavaScript, along with hands-on development using React and Node.js. Known for logical thinking, organization, and a strong learning mindset. Currently focused on backend development, software engineering, and data handling. Eager to contribute creative and impactful solutions in collaborative and challenging environments.</p>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <h3>MRO Development Intern - GOL Linhas Aéreas</h3>
+        <p>May 2025 - Present</p>
+        <ul>
+            <li>Support the Maintenance, Repair and Overhaul (MRO) department by developing digital solutions to optimize internal workflows.</li>
+            <li>Design and analyze Power BI dashboards for operational metrics and strategic decision-making.</li>
+            <li>Work closely with cross-functional teams, using data-driven insights to improve maintenance processes and efficiency.</li>
+        </ul>
+
+        <h3>Remote Business Development Intern - Zero to One Search</h3>
+        <p>July 2024 - December 2024</p>
+        <ul>
+            <li>Conducted global market research and analysis to identify business opportunities, delivering daily reports to the CEO.</li>
+            <li>Assisted in developing and implementing strategies for client acquisition and retention in the tech sector.</li>
+            <li>Participated in frequent team meetings and communicated effectively in English with an international team.</li>
+            <li>Used tools like Google Sheets, Docs, Zoho CRM, and Apollo to organize data and support sales operations.</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Hospital Management System</h3>
+            <p>Developed a full C-based management system with CRUD operations, dynamic memory allocation, and file handling. Emphasized efficiency and low-level data structures to simulate real-world hospital operations. Features include patient record management, doctor scheduling, and optimized data storage.</p>
+            <p>Tools Used: C, Dynamic Memory Allocation, File Handling.</p>
+        </div>
+
+        <div class="project">
+            <h3>Music Streaming Platform</h3>
+            <p>Built a web-based music streaming application with pre-set playlists and seamless audio playback. Designed the frontend using React and implemented the backend with Node.js for efficient data processing.</p>
+            <p>Tools Used: React, Node.js, JavaScript, HTML, CSS.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+            <li>C</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>Django</li>
+            <li>Git</li>
+            <li>HTML/CSS</li>
+            <li>Data Structures</li>
+            <li>Algorithms</li>
+            <li>OOP</li>
+            <li>REST APIs</li>
+        </ul>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <h3>Federal Center for Technological Education of Minas Gerais (CEFET)</h3>
+        <p>B.S. in Computer Engineering (October 2024 – December 2028)</p>
+        <p>Strengthening software development skills through Object-Oriented Programming, Digital Systems, Data Structures, and Software Engineering. Additional studies in English and French to support effective communication in global tech environments.</p>
+
+        <h3>SESI Minas - SENAI Nansen Araújo</h3>
+        <p>Diploma in Game Development (August 2022 – November 2023)</p>
+        <p>Learned game programming in Unreal Engine using BluePrint. Developed two major projects: ”A Tail Tale” and ”NinjaCat”, showcased at GameExperience BH.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: cttbiel@gmail.com</p>
+        <p>Phone: +55 (031) 9 8976-5778</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Gabriel Carvalho</p>
+    </footer>
+
+    <script>
+        // Simple animation for the header
+        document.querySelector('header').style.animation = 'fadeIn 1s ease-in-out';
+    </script>
+
+</body>
+</html>

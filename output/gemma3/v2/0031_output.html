@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshya Jain - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1e1e1e;
+            color: #f0f0f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #282828;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            color: #007bff;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 1px solid #555;
+            padding-bottom: 5px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #444;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+            color: #007bff;
+        }
+
+        .project p {
+            margin-bottom: 0;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            display: inline-block;
+            margin-right: 10px;
+            background-color: #333;
+            color: #fff;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #282828;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .code-highlight {
+            background-color: #222;
+            padding: 5px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Lakshya Jain</h1>
+        <p>Full-Stack Developer | AI Enthusiast</p>
+    </header>
+
+    <section class="container fade-in">
+        <h2>About Me</h2>
+        <p>I'm a highly motivated Computer Science student at IIT Jodhpur, passionate about building scalable and efficient software solutions. I specialize in full-stack development with a strong focus on backend technologies like Go, Python, and cloud infrastructure. I'm particularly interested in leveraging AI and distributed systems to create innovative and impactful applications.</p>
+    </section>
+
+    <section class="container fade-in">
+        <h2>Experience</h2>
+        <div class="project">
+            <h3>Quant Developer Intern - 26 Miles Capital</h3>
+            <p>May 2026 – Jul 2026</p>
+            <p>Built an end-to-end quant research platform consolidating data, backtesting, and workbench across 25 modules. Engineered multi-tenant isolated runtimes on AWS ECS, achieving a projected 27% AWS cost reduction.</p>
+        </div>
+        <div class="project">
+            <h3>Founder & Lead Engineer - libr</h3>
+            <p>Aug 2025 – Mar 2026</p>
+            <p>Founded and architected libr, a censorship-resilient decentralized social network. Designed a 3-tier system with clients, database nodes, and moderators, built in Go with Docker and PostgreSQL.</p>
+        </div>
+        <div class="project">
+            <h3>Domain Lead – Adobe Problem Statement</h3>
+            <p>Oct 2025 – Dec 2025</p>
+            <p>Led a team to develop an AI-powered Flutter image editing app, integrating on-device YOLO segmentation for real-time object masking and a modular client–service architecture.</p>
+        </div>
+    </section>
+
+    <section class="container fade-in">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Mini-K8ts – Container Orchestrator</h3>
+            <p>Developed a lightweight container orchestrator targeting edge environments with a <50 MB control-plane RAM and <1 sec startup. Uses Go, Docker, and PostgreSQL.</p>
+            <a href="https://github.com/lakshyajain-0291/mini-k8ts">GitHub</a>
+        </div>
+        <div class="project">
+            <h3>FileNest – Multi-Modal P2P Search Engine</h3>
+            <p>Mentored a hierarchical distributed tagging system combining semantic embeddings with P2P routing (Kademlia DHT), enabling multi-modal search across text, PDFs, images, and video.</p>
+            <a href="https://github.com/AISocietyIITJ/FileNest">GitHub</a>
+        </div>
+        <div class="project">
+            <h3>GitCury – AI-Powered Git Automation CLI</h3>
+            <p>Created an intelligent Git workflow automation tool that cut commit time by 97%, handling 298 files with a 4 MB memory footprint via parallel AI-powered commit generation.</p>
+            <a href="https://github.com/lakshyajain-0291/GitCury">GitHub</a>
+        </div>
+    </section>
+
+    <section class="container fade-in">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+            <li>Go</li>
+            <li>C++</li>
+            <li>Python</li>
+            <li>React.js</li>
+            <li>Docker</li>
+            <li>PostgreSQL</li>
+            <li>AWS</li>
+            <li>AI/ML</li>
+        </ul>
+    </section>
+
+    <section class="container fade-in">
+        <h2>Education</h2>
+        <p><b>Indian Institute of Technology Jodhpur</b> - B.Tech in Computer Science and Engineering (Aug 2023 – Present) - GPA: 8.97/10.0</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Lakshya Jain. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
