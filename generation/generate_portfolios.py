@@ -5,8 +5,8 @@ cleans up the reply, and saves the HTML.
 
   Prompts:   v1 = zero-shot (prompt_v1.md)
              v2 = few-shot  (prompt_v2.md + resumes 0001-0004 and their real portfolios as examples)
-  Resumes:   the test set in data/test_ids.txt, skipping any that don't have a real
-             portfolio in data/portfolios/ yet. The few-shot examples (0001-0004) are
+  Resumes:   the test set in data/test_ids.txt, skipping any whose real portfolio in
+             data/portfolios/ is missing or has under 50 words (nothing to score against). The few-shot examples (0001-0004) are
              never in the test set, since they'd be graded on their own answers.
   Saves:     output/<model>/<prompt>/<id>_output.html
   Log:       generation/generation_log.csv (tokens, time, and whether each output finished)
@@ -50,6 +50,7 @@ BASE_URL = "https://ol.sci.pitt.edu/v1"
 DEFAULT_MODELS = ["gemma3"]
 
 FEW_SHOT_IDS = ["0001", "0002", "0003", "0004"]
+MIN_PORTFOLIO_WORDS = 50   # same cutoff the scoring script warns at
 EXAMPLE_PORTFOLIO_MAX_TOKENS = 2_500   # each example portfolio's text is cut to about this
 CHARS_PER_TOKEN = 4                    # rough rule of thumb for English text
 
@@ -225,13 +226,21 @@ def write_log(log):
 
 # ---------- main ----------
 
+def portfolio_words(sample_id):
+    path = PORTFOLIO_DIR / f"{sample_id}.html"
+    if not path.exists():
+        return 0
+    return len(portfolio_text(sample_id, max_tokens=10**9).split())
+
+
 def default_ids():
-    test_ids = set(TEST_IDS_FILE.read_text().split())
-    have_portfolio = {p.stem for p in PORTFOLIO_DIR.glob("*.html")}
-    missing = sorted(test_ids - have_portfolio)
-    if missing:
-        print(f"Skipping {len(missing)} test resumes with no real portfolio yet: {', '.join(missing)}")
-    return sorted((test_ids & have_portfolio) - set(FEW_SHOT_IDS))
+    test_ids = sorted(set(TEST_IDS_FILE.read_text().split()) - set(FEW_SHOT_IDS))
+    usable = [i for i in test_ids if portfolio_words(i) >= MIN_PORTFOLIO_WORDS]
+    skipped = [i for i in test_ids if i not in usable]
+    if skipped:
+        print(f"Skipping {len(skipped)} test resumes whose real portfolio is missing or under "
+              f"{MIN_PORTFOLIO_WORDS} words: {', '.join(skipped)}")
+    return usable
 
 
 def main():

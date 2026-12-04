@@ -1,0 +1,15 @@
+PAIR: 0070
+REFERENCE: data/portfolios/0070.html (5011 words)
+CANDIDATE: output/gemma3/v1/0070_output.html (465 words)
+BERTSCORE_MODEL: allenai/longformer-base-4096
+
+[ROUGE]
+rouge1: precision=0.9457 recall=0.0889 f1=0.1626
+rouge2: precision=0.5628 recall=0.0528 f1=0.0966
+rougeL: precision=0.5992 recall=0.0563 f1=0.1030
+
+[BERTScore]
+bertscore: precision=0.8857 recall=0.8389 f1=0.8617
+
+WARNINGS:
+- Reference is 6717 tokens; BERTScore only reads the first 4096.

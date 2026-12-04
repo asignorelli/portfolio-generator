@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gunjan Ghate - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #282828;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #007bff;
+        }
+
+        section {
+            margin-bottom: 30px;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: #282828;
+        }
+
+        h2 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 5px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #333;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .project h3 {
+            margin: 0;
+            font-size: 1.3em;
+        }
+
+        .project p {
+            margin: 5px 0;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .skill-list li {
+            background-color: #333;
+            color: #fff;
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 4px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #282828;
+            border-radius: 8px;
+        }
+
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            section {
+                padding: 10px;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .project {
+            transform: translateY(20px);
+            opacity: 0;
+            transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+        }
+
+        .project.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Gunjan Ghate</h1>
+            <p>Full-Stack Developer</p>
+        </header>
+
+        <section>
+            <h2>About Me</h2>
+            <p>A highly motivated Computer Science and Engineering student with a CGPA of 9.37, I'm passionate about building scalable and efficient web applications. I have experience in both frontend and backend development, utilizing technologies like React, Next.js, Node.js, and PostgreSQL. I'm eager to contribute to challenging projects and continue learning in the ever-evolving field of software engineering.</p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <div>
+                <h3>Margam Labs (Remote) - Founding Engineer Intern</h3>
+                <p>Mar 2026 – Jul 2026</p>
+                <ul>
+                    <li>Engineered production-grade frontend modules for an IELTS preparation platform using React, Next.js and Tailwind CSS.</li>
+                    <li>Built reusable UI components and integrated REST APIs to deliver scalable and maintainable application workflows.</li>
+                    <li>Collaborated with backend engineers and product teams to ship production-ready features while improving application performance and code quality.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Dexmiq Solutions (Remote) - Full Stack Developer Intern</h3>
+                <p>Jan 2026 – May 2026</p>
+                <ul>
+                    <li>Developed backend REST APIs and application modules using Node.js and Express.js following modular architecture principles.</li>
+                    <li>Optimized backend request handling and database interactions to improve application responsiveness.</li>
+                    <li>Automated CI/CD pipelines using GitHub Actions, streamlining deployment and release workflows.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project visible">
+                <h3>Irreplaceable — AI-Powered Engineering Challenge Platform</h3>
+                <p>Architected a distributed microservices platform using Next.js, Fastify, FastAPI, PostgreSQL and Redis for AI-powered engineering challenge workflows. Implemented provider fallback, Redis caching, retry mechanisms, rate limiting and centralized error handling to improve system reliability.</p>
+                <a href="https://beirreplaceable.xyz">Live Demo</a>
+                <a href="https://github.com/gunjanghate/Irreplaceable">GitHub</a>
+            </div>
+            <div class="project visible">
+                <h3>Sentinel Bot — Automated Pull Request Evaluation Platform</h3>
+                <p>Built an event-driven pull request evaluation platform processing 30,000+ pull requests across 200 repositories for over 6,000 developers. Designed asynchronous processing pipelines using GitHub Webhooks, Redis (BullMQ) and background workers to handle concurrent repository events.</p>
+                <a href="https://github.com/apps/ecwoc-sentinel">GitHub</a>
+            </div>
+            <div class="project visible">
+                <h3>GitGenie — Git Workflow Assistant</h3>
+                <p>Built a Git workflow automation tool supporting AI-assisted commit generation with over 3,500+ downloads. Designed an extensible provider architecture using Factory and Strategy design patterns to support runtime switching between cloud and local language models.</p>
+                <a href="https://gitgenie.vercel.app">Live Demo</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>C++</li>
+                <li>Java</li>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>React.js</li>
+                <li>Next.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>Fastify</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>Redis</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Docker</li>
+                <li>Linux</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Achievements</h2>
+            <ul>
+                <li>Technical Co-Head, Compusys Committee</li>
+                <li>Runner-Up – Smart India Hackathon 2024</li>
+                <li>Winner – Promptathon 2026</li>
+                <li>170+ merged pull requests across multiple open-source organizations</li>
+                <li>Solved 500+ DSA problems across LeetCode and CodeChef</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Gunjan Ghate. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        const projects = document.querySelectorAll('.project');
+
+        projects.forEach((project, index) => {
+            setTimeout(() => {
+                project.classList.add('visible');
+            }, index * 150); // Stagger the animation
+        });
+    </script>
+</body>
+</html>
