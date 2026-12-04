@@ -7,11 +7,18 @@ Works with anything that speaks the OpenAI-style chat API:
 
 Repo layout:
     data/resumes/0001.pdf                     # resume
-    data/portfolios/0001/                     # real portfolio (index.html, or any .html/.pdf/.md/.txt)
-    output/html/0001_output.html              # generated portfolio
+    data/portfolios/0001.html                 # real portfolio (or a folder data/portfolios/0001/
+                                              #   with index.html, or any .html/.pdf/.md/.txt)
+    output/gemma3/v1/0001_output.html         # generated portfolios (folder set by --candidates)
     evaluation/automatic/run_judge.py
     evaluation/automatic/judge_prompt.md
-    evaluation/automatic/llm_judge_results/   # output lands here
+    evaluation/automatic/llm_judge_results/   # output lands here, one subfolder per run
+                                              #   (e.g. llm_judge_results/gemma3/v1/)
+
+Which generated portfolios to judge:
+    python evaluation/automatic/run_judge.py --candidates output/gemma3/v1 output/gemma3/v2
+Without --candidates it judges output/html/ (the Claude practice outputs) and saves
+straight into llm_judge_results/ as before.
 
 Setup:
     pip install openai playwright pillow pypdf
@@ -58,7 +65,7 @@ SYSTEM_PROMPT = (HERE / "judge_prompt.md").read_text(encoding="utf-8")
 REPO = HERE.parents[1]                           # evaluation/automatic/ -> repo root
 RESUMES = REPO / "data" / "resumes"
 REAL_PORTFOLIOS = REPO / "data" / "portfolios"
-GENERATED_DIR = REPO / "output" / "html"
+DEFAULT_CANDIDATES = "output/html"
 DEFAULT_OUT = HERE / "llm_judge_results"
 
 
@@ -99,7 +106,13 @@ def file_to_text(path: Path) -> str:
     return html_to_text(raw) if path.suffix in (".html", ".htm") else raw
 
 
-def find_real_portfolio(folder: Path):
+def find_real_portfolio(pair: str):
+    """data/portfolios/<pair>.html, or a folder data/portfolios/<pair>/ holding the site."""
+    for ext in (".html", ".htm", ".pdf", ".md", ".txt"):
+        single_file = REAL_PORTFOLIOS / f"{pair}{ext}"
+        if single_file.is_file():
+            return single_file
+    folder = REAL_PORTFOLIOS / pair
     if not folder.is_dir():
         return None
     if (folder / "index.html").exists():
@@ -111,12 +124,17 @@ def find_real_portfolio(folder: Path):
     return None
 
 
-def find_inputs(pair: str):
+def find_inputs(pair: str, generated_dir: Path):
     return {
-        "generated": GENERATED_DIR / f"{pair}_output.html",
+        "generated": generated_dir / f"{pair}_output.html",
         "resume": RESUMES / f"{pair}.pdf",
-        "real": find_real_portfolio(REAL_PORTFOLIOS / pair),
+        "real": find_real_portfolio(pair),
     }
+
+
+def run_name(candidates: str) -> str:
+    """output/gemma3/v1 -> gemma3/v1; output/html -> html."""
+    return Path(candidates).as_posix().strip("/").removeprefix("output/")
 
 
 # ---------- screenshots ----------
@@ -164,8 +182,8 @@ def parse_json(text: str):
     return json.loads(text[text.find("{"): text.rfind("}") + 1])
 
 
-async def judge_one(client, args, browser, pair: str, sem):
-    inp = find_inputs(pair)
+async def judge_one(client, args, browser, pair: str, generated_dir: Path, sem):
+    inp = find_inputs(pair, generated_dir)
     for k in ("generated", "resume"):
         if not inp[k].exists():
             print(f"[{pair}] skipped: missing {inp[k]}")
@@ -241,47 +259,65 @@ async def main():
                     help="send separate screenshots (only for models that accept several images)")
     ap.add_argument("--concurrency", type=int, default=1,
                     help="parallel requests; keep 1 for local Ollama")
-    ap.add_argument("--out", default=str(DEFAULT_OUT))
+    ap.add_argument("--candidates", nargs="+", default=[DEFAULT_CANDIDATES],
+                    help=f"folder(s) of generated portfolios, relative to the repo (default: {DEFAULT_CANDIDATES})")
+    ap.add_argument("--out", default=str(DEFAULT_OUT),
+                    help="results folder; each --candidates folder gets its own subfolder (except output/html)")
     ap.add_argument("--rater", default=None)
     ap.add_argument("--only", nargs="*", help="pair numbers to run, e.g. 0001 0002")
     args = ap.parse_args()
     rater = args.rater or f"llm-judge ({args.model})"
-
-    out_dir = Path(args.out)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    pairs = sorted(p.stem for p in RESUMES.glob("*.pdf"))
-    if args.only:
-        pairs = [p for p in pairs if p in args.only]
-    pairs = [p for p in pairs if not (out_dir / f"{p}_metrics.txt").exists()]
 
     # Ollama ignores the key; hosted providers read it from LLM_API_KEY
     client = AsyncOpenAI(base_url=args.base_url,
                          api_key=os.environ.get("LLM_API_KEY", "ollama"),
                          timeout=600)
     sem = asyncio.Semaphore(args.concurrency)
-    async with async_playwright() as pw:
-        browser = await pw.chromium.launch()
-        results = await asyncio.gather(*(judge_one(client, args, browser, p, sem) for p in pairs))
-        await browser.close()
 
-    rows = []
-    for res in results:
-        if not res:
+    for candidates in args.candidates:
+        generated_dir = REPO / candidates
+        if not generated_dir.is_dir():
+            print(f"Skipping {candidates}: no such folder")
             continue
-        pair, r = res
-        write_metrics_file(out_dir, pair, r, rater)
-        (out_dir / f"{pair}_raw.json").write_text(json.dumps(r, indent=2), encoding="utf-8")
-        rows.append({"pair": pair, **{m: r[m]["score"] for m in METRICS}})
+        run = run_name(candidates)
+        out_dir = Path(args.out) if run == "html" else Path(args.out) / run
+        out_dir.mkdir(parents=True, exist_ok=True)
 
-    if rows:
-        csv_path = out_dir / "summary.csv"
-        new = not csv_path.exists()
-        with csv_path.open("a", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=["pair"] + METRICS)
-            if new:
-                w.writeheader()
-            w.writerows(rows)
-    print(f"Finished {len(rows)}/{len(pairs)}. Results in {out_dir}/")
+        # every generated portfolio in the folder that has a resume
+        pairs = sorted(p.name.removesuffix("_output.html") for p in generated_dir.glob("*_output.html"))
+        pairs = [p for p in pairs if (RESUMES / f"{p}.pdf").exists()]
+        if args.only:
+            pairs = [p for p in pairs if p in args.only]
+        pairs = [p for p in pairs if not (out_dir / f"{p}_metrics.txt").exists()]
+        no_real = [p for p in pairs if not find_real_portfolio(p)]
+        if no_real:
+            print(f"Warning: no real portfolio found for {', '.join(no_real)}; portfolio_fidelity will be guessed")
+        print(f"== {candidates}: judging {len(pairs)} portfolios -> {out_dir} ==")
+
+        async with async_playwright() as pw:
+            browser = await pw.chromium.launch()
+            results = await asyncio.gather(
+                *(judge_one(client, args, browser, p, generated_dir, sem) for p in pairs))
+            await browser.close()
+
+        rows = []
+        for res in results:
+            if not res:
+                continue
+            pair, r = res
+            write_metrics_file(out_dir, pair, r, rater)
+            (out_dir / f"{pair}_raw.json").write_text(json.dumps(r, indent=2), encoding="utf-8")
+            rows.append({"pair": pair, **{m: r[m]["score"] for m in METRICS}})
+
+        if rows:
+            csv_path = out_dir / "summary.csv"
+            new = not csv_path.exists()
+            with csv_path.open("a", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=["pair"] + METRICS)
+                if new:
+                    w.writeheader()
+                w.writerows(rows)
+        print(f"Finished {len(rows)}/{len(pairs)}. Results in {out_dir}/")
 
 
 if __name__ == "__main__":
