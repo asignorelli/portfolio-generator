@@ -1,13 +1,12 @@
 import asyncio
 from pathlib import Path
 from urllib.parse import urlparse
-import fitz  # PyMuPDF
+import fitz
 from playwright.async_api import async_playwright
 
-RESUME_DIR = Path("data/resumes")  # Folder containing 0001.pdf, 0002.pdf, etc.
-OUTPUT_DIR = Path("data/portfolios")  # Matches your evaluation script's folder
+RESUME_DIR = Path("data/resumes")
+OUTPUT_DIR = Path("data/portfolios")
 
-# Domains to ignore so we don't accidentally scrape GitHub/LinkedIn instead of their personal site
 IGNORED_DOMAINS = {
     "github.com",
     "linkedin.com",
@@ -44,7 +43,6 @@ def find_portfolio_url(pdf_path: Path) -> str | None:
 
             candidates.append(uri)
 
-    # Return the first non-social HTTP/HTTPS link (usually at the top of the resume)
     return candidates[0] if candidates else None
 
 
@@ -55,9 +53,7 @@ async def fetch_rendered_html(url: str, output_path: Path, browser) -> bool:
     )
     page = await context.new_page()
     try:
-        # Wait until network activity settles so React/Next.js/Webflow content loads
         await page.goto(url, wait_until="networkidle", timeout=20000)
-        # Extra 1.5s buffer for animations or lazy-loaded text
         await page.wait_for_timeout(1500)
 
         html_content = await page.content()
@@ -82,7 +78,7 @@ async def main():
         browser = await p.chromium.launch(headless=True)
 
         for pdf_path in pdf_files:
-            sample_id = pdf_path.stem  # e.g., "0001" from "0001.pdf"
+            sample_id = pdf_path.stem
             out_file = OUTPUT_DIR / f"{sample_id}.html"
 
             if out_file.exists():
