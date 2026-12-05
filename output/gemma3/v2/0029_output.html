@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhav Raj - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            display: inline-block;
+            margin-right: 10px;
+            background-color: #e74c3c;
+            color: #fff;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+            section {
+                margin: 10px;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .project {
+            transform: translateY(20px);
+            opacity: 0;
+            transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+        }
+
+        .project.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Madhav Raj</h1>
+        <p>Computer Science Undergraduate | Full-Stack Developer | AI Enthusiast</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I'm a Computer Science undergraduate at NIT Delhi with a passion for building innovative applications. I have hands-on experience in full-stack development, generative AI, and DSA. I'm particularly proud of my work on ARIA, a multi-accent voice agent at Accenture, and UniPool, a campus ridesharing platform serving over 200 users.</p>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <h3>Accenture – Advance Application Engineering Intern</h3>
+        <p>June 2026 – July 2026</p>
+        <ul>
+            <li>Developed ARIA, a multi-accent voice agent with accuracy across 5 distinct global English accents.</li>
+            <li>Engineered a machine learning pipeline integrating Faster-Whisper, Llama 3, and F5-TTS.</li>
+            <li>Implemented a fine-tuned Wav2Vec2 model, processing over 100+ audio interactions with 90% accent detection confidence.</li>
+            <li>Designed a high-performance, 60-FPS frontend interface with custom HTML5 Canvas particle physics.</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project visible">
+            <h3>UniPool – Campus Ridesharing App</h3>
+            <p>React Native, Expo, Supabase, TypeScript, Zustand</p>
+            <p>Developed a cross-platform mobile application to connect people heading to the same destination, serving 200+ campus users. Engineered a frictionless ride-creation flow, reducing average booking time by 40%.</p>
+            <a href="https://www.unipool.dev/">Live Demo</a>
+            <a href="https://github.com/Madhav064/Real-time-Grinch-Bots-Detection">GitHub</a>
+        </div>
+        <div class="project visible">
+            <h3>Bot Detection System – Walmart Sparkathon</h3>
+            <p>Python, FastAPI, Machine Learning</p>
+            <p>Designed a real-time ML system to detect and block malicious bot purchases during high-demand holiday sales, achieving 94% detection accuracy in simulations.</p>
+            <a href="https://github.com/Madhav064/Real-time-Grinch-Bots-Detection">GitHub</a>
+        </div>
+        <div class="project visible">
+            <h3>MediCare Fraud Analysis Software</h3>
+            <p>Python, XGBoost, Machine Learning, Web Development</p>
+            <p>Deployed an ML system to detect fraudulent Medicare providers using public datasets, achieving 91% accuracy.</p>
+            <a href="https://github.com/Madhav064/MediCare-fraud-detection">GitHub</a>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+            <ul>
+                <li>C++</li>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+                <li>React</li>
+                <li>React Native</li>
+                <li>Node.js</li>
+                <li>Pandas</li>
+                <li>NumPy</li>
+                <li>Scikit-learn</li>
+                <li>Git/GitHub</li>
+                <li>Supabase</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:madhav70sharma@gmail.com">madhav70sharma@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/madhav-raj-sharma/">LinkedIn</a></p>
+        <p>GitHub: <a href="https://github.com/Madhav064">GitHub</a></p>
+        <p>LeetCode: <a href="https://leetcode.com/u/madhav_805/">LeetCode</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Madhav Raj. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const projects = document.querySelectorAll('.project');
+
+        projects.forEach(project => {
+            project.classList.add('visible');
+        });
+    </script>
+
+</body>
+</html>

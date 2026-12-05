@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varshil Shah - AI Engineer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #222;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            background: #333;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px 0;
+            background: #fff;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+        }
+
+        .project img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            header h1 {
+                font-size: 2em;
+            }
+
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
+
+        /* Animations */
+        .container {
+            transition: transform 0.3s ease;
+        }
+
+        .container:hover {
+            transform: scale(1.02);
+        }
+
+        .project img {
+            transition: transform 0.3s ease;
+        }
+
+        .project img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Varshil Shah</h1>
+            <p>AI Engineer</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>AI Engineer delivering production LLM applications and Retrieval-Augmented Generation (RAG) systems. Experienced in Python, agent orchestration, API integration, and AWS, with a focus on monitoring, debugging, reliability, and human-in-the-loop controls.</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>TD SYNNEX Corporation - AI Business Systems Engineer II (May 2025 – Present)</h3>
+            <ul>
+                <li>Designed and deployed enterprise LLM email triage; co-designed reusable orchestration and document-processing components integrating Microsoft Graph, structured extraction, and ticketing APIs. Scoped 3,000 plus mailboxes with $43.75M modeled annual labor value at full adoption.</li>
+                <li>Cut measured inference costs 86–88% (approximately $1,498 per project per month) through context engineering, deterministic prefilters, and task-specific agents; reduced email inputs from 29K to 620 tokens/call.</li>
+                <li>Translated business requirements into multi-step JavaScript agent workflows with API tool calls, structured outputs, and data contracts; implemented reply-loop prevention, duplicate-ticket controls, and human-review safeguards.</li>
+                <li>Built shared Python/FastAPI monitoring with MongoDB checkpoints and Elasticsearch/Kibana telemetry for decision tracing, debugging, and reliability analysis; evaluated classifications against keyword evidence in shadow mode.</li>
+                <li>Standardized AI-assisted development with 7 Cursor skills, Model Context Protocol (MCP) integrations, and reusable code-generation templates; led weekly cross-functional training for new use cases.</li>
+            </ul>
+            <h3>Data Engineering & Analytics Intern (May 2024 – Jan 2025)</h3>
+            <ul>
+                <li>Built knowledge-grounded RAG for text-to-SQL using semantic models, knowledge graphs, and Snowflake metadata, improving query accuracy by 40%.</li>
+                <li>Improved retrieval efficiency 30% using LLM fine-tuning, active learning, semantic caching, FAISS vector indexing, and query batching; integrated OpenAI GPT, Databricks, and Snowflake Cortex.</li>
+            </ul>
+            <h3>Arizona State University - Graduate Research Associate (Oct 2023 – May 2025)</h3>
+            <ul>
+                <li>Processed 10 plus TB of imagery with Planet APIs and Meta SAM for urban-development analysis, improving processing efficiency by 15%.</li>
+                <li>Benchmarked GPT-4 predictions from Street View imagery and census data against segmentation models; evaluated demographic bias through controlled image interventions and regression-based Responsible AI analysis.</li>
+            </ul>
+            <h3>Anicca Data Science Solutions Ltd - Data Engineer (Aug 2022 – Jul 2023)</h3>
+            <ul>
+                <li>Developed AWS Glue/PySpark ETL for millions of ERP records, using Kinesis, Firehose, and Lambda for event-driven ingestion, fault tolerance, and data-quality checks.</li>
+                <li>Saved $20K/month across EC2, S3, Airflow, and Redshift data workloads; shortened computation time by 70% through transformation, modeling, and partitioned storage.</li>
+                <li>Migrated workloads to AWS and built CI/CD pipelines with unit and integration tests for production releases.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Reinforcement Learning for Algorithmic Paper Trading</h3>
+                <p>Applied Proximal Policy Optimization (PPO) to DOW 30 paper trading via Alpaca; grew a simulated $1M to $1.084M.</p>
+            </div>
+            <div class="project">
+                <h3>Performance Comparison of Deep Neural Networks for classification of Indian Coins</h3>
+                <p>Achieved 97% classification accuracy using transfer learning; evaluated 10 plus CNN architectures for coin recognition.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <ul>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+                <li>REST APIs</li>
+                <li>FastAPI</li>
+                <li>Flask</li>
+                <li>LLMs</li>
+                <li>Agentic AI</li>
+                <li>RAG</li>
+                <li>LangChain</li>
+                <li>MCP</li>
+                <li>FAISS</li>
+                <li>MongoDB</li>
+                <li>Snowflake</li>
+                <li>Databricks</li>
+                <li>Elasticsearch/Kibana</li>
+                <li>AWS</li>
+                <li>Docker</li>
+                <li>Kubernetes</li>
+                <li>Airflow</li>
+                <li>CI/CD</li>
+                <li>Git</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <h3>Arizona State University — Master of Computer Science; GPA: 3.97/4.00 (May 2025)</h3>
+            <h3>Ahmedabad University — B.Tech., Information and Communication Technology (May 2022)</h3>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>varshilshah0203@gmail.com</p>
+            <p>602-517-2465</p>
+            <p><a href="https://github.com/varshil1">GitHub</a> | <a href="https://www.linkedin.com/in/varshil-shah-505610187/">LinkedIn</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Varshil Shah</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for smooth scrolling (optional)
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('nav a');
+
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.hash.substring(1);
+                    const targetElement = document.getElementById(targetId);
+
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 50,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

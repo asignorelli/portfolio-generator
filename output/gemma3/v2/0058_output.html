@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesh Angadi - DevOps Engineer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1e1e1e;
+            color: #f0f0f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #282828;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            color: #007bff;
+        }
+
+        section {
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 0.5rem;
+        }
+
+        .project {
+            margin-bottom: 1.5rem;
+            border: 1px solid #333;
+            padding: 1rem;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+            color: #007bff;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #333;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #282828;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+        }
+
+        /* Animation - subtle pulse */
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        h2 {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Ganesh Angadi</h1>
+        <p>DevOps Engineer</p>
+    </header>
+
+    <section>
+        <div class="container">
+            <h2>About Me</h2>
+            <p>DevOps-focused Computer Science student with hands-on experience building observability, deployment automation, and real-time backend systems.  I'm passionate about reliability engineering, fault isolation, and infrastructure automation, and I recently won first place in an MCP-based systems engineering hackathon.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>Linux</li>
+                <li>AWS EC2</li>
+                <li>Docker</li>
+                <li>Terraform</li>
+                <li>GitHub Actions</li>
+                <li>Node.js</li>
+                <li>PostgreSQL</li>
+                <li>Neo4j</li>
+                <li>Redis</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>Software Engineering Intern - Kridtech</h3>
+            <p>July 2026 – Present</p>
+            <ul>
+                <li>Developing the Vaniger calling subsystem, a production-grade telephony architecture integrating Telnyx, Socket.IO, and backend microservices.</li>
+                <li>Architected an agent presence state machine and managed real-time call lifecycle data synchronization using Telnyx webhooks.</li>
+                <li>Implemented business logic for call routing, billing pipelines, and live transcript streaming workflows.</li>
+            </ul>
+
+            <h3>AI & Machine Learning Intern - Artsy Technologies Pvt Ltd</h3>
+            <p>May 2026 – June 2026</p>
+            <ul>
+                <li>Contributed to Python-based machine learning projects, collaborating on model development and integration for real-world applications.</li>
+                <li>Worked with engineering teams to translate ML solutions into deployable software components.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Fortis-CI</h3>
+                <p>Technologies: Node.js, Neo4j, Redis, Next.js, GitHub Actions</p>
+                <p>Designed a centralized deployment observability platform to track CI/CD execution across repositories. Implemented graph-based dependency modeling to support deployment tracing and failure analysis. Developed GitHub webhook ingestion for reliable collection of deployment metadata.</p>
+            </div>
+
+            <div class="project">
+                <h3>Fortis Ecosystem</h3>
+                <p>Technologies: Rust, TypeScript, Tauri, Kotlin, Bash, C</p>
+                <p>Developed a comprehensive privacy-first security suite including mobile, desktop, CLI, and backend components, alongside dedicated lock, backup, and observability services. Implemented a unified Rust daemon (fortis-agent) exposing REST, Unix IPC, and gRPC for cross-platform integration. Secured with AES-256 vault encryption via SQLCipher, Ed25519 signatures, and zero-trust local pairing.</p>
+            </div>
+
+            <div class="project">
+                <h3>MY(suru) BUS</h3>
+                <p>Technologies: Node.js, PostgreSQL, React Native, Next.js, WebSockets</p>
+                <p>Built a real-time GPS tracking platform with &lt;2s latency using Node.js and WebSockets. Designed robust PostgreSQL schemas and implemented geofence-based stop detection.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Education</h2>
+            <p>Bachelor of Engineering (Computer Science)</p>
+            <p>Maharaja Institute of Technology Mysore (2023 – 2027)</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ganesh Angadi</p>
+    </footer>
+
+</body>
+</html>

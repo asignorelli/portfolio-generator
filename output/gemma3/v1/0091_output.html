@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yagyaraj Lodhi - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 2em 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        main {
+            padding: 2em;
+        }
+
+        section {
+            margin-bottom: 2em;
+            background-color: #fff;
+            padding: 1.5em;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 0.5em;
+        }
+
+        ul {
+            list-style: disc;
+            margin-left: 2em;
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .project-card {
+            border: 1px solid #ddd;
+            padding: 1em;
+            margin-bottom: 1em;
+            border-radius: 5px;
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            main {
+                padding: 1em;
+            }
+
+            section {
+                padding: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Yagyaraj Lodhi</h1>
+        <p>Development Engineer | AI Enthusiast</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>About Me</h2>
+            <p>I enjoy building things from scratch, particularly AI products and developer tools. I work across the full stack, from backend and LLM systems to React/Next.js, and I'm passionate about taking an idea from concept to a fully functional product.</p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <p>Currently, I'm a Development Engineer at Wavemaker.com, where I architected the core system enabling the export of low-code applications as production-ready React/Next.js applications. I also built a plugin for importing React components and rebuilt the studio preview infrastructure to achieve hot-reloading with significantly improved performance.  I'm also contributing to the development of AI agents to automate engineering tasks.</p>
+            <p>Previously, as a Founding Engineer at Rava.ai, I built the production backend from the ground up using Node.js/Express on GCP Cloud Run, handling user services, payments, LLM endpoints, and document indexing. I also designed a job queue for LLM batch processing and implemented a config-driven React form system that reduced server load by 40% and response times by 50%.</p>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project-card">
+                <h3>Trevyn</h3>
+                <p>I'm currently developing Trevyn, a GitHub App backend for AI-powered code reviews. It features async multi-agent analysis and incremental repository indexing, bringing typical PR analysis time down to around 30 seconds. The system uses Tree-sitter for syntax-aware parsing and vector search for repository context, enabling repository-level code reasoning. You can find it live at <a href="https://trevyn.dev">trevyn.dev</a>.</p>
+            </div>
+            <div class="project-card">
+                <h3>GhostNote</h3>
+                <p>I built GhostNote, a lightweight macOS teleprompter that keeps scripts next to the camera while recording. It includes features like click-through interaction, script tabs, autosave, and fully local storage.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <ul>
+                <li><strong>Languages:</strong> TypeScript, JavaScript</li>
+                <li><strong>Frontend:</strong> Next.js, React, TailwindCSS, TanStack Router, Micro Frontends</li>
+                <li><strong>Backend & APIs:</strong> Node.js, Express.js, Hono, FastAPI, REST APIs, Webhooks, BullMQ, GitHub Apps, Stripe/Razorpay</li>
+                <li><strong>AI/ML:</strong> RAG, AI Agents, LLM Integration, Embeddings, Vector Databases (Pinecone, pgvector), Semantic Search, OCR Pipelines</li>
+                <li><strong>Databases:</strong> PostgreSQL, MongoDB, Firestore, Neo4j, Redis, Drizzle ORM</li>
+                <li><strong>Infra:</strong> Docker, GCP/AWS, CI/CD, GitHub Actions, Turborepo, Grafana, Firebase</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Links</h2>
+            <ul>
+                <li><a href="https://linkedin.com/in/yagyaraj234">LinkedIn</a></li>
+                <li><a href="https://github.com/yagyaraj234">GitHub</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <script>
+        // You can add any JavaScript functionality here if needed
+    </script>
+
+</body>
+</html>

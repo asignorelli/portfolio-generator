@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wilson Costa - Senior Backend Engineer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #282828;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #007bff;
+        }
+
+        section {
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: #007bff;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .project {
+            border: 1px solid #333;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #007bff;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .skill-item {
+            background-color: #333;
+            color: #fff;
+            padding: 0.5rem 1rem;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #282828;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .container {
+                padding: 0 0.5rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .project {
+            transform: translateY(20px);
+            opacity: 0;
+            transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+        }
+
+        .project.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Wilson Costa</h1>
+        <p>Senior Backend Engineer | Distributed Systems | Cloud-Native Platforms</p>
+    </header>
+
+    <section id="summary">
+        <div class="container">
+            <h2>Summary</h2>
+            <p>Senior Backend Engineer with 5 years specializing in high-throughput distributed systems and performance-critical data pipelines. Proven track record transforming legacy batch workflows into real-time streaming architectures and optimizing production systems from minutes to milliseconds. Experience working with cross-functional and geographically distributed teams; fluent in English (C2).</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <div>
+                <h3>Senior Backend Engineer | Scrum Master</h3>
+                <p>BMW - Critical Techworks (Devoteam)​ - February 2023 – November 2025</p>
+                <ul>
+                    <li>Platform serving internal systems processing millions of records daily.</li>
+                    <li>Senior backend engineer working on a distributed microservices platform built with Quarkus and PostgreSQL, deployed on Kubernetes with CI/CD pipelines and infrastructure automation (Terraform/Terragrunt on Azure).</li>
+                    <li>Served as Scrum Master in a team of 7 engineers, facilitating sprint ceremonies and coordinating cross-functional delivery in hybrid and remote environments while maintaining full engineering responsibilities.</li>
+                    <li>Led the design of a Kafka-based async migration pipeline processing thousands of ~2MB events in near real-time, replacing legacy batch workflows and eliminating processing bottlenecks.</li>
+                    <li>Re-architected import pipelines using optimized SQL strategies and in-memory graph traversal, achieving an 80× performance improvement (20 minutes to 15 seconds per event) and reducing full migration timelines from multiple days to a few hours.</li>
+                    <li>Designed advanced PostgreSQL partitioning and indexing strategies, achieving ~500ms queries on 10M+ row tables.</li>
+                    <li>Implemented complex scheduled processing and logical selection engines enabling millions of vehicle variant assignments to be filtered without combinatorial explosion.</li>
+                    <li>Improved reliability of multi-service deployments by redesigning CI/CD workflows and production rollout strategies reducing build times by 20%.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Fullstack Engineer</h3>
+                <p>BMW - Critical Techworks (Devoteam)​ - October 2021 - February 2023</p>
+                <ul>
+                    <li>Delivered fullstack features for a modular dashboard ecosystem supporting real-time widgets and third-party integrations.</li>
+                    <li>Designed and built APIs using Quarkus and NestJS with GraphQL, PostgreSQL, and CosmosDB.</li>
+                    <li>Designed and delivered modular widgets used by 1000+ active users.</li>
+                    <li>Maintained Kubernetes deployments using Helmfile, Jenkins, and ArgoCD pipelines.</li>
+                    <li>Led Angular migration from v12 to v14 with internal component library modernization.</li>
+                    <li>Designed high-performance APIs consistently achieving sub-second response times.</li>
+                    <li>Implemented CMS integration via Strapi for dynamic content delivery.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Fullstack Engineer</h3>
+                <p>Ellucian - Morphis Tech (Devoteam)​ - March 2021 - September 2021</p>
+                <ul>
+                    <li>Modernized legacy Oracle Forms systems into web-based platforms.</li>
+                    <li>Built AngularJS frontends and Groovy/Grails backend APIs.</li>
+                    <li>Refactored business-critical logic for reliability and performance.</li>
+                    <li>Rebuilt data workflows using JSON APIs for improved frontend/backend integration.</li>
+                    <li>Optimized database access and API performance in Oracle SQL systems.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skill-list">
+                <div class="skill-item">Java</div>
+                <div class="skill-item">SQL</div>
+                <div class="skill-item">TypeScript</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">Kotlin</div>
+                <div class="skill-item">Quarkus</div>
+                <div class="skill-item">Spring Boot</div>
+                <div class="skill-item">NodeJS</div>
+                <div class="skill-item">Kafka</div>
+                <div class="skill-item">GraphQL</div>
+                <div class="skill-item">NestJS</div>
+                <div class="skill-item">Kubernetes</div>
+                <div class="skill-item">Docker</div>
+                <div class="skill-item">Azure</div>
+                <div class="skill-item">AWS</div>
+                <div class="skill-item">PostgreSQL</div>
+                <div class="skill-item">MongoDB</div>
+                <div class="skill-item">Angular</div>
+                <div class="skill-item">React</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project visible">
+                <h3>Shining Code – E-commerce Platform</h3>
+                <p>Fullstack marketplace platform with product management features. <a href="http://shining-code.onrender.com">Live demo</a> | <a href="https://github.com/WilsonRCosta/shining-code">Repository</a></p>
+            </div>
+            <div class="project visible">
+                <h3>Travel Planner App</h3>
+                <p>Fullstack platform to find and reserve restaurants and hotels. <a href="https://github.com/WilsonRCosta/travel-planner-api">API</a> | <a href="https://github.com/WilsonRCosta/travel-planner-app">UI</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Wilson Costa. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const projects = document.querySelectorAll('.project');
+            projects.forEach(project => {
+                project.classList.add('visible');
+            });
+        });
+    </script>
+
+</body>
+</html>

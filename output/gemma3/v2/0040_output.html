@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahdi Salek - Front-End Developer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #444;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px 0;
+            background: #fff;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        section h2 {
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            nav a {
+                display: block;
+                padding: 10px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .project {
+            transform: translateY(20px);
+            opacity: 0;
+            transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+        }
+
+        .project.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Mahdi Salek</h1>
+            <p>Senior Front-End Developer</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Senior Front-End Developer with 7+ years of experience building scalable web applications with Vue.js, Nuxt, Vuetify, and TypeScript. Modernized an ERP platform for Swedish industrial companies, migrating 100+ pages/modules and making pages load 60%+ faster with SSR and code splitting. Experienced in owning features end-to-end, from client requirements and product decisions to UI design and delivery, working with product, UI/UX, backend, and international teams in startup and enterprise environments.</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>WEBBist AB</h3>
+            <p><strong>Senior Front-End Developer</strong> | Stockholm, Sweden (Remote) | Nov 2023 - Present</p>
+            <ul>
+                <li>Led the front-end modernization of an ERP platform used by industrial companies across Sweden, rebuilding it with Vue, Nuxt, TypeScript, Pinia, and Vuetify and migrating 100+ pages/modules to a maintainable architecture.</li>
+                <li>Implemented Server-Side Rendering (SSR), code splitting, and lazy loading, cutting page load time from 5s to under 2s (60%+ faster), improving Core Web Vitals, and reducing initial bundle size by 75% (2 MB to 0.5 MB).</li>
+                <li>Cut front-end code complexity by consolidating 40+ duplicated components and 15 form patterns into a shared component library, removing ~70% of the code in the migrated modules (by lines of code).</li>
+                <li>Established development standards, reusable UI patterns, and front-end best practices, reducing PR review time by 50% and shortening onboarding for new developers to 2 weeks.</li>
+                <li>Redesigned and shipped 5+ major features for IDEX25, a work-environment safety platform, working directly with the client to define requirements and product flows for shift scheduling, project management, report generation, and notification and ticketing systems. Planned, estimated, and coordinated front-end delivery as one of two developers, owning ~90% of the work.</li>
+                <li>Championed CI/CD pipeline integration using GitHub Actions and Docker, reducing deployment errors by 30% and increasing release velocity by 5x.</li>
+            </ul>
+
+            <h3>PROCYCONS</h3>
+            <p><strong>Front-End Developer</strong> | Frankfurt, Germany (Remote) | Feb 2023 - Jul 2023</p>
+            <ul>
+                <li>Developed the core front-end of the MVP for a sustainability platform that assesses carbon footprint and reports environmental impact, delivering 3+ core features that supported early customer onboarding.</li>
+                <li>Enabled rapid product validation with 10+ reusable components and responsive Vue.js interfaces.</li>
+                <li>Translated stakeholder requirements into scalable user-facing solutions, integrating REST APIs across 20+ core workflows.</li>
+            </ul>
+
+            <h3>Freelance Front-End Developer</h3>
+            <p>Oct 2018 - Jan 2023</p>
+            <ul>
+                <li>Delivered 10+ web application projects for startups and businesses across fintech, e-commerce, and real estate.</li>
+                <li>Engineered maintainable Vue.js applications with reusable UI components and API integrations, collaborating with 6 cross-functional teams of designers, backend developers, and PMs in agile sprints.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project visible">
+                <h3>ICE E-Shop</h3>
+                <p>Architected and developed the complete backend for a fully containerized E-Shop Application. Designed a secure RESTful API featuring JWT authentication, relational database mapping via Hibernate, integrated Swagger UI documentation, and connected a modern React frontend.</p>
+            </div>
+            </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>Vue.js</li>
+                <li>Nuxt.js</li>
+                <li>Vuetify.js</li>
+                <li>TypeScript</li>
+                <li>JavaScript</li>
+                <li>Pinia</li>
+                <li>Vue Router</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>SCSS</li>
+                <li>SSR</li>
+                <li>Docker</li>
+                <li>Git</li>
+                <li>REST APIs</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <p><strong>Associate Degree in IT Engineering</strong> | University of Kashan | 2016 - 2018</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:mahdi.6n@gmail.com">mahdi.6n@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://linkedin.com/in/mahdi-s24/">linkedin.com/in/mahdi-s24/</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Mahdi Salek</p>
+        </div>
+    </footer>
+
+    <script>
+        const projects = document.querySelectorAll('.project');
+
+        projects.forEach((project, index) => {
+            setTimeout(() => {
+                project.classList.add('visible');
+            }, index * 150); // Stagger the animation
+        });
+    </script>
+</body>
+</html>

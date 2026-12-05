@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahib Hernández - Software Engineer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #444;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px 0;
+            background: #fff;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        section h2 {
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            nav a {
+                display: block;
+                padding: 10px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sahib Hernández</h1>
+        <p>Software Engineer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Software Engineer with 4+ years of experience in production environments. Proficient in React, Next.js, Node.js, and cloud-based platforms, with a strong track record of optimizing performance and designing efficient and maintainable systems. Experienced in Full-Stack development, database optimization and AI tools for ongoing support. Passionate about building simple and reliable solutions that solve real-world problems.</p>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <div>
+                <h3>High Specialty Medical Center</h3>
+                <p><strong>Software Engineer</strong> | Apr 2023 – Present</p>
+                <ul>
+                    <li>Developed and maintained microservices architecture across multiple departments, improving the main administrative clinical integral system modularity and scalability.</li>
+                    <li>Performed unit, integration and e2e tests over system modules and microservices improving quality and reliability of delivered code.</li>
+                    <li>Developed and deployed a scalable web platform supporting 8,000+ users for an annual medical congress event, achieving high availability using React, Firebase, MySQL, Github Pages, Squarespace and AWS services.</li>
+                    <li>Built backend services with Node.js and integrated RESTful APIs, improving data processing efficiency and reducing response times by up to 40%.</li>
+                    <li>Designed and implemented QR-based attendance tracking systems using Python, enabling automated validation and reducing manual processes by up to 80%.</li>
+                    <li>Automated generation and distribution of attendance certificates using Python and Canvas, reducing manual processing time significantly.</li>
+                    <li>Optimized database queries and workflows, enhancing reporting performance and reducing execution time significantly.</li>
+                    <li>Led database restructuring and migration efforts through ETL processes, improving system performance and enabling future feature scalability.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Electronic Government Subdirectorate</h3>
+                <p><strong>Software Engineer (Contract)</strong> | Nov 2025 – Jan 2026</p>
+                <ul>
+                    <li>Developed a cross-platform mobile application “Xalapa Movil” using React Native and Expo, delivering consistent experience on Android and iOS.</li>
+                    <li>Built and optimized multiple application screens with efficient state management, improving performance and user experience.</li>
+                    <li>Integrated backend services via RESTful APIs, ensuring seamless data communication and system reliability.</li>
+                    <li>Identified and resolved critical issues, reducing application errors and improving overall stability.</li>
+                    <li>Collaborated with multidisciplinary teams, contributing to project delivery from initial design to deployment.</li>
+                    <li>Provided mentorship and technical guidance to junior developers, promoting best coding practices and code quality.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>National Laboratory of Advanced Informatics</h3>
+                <p><strong>Cloud Engineer</strong> | Feb 2022 – Dec 2022</p>
+                <ul>
+                    <li>Deployed academic applications in cloud platforms (AWS, Azure, Heroku).</li>
+                    <li>Analyzed and refactored code of applications built on different frameworks.</li>
+                    <li>Managed and implemented JBoss (WildFly) server for hosting Java applications on AWS.</li>
+                    <li>Tested and debugged application code using SonarQube, improving code quality and maintainability.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>ICE E-Shop</h3>
+                <p>Java, Spring Boot, Docker, JWT Auth, React</p>
+                <p>Architected and developed the complete backend for a fully containerized E-Shop Application. Designed a secure RESTful API featuring JWT authentication, relational database mapping via Hibernate, integrated Swagger UI documentation, and connected a modern React frontend.</p>
+            </div>
+            <div class="project">
+                <h3>Xalapa Movil</h3>
+                <p>React Native, Expo</p>
+                <p>Developed a cross-platform mobile application delivering consistent experience on Android and iOS.</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills">
+                <ul>
+                    <li>JavaScript</li>
+                    <li>TypeScript</li>
+                    <li>Python</li>
+                    <li>PHP</li>
+                    <li>React</li>
+                    <li>Next.js</li>
+                    <li>Node.js</li>
+                    <li>FastAPI</li>
+                    <li>MySQL</li>
+                    <li>Firebase</li>
+                    <li>AWS</li>
+                    <li>Docker</li>
+                    <li>Git</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div>
+                <h3>Veracruzana University</h3>
+                <p>Bachelor’s Degree, Computer Science | Aug 2018 – Dec 2023</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>rojeru.san1983@gmail.com</p>
+            <p>+52 228-191-4008</p>
+            <p><a href="https://www.linkedin.com/in/pressuredraper/">LinkedIn</a></p>
+            <p><a href="https://github.com/PressureDraper">GitHub</a></p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sahib Hernández</p>
+    </footer>
+
+    <script>
+        // Simple animation for sections
+        const sections = document.querySelectorAll('section');
+        sections.forEach(section => {
+            section.style.opacity = 0;
+            setTimeout(() => {
+                section.style.opacity = 1;
+            }, 200);
+        });
+    </script>
+
+</body>
+</html>

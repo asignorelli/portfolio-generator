@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zun Ul Noor - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 2rem;
+            background-color: #fff;
+            padding: 1.5rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 0.5rem;
+        }
+
+        .project {
+            margin-bottom: 1.5rem;
+            border: 1px solid #ddd;
+            padding: 1rem;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+            font-size: 1.2rem;
+        }
+
+        .project p {
+            margin-bottom: 0;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .skill {
+            background-color: #007bff;
+            color: #fff;
+            padding: 0.5rem 1rem;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem 0;
+            background-color: #333;
+            color: #fff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .skills {
+                flex-direction: column;
+            }
+
+            .skill {
+                width: 100%;
+                margin-right: 0;
+                margin-bottom: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Zun Ul Noor</h1>
+        <p>React & Next.js Project Portfolio</p>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>Summary</h2>
+            <p>Front End Developer with production experience building React/Next.js interfaces for a logistics SaaS platform, plus a MERN-stack background delivering full-stack SaaS features. Extending into applied AI and Python: shipped a Python automation pipeline integrating the Claude API for content generation, and an XGBoost-based ML web app for health risk prediction. Comfortable across the stack — from React UI to Python backends and model integration — with a track record of freelance delivery for external clients.</p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill">MERN Stack</div>
+                <div class="skill">Next.js</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS</div>
+                <div class="skill">Tailwind CSS</div>
+                <div class="skill">BootStrap</div>
+                <div class="skill">MUI</div>
+                <div class="skill">Python</div>
+                <div class="skill">Streamlit</div>
+                <div class="skill">REST APIs</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+
+            <div class="project">
+                <h3>Shipox — Delivery Management SaaS</h3>
+                <p>Live: <a href="http://shipox.com/">http://shipox.com/</a></p>
+                <p>Built and maintain React-based front-end features for Shipox, a logistics delivery management SaaS product.</p>
+            </div>
+
+            <div class="project">
+                <h3>Udrive — Car-Sharing / Vehicle Rental Platform</h3>
+                <p>Live: <a href="https://udrive.ae/en">https://udrive.ae/en</a></p>
+                <p>Developed responsive Next.js/Tailwind UI components for a car-sharing platform.</p>
+            </div>
+
+            <div class="project">
+                <h3>Tasarr — UAE to Pakistan Cross-Border Logistics</h3>
+                <p>Live: <a href="https://tasarr.com/">https://tasarr.com/</a></p>
+                <p>Frontend work on a logistics product experience involving dashboard-style workflows.</p>
+            </div>
+
+            <div class="project">
+                <h3>Zipped Docs — WordPress Plugin</h3>
+                <p>Live: <a href="https://wordpress.org/plugins/zipped-docs/">https://wordpress.org/plugins/zipped-docs/</a></p>
+                <p>Built a WordPress documentation plugin featuring a hierarchical table of contents and client-side search.</p>
+            </div>
+
+            <div class="project">
+                <h3>Personalized Healthcare Risk Prediction System</h3>
+                <p>Live: <a href="https://healthcareriskpridiction-zunulnoor.streamlit.app/">https://healthcareriskpridiction-zunulnoor.streamlit.app/</a></p>
+                <p>Built a machine learning web app predicting diabetes risk using XGBoost and Streamlit.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <p><strong>Front End Developer — Zip24</strong></p>
+            <p>Shipox — logistics SaaS delivery management platform</p>
+            <p><strong>Full-Stack Developer — E-Tech Solutions</strong></p>
+            <p>Developed full-stack SaaS features using the MERN stack.</p>
+            <p><strong>Freelance Developer — Independent / Multiple Clients</strong></p>
+            <p>Webflow site development and more.</p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <p><strong>BS, Computer Science</strong> — Federal Urdu University of Arts, Science and Technology (Expected 2027)</p>
+            <p><strong>Intermediate, Pre-Engineering</strong> — BIEK (2020-2022)</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Zun Ul Noor. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

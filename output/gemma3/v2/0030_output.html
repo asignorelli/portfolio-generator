@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malay Patra - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #282828;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #61dafb;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #61dafb;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        .project {
+            border: 1px solid #333;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            background-color: #1e1e1e;
+        }
+
+        .project h3 {
+            font-size: 1.4em;
+            margin-bottom: 5px;
+        }
+
+        .project p {
+            margin: 0;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .skill-list li {
+            background-color: #333;
+            color: #fff;
+            padding: 5px 10px;
+            margin-right: 5px;
+            margin-bottom: 5px;
+            border-radius: 4px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #282828;
+            border-radius: 8px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .project:hover {
+            transform: scale(1.05);
+            transition: transform 0.2s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="fade-in">Malay Patra</h1>
+            <p>Full-Stack Developer</p>
+        </header>
+
+        <section id="about">
+            <h2 class="fade-in">About Me</h2>
+            <p>Full-Stack Developer with strong backend expertise and a sharp eye for frontend development and UI/UX design. Built and operate a SaaS product with 10K+ users, while maintaining an open-source repository with 500+ GitHub stars. Experienced in building scalable systems and polished user experiences end to end.</p>
+        </section>
+
+        <section id="skills">
+            <h2 class="fade-in">Skills</h2>
+            <ul class="skill-list">
+                <li>React</li>
+                <li>Next.js</li>
+                <li>TypeScript</li>
+                <li>Tailwind CSS</li>
+                <li>Vite</li>
+                <li>Node.js</li>
+                <li>Python</li>
+                <li>Express.js</li>
+                <li>REST APIs</li>
+                <li>GraphQL</li>
+                <li>OAuth</li>
+                <li>Docker</li>
+                <li>DigitalOcean</li>
+                <li>Heroku</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Figma</li>
+                <li>Rive</li>
+                <li>VS Code</li>
+                <li>Cursor</li>
+                <li>Codex</li>
+            </ul>
+        </section>
+
+        <section id="experience">
+            <h2 class="fade-in">Experience</h2>
+            <div class="project">
+                <h3>Xocket Labs, Design Engineer</h3>
+                <p>Aug 2026 - present</p>
+                <p>Design polished product visuals across dashboards, UI components, and landing pages, with strong visual presentation tailored for social media and product marketing. Create dashboard templates and reusable UI components for Watermelon Studio, an open-source UI library with 500+ GitHub stars. Design mobile applications and landing pages for international clients, turning product requirements into clean, modern, and user-focused interfaces.</p>
+            </div>
+            <div class="project">
+                <h3>FameSpeak, Co-Founder</h3>
+                <p>Mar 2026 - present</p>
+                <p>Co-founding FameSpeak, a TTS platform with 10k+ users, and led most of the product's end-to-end development across frontend, backend, and infrastructure. Built and maintained a large backend system with user management, background worker queues, API workflows, and paid subscription functionality. Deployed and operated the platform across Heroku and DigitalOcean VPS infrastructure, including hosting TTS models on GPU servers and managing production services.</p>
+            </div>
+            <div class="project">
+                <h3>Souloxy, SDE Intern</h3>
+                <p>May 2025 - Aug 2025</p>
+                <p>Migrated a large legacy frontend from Create React App and plain CSS to Vite, React, and Tailwind CSS, modernizing the codebase and improving the development workflow. Built and maintained Express.js backend APIs, including organization authentication and a timezone-aware availability system for clients, therapists, and clinics. Implemented an agentic AI-powered mental health support system and contributed to production features now used by real users on Souloxy.</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="fade-in">Projects</h2>
+            <div class="project">
+                <h3>FameSpeak</h3>
+                <p>Long-form text-to-speech platform that generates highly natural, human-like speech, used by 10K+ users. Built scalable backend infrastructure with worker queues, subscriptions, and user management. Deployed and served TTS models on GPU infrastructure across Heroku and DigitalOcean.</p>
+            </div>
+            <div class="project">
+                <h3>Bun UI</h3>
+                <p>A set of unique and animated React components you can install with one command starred by 20+ users. Built playful, interactive React components designed for easy reuse across modern web applications. Shared components on X, with one of them receiving like from the CEO of Vercel.</p>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2 class="fade-in">Education</h2>
+            <p>Jadavpur University, B.E. - Kolkata, India (2024 - 2028) - GPA: 7.5/10</p>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Malay Patra</p>
+        </footer>
+    </div>
+</body>
+</html>

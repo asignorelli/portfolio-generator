@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conor Crutchley - Front-End Developer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #444;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h1, h2, h3 {
+            color: #333;
+        }
+
+        .project {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .project a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Conor Crutchley</h1>
+        <p>Front-End Developer | React, TypeScript, JavaScript, Performance & UX Focused</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#courses">Courses</a>
+        <a href="#education">Education</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a focussed and determined developer with over 10 years of experience delivering modern, performant and user-centric web applications. Celebrated for my skills with React, Typescript and SEO as evidenced during my time as a web developer for Rightio Subcontractor Ltd. The combination of my years of experience and my ever-expanding skillset mean I’m a dependable candidate who can not only provide exciting new websites using the latest technologies but also optimise existing legacy sites to incorporate modern standards. Having been involved with all aspects of web development, I’m now looking for a role more focussed on front-end development where I can release the more creative skills I acquired during my Multimedia Computing degree.</p>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <h3>Web Developer - Rightio Subcontractor Ltd (7 Years)</h3>
+        <ul>
+            <li>Led the redevelopment of the company website using React (Gatsby.js), implementing a modular, component-based system to streamline responsive, accessible layouts across all devices and browsers boost scalability. This increased visitors and user engagement by 20%.</li>
+            <li>Integrated Directus CMS to separate front-end and content management, enabling non-technical team members to update site content, whilst reducing server-side processes by 90%.</li>
+            <li>Conducted thorough technical SEO optimisation, increasing the Semrush site audit score from 76 to 97, achieving higher organic rankings.</li>
+            <li>Increased Lighthouse performance scores from an average of 50-60 to of 97-100 on desktop and 86-92 on mobile.</li>
+            <li>Migrated the legacy codebase from JavaScript to TypeScript, improving type safety and reducing bugs by 30%.</li>
+            <li>Set up an automated CI/CD pipeline using GitHub Actions and Azure, supporting safer and faster deployments and increasing efficiency by 60%.</li>
+            <li>Overhauled the company’s customer review process, leading to the Google Review rating rising from 1.2 to 3.6 within 6 months.</li>
+        </ul>
+
+        <h3>Web Applications Developer - Recruitive Ltd (5 Years)</h3>
+        <ul>
+            <li>Handled over 200 integrations between the multi-job posting service and various sites using HTTP requests, APIs, and XML Feeds.</li>
+            <li>Developed over 100 custom responsive widgets and WordPress plugins for recruitment clients and companies, including Scania, Volvo, and The Works, integrating job data seamlessly and matching branding guidelines thus improving their careers pages and user application experiences.</li>
+            <li>Initiated job failure monitoring and admin interface updates, allowing internal teams to proactively handle posting issues, increasing efficiency and customer satisfaction by 80%.</li>
+            <li>Introduced multi-threading to the .NET job posting service, improving the rates jobs were posted to sites by over 600%.</li>
+            <li>Mentored 2 junior developers, teaching them how to do integrations, monitor failed job postings, implement widgets and WordPress plugins.</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Rightio Website Redevelopment</h3>
+            <p>Built using Gatsby.js, Directus as the Headless CMS, a .Net Core API for the backend, and hosted on an Azure Static Web App. <a href="https://www.rightio.co.uk/">View Live</a></p>
+        </div>
+        <div class="project">
+            <h3>TanTracker</h3>
+            <p>Follow along project for TanStack Start course that uses TanStack, neon, Shadcn, and Tailwind to provide a way of tracking their transactions. <a href="https://tantracker-course-rho.vercel.app/">View Live</a></p>
+        </div>
+        <div class="project">
+            <h3>Astro JS Portfolio</h3>
+            <p>Follow-along project for Astro JS course. <a href="https://github.com/ConorCrutchley/astro-portfolio">View Source</a></p>
+        </div>
+        <div class="project">
+            <h3>CSS Art Gallery</h3>
+            <p>Showcase of artwork made entirely with CSS. <a href="https://github.com/ConorCrutchley/css-art-gallery">View Source</a></p>
+        </div>
+        <div class="project">
+            <h3>The Kata Dojo</h3>
+            <p>Final year project for Multimedia Computing degree at Staffordshire University. The project aimed to showcase not just skills with HTML, CSS and JavaScript, but also skills in animations and graphics as well. <a href="https://github.com/ConorCrutchley/The-Kata-Dojo">View Source</a></p>
+        </div>
+        <div class="project">
+            <h3>Full Circle Martial Arts Website</h3>
+            <p>The first site I built as part of my BTEC IT project for my karate club. <a href="https://github.com/ConorCrutchley/Full-Circle-Website">View Source</a></p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li><strong>Front-End Development:</strong> React, Gatsby.js, Next.js, Astro.js, TanStack Start, HTML5, CSS3, TypeScript, JavaScript (ES6+), Responsive Design, Accessibility (WCAG), Component Architecture</li>
+            <li><strong>CMS & Integrations:</strong> Directus, WordPress, REST APIs, SEO, Structured Data, Cross-Browser Compatibility</li>
+            <li><strong>DevOps & Tools:</strong> Git, GitHub Actions, Azure DevOps, CI/CD Pipelines, Lighthouse, Visual Studio Code, Visual Studio</li>
+            <li><strong>Back-End Development:</strong> C#, Visual Basic, .NET, Entity Framework, SQL, PHP, MySQL, ColdFusion</li>
+        </ul>
+    </section>
+
+    <section id="courses">
+        <h2>Courses</h2>
+        <ul>
+            <li>React - The Complete Guide (including Hooks, React Router, Redux)</li>
+            <li>Gatsby.js 3 Tutorial and Projects Course</li>
+            <li>TanStack Start – The NEW Full-Stack React JS Framework</li>
+            <li>Astro JS 101: Build Blazing Fast Frontends</li>
+            <li>Understanding TypeScript</li>
+            <li>Creative CSS Drawing Course: Make Art With CSS</li>
+            <li>GitHub Actions - The Complete Guide</li>
+            <li>Clean Code</li>
+            <li>JavaScript Unit Testing - The Practical Guide</li>
+            <li>DESIGN RULES: Principles + Practices for Great UI Design</li>
+            <li>Various SEO courses from Semrush Academy</li>
+            <li>St John's Ambulance First Aid at Work</li>
+        </ul>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <h3>BSc (Hons) Multimedia Computing - Staffordshire University (2011 – 2015)</h3>
+        <p>Graduated with First Class Honours programming. My degree covered a broad range of subjects including computer programming, web development, graphic design, and 2D/3D animation.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Conor Crutchley</p>
+    </footer>
+
+    <script>
+        // Simple animation for scrolling effect
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight * 0.8) {
+                    section.classList.add('fadeIn');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

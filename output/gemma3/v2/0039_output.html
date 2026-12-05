@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahesh Darapureddy - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #444;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h1, h2, h3 {
+            color: #333;
+        }
+
+        .project {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+            section {
+                margin: 10px;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mahesh Darapureddy</h1>
+        <p>Full-Stack Developer | AI Enthusiast</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I'm a passionate full-stack developer with a strong interest in Artificial Intelligence.  I'm currently pursuing my B.Tech in Electronics and Communication Engineering, and I enjoy building innovative web applications. I'm proficient in languages like Python, Java, and JavaScript, and I'm experienced with frameworks like Next.js and Flask. I'm eager to contribute to challenging projects and continue learning in the ever-evolving world of technology.</p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Multi-Modal AI Chatbot</h3>
+            <p>Built an intelligent multi-modal chatbot with real-time chat, dynamic UI, and integrated user authentication. Implemented role-based access to view detailed user analytics and added MongoDB to store request/response counts. Technologies used: Next.js, Python, MongoDB, Clerk Authentication, GPT-4.1, GPT-4o-mini, Gemini 2.0 Pro, DeepSeek V3.</p>
+            <a href="https://chat.bvcits.dev/">Live Demo</a>
+        </div>
+
+        <div class="project">
+            <h3>AI Analyzer</h3>
+            <p>Developed a smart web app for analyzing documents (PDF, TXT, DOCX) and URLs using LLMs and RAG (LangChain + RetrievalQA). Implemented semantic search, web scraping (BeautifulSoup), and a scalable full-stack architecture. Technologies used: Next.js, FastAPI, LangChain, HuggingFace Embeddings, GPT-4.1, BeautifulSoup, Clerk.</p>
+            <a href="https://chatai.bvcits.dev/">Live Demo</a>
+        </div>
+
+        <div class="project">
+            <h3>Diabetes Predictor</h3>
+            <p>Engineered a predictive web application to assess diabetes risk using trained machine learning models. Integrated PDF report generation and secure user profile management with Clerk authentication. Technologies used: Next.js, Flask, MongoDB, Machine Learning, Clerk.</p>
+            <a href="https://diabetes.bvcits.dev/">Live Demo</a>
+        </div>
+
+        <div class="project">
+            <h3>Kidney Stone Detection</h3>
+            <p>Developed a deep learning model using Convolutional Neural Networks to classify kidney ultrasound images. Achieved accurate detection by training on a labeled dataset with medical imaging data. Technologies used: HTML, CSS, JS, Flask, TensorFlow/Keras, CNN, Deep Learning.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+            <li>Python</li>
+            <li>Java</li>
+            <li>C</li>
+            <li>JavaScript</li>
+            <li>SQL</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Next.js</li>
+            <li>Flask</li>
+            <li>MongoDB</li>
+            <li>ServiceNow</li>
+            <li>Git</li>
+            <li>GitHub</li>
+        </ul>
+    </section>
+
+    <section id="experience">
+        <h2>Internships</h2>
+        <ul>
+            <li><b>Python Development</b> - AICTE</li>
+            <li><b>Python Full Stack</b> - Eduskills</li>
+            <li><b>Frontend Development</b> - AICTE</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:maheshdarapureddy15@gmail.com">maheshdarapureddy15@gmail.com</a></p>
+        <p>Phone: +91 9989461519</p>
+        <p><a href="https://www.linkedin.com/in/mahesh-darapureddy-a976a6321">LinkedIn</a> | <a href="https://github.com/MaheshDarapureddy15">GitHub</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Mahesh Darapureddy. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lamine Neggazi - Web Developer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #444;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px 0;
+            background: #fff;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        section h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Lamine Neggazi</h1>
+            <p>Web Developer</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#profile">Profile</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="profile">
+        <div class="container">
+            <h2>Profile</h2>
+            <p>I am a skilled and professional Web Developer with approximately 4 years of experience in Web development, software engineering, testing, documentation, etc. I have a strong desire to continue learning and staying updated with new technologies.</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>Freelance - WEB DEVELOPER (2020 - Now)</h3>
+            <ul>
+                <li>DashRecours - A full-stack web application for managing student appeals using PHP, JavaScript, jQuery, and more...</li>
+                <li>hotel21 - A web template for booking rooms in a hotel using ReactJS and ChakraUI.</li>
+                <li>SGT - Website for Société Géante en Travaux using ReactJS and TailwindCSS.</li>
+                <li>Qafilaty - A Platform for tracking packages using ReactJS, GraphQL and MaterialUI.</li>
+                <li>Landy - Landy is a web template built using ReactJS and TailwindCSS.</li>
+                <li>peakville - A retro-terminal web application using ReactJS and TailwindCSS.</li>
+                <li>STP - A Third-Party Payment System enables employees and their dependents to easily access healthcare services.</li>
+            </ul>
+            <h3>PART-TIME PROFESSOR (2022 - 2023)</h3>
+            <p>University of boumerdes - Information Technology.</p>
+            <h3>IT ENGINEER (2024 - NOW)</h3>
+            <p>SONATRACH</p>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <h3>MASTER'S DEGREE (2022)</h3>
+            <p>Information Systems and Software Engineering - University of Boumerdes</p>
+            <h3>BACHELOR'S DEGREE (2020)</h3>
+            <p>Tecnicum Sidi Moussa - BACCALAUREAT OF TECHNOLOGY</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>Software development</li>
+                <li>Requirements gathering</li>
+                <li>Unit testing</li>
+                <li>Agile development</li>
+                <li>Code optimization</li>
+                <li>Documentation</li>
+                <li>Collaboration</li>
+                <li>Automation</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>DashRecours</h3>
+                <p>A full-stack web application for managing student appeals using PHP, JavaScript, jQuery, and more...</p>
+            </div>
+            <div class="project">
+                <h3>hotel21</h3>
+                <p>A web template for booking rooms in a hotel using ReactJS and ChakraUI.</p>
+            </div>
+            <div class="project">
+                <h3>SGT</h3>
+                <p>Website for Société Géante en Travaux using ReactJS and TailwindCSS.</p>
+            </div>
+            <div class="project">
+                <h3>Qafilaty</h3>
+                <p>A Platform for tracking packages using ReactJS, GraphQL and MaterialUI.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>Email: neggazimedlamine@gmail.com</p>
+            <p>Phone: +213 794696605</p>
+            <p><a href="https://lamine.cc">Portfolio: Lamine.cc</a></p>
+            <p><a href="https://github.com/nemo256">GitHub: github.com/nemo256</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Lamine Neggazi</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple animation for sections
+        const sections = document.querySelectorAll('section');
+        sections.forEach(section => {
+            section.style.opacity = 0;
+            setTimeout(() => {
+                section.style.opacity = 1;
+            }, 200);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wilson Costa - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 2em 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 2em;
+            background-color: #fff;
+            padding: 1.5em;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 0.5em;
+        }
+
+        ul {
+            list-style: disc;
+            margin-left: 20px;
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .project {
+            margin-bottom: 1em;
+            border: 1px solid #ddd;
+            padding: 1em;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Wilson Costa</h1>
+        <p>Senior Backend Engineer | Distributed Systems | Cloud-Native Platforms</p>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>About Me</h2>
+            <p>I'm a Senior Backend Engineer with 5 years of experience specializing in high-throughput distributed systems and performance-critical data pipelines. I've focused on transforming legacy batch workflows into real-time streaming architectures, and I'm passionate about optimizing production systems – I've helped reduce critical data import latency from 20 minutes to just 15 seconds. I enjoy working with cross-functional teams and am fluent in English.</p>
+        </section>
+
+        <section>
+            <h2>Professional Experience</h2>
+            <h3>Senior Backend Engineer | Scrum Master</h3>
+            <p>BMW - Critical Techworks (Devoteam) - February 2023 – November 2025</p>
+            <p>I worked on a distributed microservices platform built with Quarkus and PostgreSQL, deployed on Kubernetes with CI/CD pipelines and infrastructure automation using Terraform/Terragrunt on Azure. As Scrum Master for a team of 7, I facilitated sprint ceremonies and coordinated delivery while maintaining full engineering responsibilities. I led the design of a Kafka-based async migration pipeline processing thousands of ~2MB events, replacing legacy batch workflows. I also re-architected import pipelines with optimized SQL and in-memory graph traversal, achieving an 80x performance improvement.  Furthermore, I designed PostgreSQL partitioning and indexing strategies achieving ~500ms queries on 10M+ row tables, and improved reliability of deployments by redesigning CI/CD workflows, reducing build times by 20%.</p>
+
+            <h3>Fullstack Engineer</h3>
+            <p>BMW - Critical Techworks (Devoteam) - October 2021 - February 2023</p>
+            <p>I delivered fullstack features for a modular dashboard ecosystem supporting real-time widgets and third-party integrations. I designed and built APIs using Quarkus and NestJS with GraphQL, PostgreSQL, and CosmosDB, and delivered modular widgets used by 1000+ active users. I maintained Kubernetes deployments using Helmfile, Jenkins, and ArgoCD pipelines, and led an Angular migration from v12 to v14 with component library modernization.</p>
+
+            <h3>Fullstack Engineer</h3>
+            <p>Ellucian - Morphis Tech (Devoteam) - March 2021 - September 2021</p>
+            <p>I modernized legacy Oracle Forms systems into web-based platforms, building AngularJS frontends and Groovy/Grails backend APIs. I refactored business-critical logic for reliability and performance, and rebuilt data workflows using JSON APIs for improved frontend/backend integration.</p>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Shining Code – E-commerce Platform</h3>
+                <p>Fullstack marketplace platform with product management features.</p>
+                <p>Live demo: <a href="http://shining-code.onrender.com">shining-code.onrender.com</a> | Repository: <a href="https://github.com/WilsonRCosta/shining-code">github.com/WilsonRCosta/shining-code</a></p>
+                <p>I designed and implemented a Node.js/Express backend, building RESTful APIs for product catalog, cart, authentication, and admin operations. I engineered a JWT authentication system with access/refresh token rotation and middleware-based authorization, improving session reliability and API security. I also implemented media storage in MongoDB GridFS and designed file upload pipelines using Multer.</p>
+            </div>
+
+            <div class="project">
+                <h3>Travel Planner App</h3>
+                <p>Fullstack platform to find and reserve restaurants and hotels.</p>
+                <p>API: <a href="https://github.com/WilsonRCosta/travel-planner-api">github.com/WilsonRCosta/travel-planner-api</a> | UI: <a href="https://github.com/WilsonRCosta/travel-planner-app">github.com/WilsonRCosta/travel-planner-app</a></p>
+                <p>I developed a travel management REST API using Java Spring Boot 3.0, PostgreSQL, Firebase, and JWT authentication, integrating TripAdvisor API for real-time hotel and restaurant data with caching optimization. I built a comprehensive reservation system with admin approval workflows, user favorites, review management, and Q&A functionality, implementing role-based access control for secure multi-user operations.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <p><strong>Instituto Superior de Engenharia, Lisbon (ISEL)</strong></p>
+            <p>Bachelor’s Degree in Informatics and Computer Engineering – 2016 - 2020</p>
+            <p>Master’s coursework completed (1 year) - Focus: Software Engineering, Distributed Systems, Cybersecurity</p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul>
+                <li><strong>Programming Languages:</strong> Java, SQL, TypeScript, JavaScript, Kotlin</li>
+                <li><strong>Backend & Frameworks:</strong> Quarkus, Spring Boot, NodeJS, Kafka, GraphQL, NestJS</li>
+                <li><strong>Cloud & DevOps:</strong> Kubernetes, Docker, Azure, AWS, GitHub Actions, Terraform, Helm, Jenkins, Grafana</li>
+                <li><strong>Databases:</strong> PostgreSQL, MySQL, MongoDB, Elasticsearch, CosmosDB, Oracle SQL</li>
+                <li><strong>Frontend:</strong> Angular, React</li>
+                <li><strong>System Design:</strong> Microservices, distributed systems, CI/CD, performance optimization, API design, event-driven architecture, scalability, observability, monitoring</li>
+                <li><strong>Spoken Languages:</strong> Portuguese (native), English (fluent - C2), Spanish (basic)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Certifications</h2>
+            <ul>
+                <li>Professional Scrum Master – Scrum.org | 2024</li>
+                <li>AWS Certified Cloud Practitioner – Amazon Web Services | 2022</li>
+                <li>Associate Cloud Engineer – Google Cloud | 2021</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:wilson.ruben97@gmail.com">wilson.ruben97@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/wilson-costa-9a6b96159">linkedin.com/in/wilson-costa-9a6b96159</a></p>
+            <p>GitHub: <a href="https://github.com/WilsonRCosta">github.com/WilsonRCosta</a></p>
+        </section>
+
+    </div>
+
+    <script>
+        // You can add JavaScript here if needed
+    </script>
+
+</body>
+</html>

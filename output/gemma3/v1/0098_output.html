@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zangwei Zheng - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 2em 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            font-size: 1.1em;
+        }
+
+        main {
+            padding: 2em;
+        }
+
+        section {
+            margin-bottom: 2em;
+            background-color: #fff;
+            padding: 1.5em;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 0.5em;
+        }
+
+        ul, ol {
+            list-style-type: disc;
+            padding-left: 2em;
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            main {
+                padding: 1em;
+            }
+
+            section {
+                padding: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Zangwei Zheng</h1>
+        <p>AI Researcher | Computer Scientist</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>About Me</h2>
+            <p>I am a highly motivated Computer Science Ph.D. candidate at the National University of Singapore, with a strong background in deep learning and computer vision. My research focuses on developing and scaling large-scale AI models, particularly in the area of video generation. I have experience leading teams and building production-level AI applications, as demonstrated by my work on Open-Sora and the Video-Ocean platform. I also have a solid foundation in machine learning, backend and frontend development, and DevOps practices.</p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <h3>National University of Singapore</h3>
+            <p>Ph.D. in Computer Science, August 2021 – May 2025. Advisor: Prof. Yang You. I was also honored with the Research Achievement Award of NUS.</p>
+            <h3>Nanjing University</h3>
+            <p>B.S. in Computer Science and Technology, National Elite Program in Computer Science, September 2017 – June 2021. I achieved a GPA of 4.61/5.00 (92.2/100), placing me in the top 2% of my class.</p>
+        </section>
+
+        <section>
+            <h2>Academic Research Experience</h2>
+            <h3>HPC-AI Tech</h3>
+            <p>March 2024 – March 2025. As a Team lead, I was the first author of the video generation model Open-Sora, which has garnered 29k stars. I led the development and distributed training of this large-scale model, designing the data pipeline and training framework to support features like rectified flow and dynamic resolution. I also built a scalable training and inference stack for large-scale video generation.</p>
+            <h3>ByteDance</h3>
+            <p>June 2021 – June 2022. As a Research Intern, I redesigned the training pipeline for large-scale CTR prediction models, transitioning from asynchronous to synchronous distributed training. This led to the development of the CowClip algorithm, which enabled stable training with batch sizes up to 512k, significantly accelerating training efficiency and improving model AUC (awarded the AAAI 2023 Distinguished Paper Award).</p>
+            <h3>National University of Singapore (HPC-AI Lab)</h3>
+            <p>August 2021 – May 2025. As a Ph.D. student under the supervision of Prof. Yang You, I designed an LLM inference pipeline that predicts response length to improve scheduling efficiency, reducing tail latency and improving throughput in large-scale inference systems (presented at NeurIPS 2023). I also developed continual learning techniques for vision-language models to mitigate zero-shot degradation, improving cross-domain generalization in multi-task learning settings (ICCV 2023).</p>
+            <h3>University of California, Berkeley (iCyPhy, DOP Center)</h3>
+            <p>April 2020 – May 2021. As a Research Intern, supervised by Prof. Alberto Sangiovanni-Vincentelli & Dr. Xiangyu Yue, I developed self-supervised clustering methods for few-shot domain adaptation, improving cross-domain generalization in visual recognition tasks (CVPR 2021). I also designed scene-aware learning techniques for radar object detection, including improved backbone architectures and data augmentation strategies.</p>
+        </section>
+
+        <section>
+            <h2>Selected Publications</h2>
+            <ul>
+                <li>Open-Sora 2.0: Training a Commercial-Level Video Generation Model in $200k (arXiv 2025)</li>
+                <li>Open-Sora: Democratizing Efficient Video Production for All (arXiv, 2024)</li>
+                <li>Response Length Perception and Sequence Scheduling: An LLM-Empowered LLM Inference Pipeline (NeurIPS 2023)</li>
+                <li>Preventing Zero-Shot Transfer Degradation in Continual Learning of Vision-Language Models (ICCV 2023)</li>
+                <li>CAME: Confidence-guided Adaptive Memory Efficient Optimization (Distinguished Paper Award (0.8%), ACL 2023)</li>
+                <li>CowClip: Reducing CTR Prediction Model Training Time from 12 hours to 10 minutes on 1 GPU (Distinguished Paper Award (0.1%), AAAI 2023)</li>
+                <li>Prototypical Cross-domain Self-supervised Learning for Few-shot Unsupervised Domain Adaptation (CVPR 2021)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Industry Experience</h2>
+            <h3>HPC-AI Tech</h3>
+            <p>March 2025 – Present. I am currently a Team lead of the AI video generation platform Video-Ocean. I led the development of this SaaS platform, integrating multiple third-party generative models. I built and deployed the entire production AI application, from system design and model integration to product development. I also designed the system architecture for integrating multiple generative model APIs and orchestrating multimodal generation pipelines, and developed video generation agents that automate multi-step content generation for minute-level videos.</p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul>
+                <li><b>Languages:</b> Python, JavaScript (TypeScript), C/C++, Go, Rust, SQL, LATEX</li>
+                <li><b>Deep Learning:</b> PyTorch, TensorFlow, Deepspeed, SGLang</li>
+                <li><b>Machine Learning:</b> OpenCV, Scikit-learn, NumPy, FFmpeg</li>
+                <li><b>Frontend:</b> React, Next.js</li>
+                <li><b>Backend:</b> FastAPI, go-zero</li>
+                <li><b>DevOps:</b> Docker, CI/CD (Gitlab & Github), Git, Linux</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <script>
+        // You can add JavaScript here if needed
+    </script>
+
+</body>
+</html>

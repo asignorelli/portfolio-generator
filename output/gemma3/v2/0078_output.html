@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yog Prajapati - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #222;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        section {
+            padding: 20px 0;
+            background-color: #fff;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        section h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background: #222;
+            color: #fff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .project {
+            transform: translateY(20px);
+            opacity: 0;
+            transition: transform 0.3s, opacity 0.3s;
+        }
+
+        .project.visible {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Yog Prajapati</h1>
+            <p>AI & Full-Stack Developer</p>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I'm a passionate AI and full-stack developer specializing in building innovative solutions. I'm currently pursuing a Bachelor's degree in Computer Science and Engineering with a focus on AI and Machine Learning. I enjoy translating complex problems into elegant and efficient code.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills">
+                <ul>
+                    <li>Python</li>
+                    <li>Go</li>
+                    <li>TypeScript</li>
+                    <li>JavaScript</li>
+                    <li>LLMs</li>
+                    <li>LangGraph</li>
+                    <li>FastAPI</li>
+                    <li>React</li>
+                    <li>MongoDB</li>
+                    <li>Docker</li>
+                    <li>Git</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project" data-aos="fade-up">
+                <h3>Multi-Agentic Codebase Intelligence & RAG Engine</h3>
+                <p>Architected a 4-agent LangGraph indexing and onboarding workflow with AST-based Tree-Sitter chunking, achieving significant improvements in search relevance and accuracy. </p>
+            </div>
+            <div class="project" data-aos="fade-up">
+                <h3>TrueLead: B2B Sales Intelligence</h3>
+                <p>Automated B2B lead enrichment with Google ADK and Azure OpenAI, processing 1,000+ company profiles per run and cutting manual research time by 70%.</p>
+            </div>
+            <div class="project" data-aos="fade-up">
+                <h3>Recommender Systems: iPharm</h3>
+                <p>Deployed a FastAPI hybrid recommendation microservice combining TF-IDF content filtering and SVD collaborative filtering, increasing click-through rate by 28%.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Experience</h2>
+            <p><b>Associate AI Engineer - Fx31 Labs</b> (June 2026 – Present): Owned feature delivery for a US retirement planning platform, building Monte Carlo simulation engines and deploying RAG pipelines.</p>
+            <p><b>AI Intern - Fx31 Labs</b> (December 2025 – May 2026): Created modular Python and FastAPI microservices, cutting API response latency by 30% and shipping conversational AI assistants.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Education</h2>
+            <p><b>Bachelor of Technology (B.Tech) in Computer Science and Engineering (AI and ML)</b> - GLS University, Ahmedabad, India (CGPA: 8.17/10.0)</p>
+            <p><b>Diploma in Computer Engineering</b> - Gujarat Technological University, Ahmedabad, India (CGPA: 7.92/10.0)</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Yog Prajapati. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const projects = document.querySelectorAll('.project');
+        const delay = 200;
+
+        projects.forEach((project, index) => {
+            setTimeout(() => {
+                project.classList.add('visible');
+            }, index * delay);
+        });
+    </script>
+
+</body>
+</html>

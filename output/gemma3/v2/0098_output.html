@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zangwei Zheng - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin-top: 30px;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #fff;
+        }
+
+        .project h3 {
+            margin-top: 0;
+            font-size: 1.4em;
+        }
+
+        .project p {
+            margin-bottom: 0;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            display: inline-block;
+            margin-right: 10px;
+            background-color: #eee;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: #fff;
+            font-size: 0.8em;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+
+        /* Animation - subtle pulse for project cards */
+        .project {
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .project:hover {
+            transform: scale(1.05);
+        }
+
+        /* Visual theme - code-inspired */
+        body {
+            background-color: #282c34; /* Dark background */
+            color: #abb2bf; /* Light text */
+        }
+
+        header {
+            background-color: #3e4451; /* Slightly lighter header */
+        }
+
+        section {
+            background-color: #3e4451;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .project {
+            border: none;
+            background-color: #3e4451;
+            color: #abb2bf;
+        }
+
+        h1, h2, h3 {
+            color: #e06c75; /* Accent color */
+        }
+
+        .skills-list li {
+            background-color: #44475a;
+            color: #abb2bf;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Zangwei Zheng</h1>
+            <p>Ph.D. in Computer Science | AI & HPC</p>
+        </header>
+
+        <section>
+            <h2>About Me</h2>
+            <p>A highly motivated Computer Science Ph.D. candidate specializing in AI and High-Performance Computing.  Experienced in leading research projects, developing large-scale models, and deploying production AI applications. Passionate about pushing the boundaries of what's possible with AI and machine learning.</p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <div>
+                <h3>HPC-AI Tech</h3>
+                <p><strong>Team lead & first author of the video generation model Open-Sora</strong> (Mar. 2024 – Mar. 2025)</p>
+                <ul>
+                    <li>Led development and distributed training of a large-scale video generation model from scratch.</li>
+                    <li>Designed data pipeline and training framework supporting rectiﬁed ﬂow, temporal VAE, dynamic resolution, and image-conditioned generation.</li>
+                    <li>Built scalable training and inference stack for large-scale video generation.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>ByteDance</h3>
+                <p><strong>Research intern</strong> (Jun. 2021 – Jun. 2022)</p>
+                <ul>
+                    <li>Redesigned the training pipeline for large-scale CTR prediction models by converting asynchronous training to synchronous distributed training.</li>
+                    <li>Developed the CowClip algorithm enabling stable training with batch sizes up to 512k, signiﬁcantly accelerating training efﬁciency and improving model AUC.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Selected Projects</h2>
+            <div class="project">
+                <h3>Open-Sora</h3>
+                <p>Led the development of Open-Sora, a commercial-level video generation model.  Focused on scalable training and inference infrastructure.</p>
+            </div>
+            <div class="project">
+                <h3>CAME</h3>
+                <p>Developed CAME, a confidence-guided adaptive memory efficient optimization technique for machine learning models.</p>
+            </div>
+            <div class="project">
+                <h3>CowClip</h3>
+                <p>Developed CowClip, an algorithm to significantly reduce training time for CTR prediction models.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>Python</li>
+                <li>JavaScript (TypeScript)</li>
+                <li>C/C++</li>
+                <li>PyTorch</li>
+                <li>TensorFlow</li>
+                <li>FastAPI</li>
+                <li>Docker</li>
+                <li>Git</li>
+                <li>SQL</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Zangwei Zheng. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

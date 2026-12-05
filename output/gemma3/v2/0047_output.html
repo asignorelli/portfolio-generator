@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fidalgo - Product Engineer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #444;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px 0;
+            background: #fff;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        section h2 {
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .project p {
+            margin-bottom: 0;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            nav a {
+                display: block;
+                padding: 10px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Fidalgo</h1>
+            <p>Product Engineer focused on impact, not just code.</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I'm a product engineer passionate about building impactful solutions. I enjoy the full lifecycle of product development, from initial design to production support.  I'm currently based in Aveiro, Portugal.</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>Prolific</h3>
+            <p><strong>Senior Product Engineer</strong> (Sep 2023 – Present)</p>
+            <ul>
+                <li>Owned features end-to-end across the platform.</li>
+                <li>Designed and built a study distribution system that reduced participant-facing errors by ~75%.</li>
+                <li>Led accessibility (WCAG AA) initiatives.</li>
+                <li>Built and maintained design system components.</li>
+            </ul>
+            <p><strong>Frontend Engineer</strong> (Dec 2021 – Sep 2023)</p>
+            <ul>
+                <li>Built and shipped features focused on improving participant and researcher experiences.</li>
+                <li>Led the company rebranding implementation.</li>
+            </ul>
+            <h3>Mindera UK</h3>
+            <p><strong>Full-stack Developer</strong> (Mar 2020 – Nov 2021)</p>
+            <p>Built and maintained the full-stack e-commerce platform for Dunelm.com.</p>
+            <p><strong>Front-end Developer</strong> (Jul 2019 – Mar 2020)</p>
+            <p>Built a React-based web application for a UK finance company.</p>
+            <h3>Invisual Branding Solutions</h3>
+            <p><strong>Web Developer</strong> (Sep 2017 – Jan 2019)</p>
+            <p>WordPress projects, PHP apps, and static websites.</p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Selected Projects</h2>
+            <div class="project">
+                <h3>Zerosum</h3>
+                <p>Zero-based budgeting made simple. A full-stack SaaS I built and run with real users.</p>
+                <p><strong>Tech Stack:</strong> REACT · TYPESCRIPT · TAILWIND · HONO · TRPC · POSTGRES</p>
+            </div>
+            <div class="project">
+                <h3>Liga do Tinto</h3>
+                <p>A custom fantasy league dashboard for my friend group.</p>
+                <p><strong>Tech Stack:</strong> REACT · TYPESCRIPT · VITE · TAILWIND</p>
+            </div>
+            <div class="project">
+                <h3>Movie Library</h3>
+                <p>A React app for browsing and discovering movies.</p>
+                <p><strong>Tech Stack:</strong> REACT · REDUX · REACT ROUTER · STYLED COMPONENTS · SASS</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>TypeScript</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>React</li>
+                <li>Next.js</li>
+                <li>Vue</li>
+                <li>Node.js</li>
+                <li>Hono</li>
+                <li>Django</li>
+                <li>PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>Docker</li>
+                <li>Kubernetes</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education</h2>
+            <p><strong>Communication and Multimedia</strong> - Universidade de Trás-os-Montes e Alto Douro (2014 – 2017)</p>
+            <p><strong>Technical Course of Multimedia</strong> - Escola EB 2/3 c/ Secundário PAMF (2010 – 2013)</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>HELLO@[portfolio link removed]</p>
+            <p><a href="https://github.com/fidalgodev">GitHub</a></p>
+            <p><a href="https://www.linkedin.com/in/fidalgodev/">LinkedIn</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Fidalgo</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple animation for sections
+        const sections = document.querySelectorAll('section');
+        sections.forEach(section => {
+            section.style.opacity = 0;
+            setTimeout(() => {
+                section.style.transition = 'opacity 0.5s ease-in-out';
+                section.style.opacity = 1;
+            }, 100);
+        });
+    </script>
+
+</body>
+</html>

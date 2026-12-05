@@ -1,0 +1,11 @@
+PAIR: 0019
+RATER: Alyssa
+
+visual_fit (1-6): 3
+hireability (1-6): 3
+resume_fidelity (1-6): 5 
+portfolio_fidelity (1-6): 4 
+natural_language (1-6): 5
+factual_accuracy (1-6): 6
+
+NOTES: Simple design, some info left out from resume but nothing major.

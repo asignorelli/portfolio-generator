@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuelin Liu - Full-Stack Developer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        section h2 {
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: #fff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* Subtle hover effects */
+        .project:hover {
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            transform: translateY(-2px);
+            transition: transform 0.2s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Yuelin Liu</h1>
+        <p>Full-Stack Developer (TypeScript · React · Node.js)</p>
+    </header>
+
+    <div class="container fade-in">
+
+        <section>
+            <h2>Profile</h2>
+            <p>Full-stack engineer in Melbourne. I build web and mobile interfaces and the APIs behind them. At ByteCroniX I worked on integrations for web, Android and iOS clients. My recent independent work includes Flickside, an iPhone app in private beta, and tools for job applicants and hourly workers.</p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>TypeScript</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>SQL</li>
+                <li>React</li>
+                <li>Next.js</li>
+                <li>Node.js</li>
+                <li>PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>Docker</li>
+                <li>Git</li>
+                <li>OpenAI</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <h3>Independent Developer - Client Demos for a Melbourne Consultancy</h3>
+            <p>Sep 2025 - Present</p>
+            <p>Turned informal briefs for a specialty coffee retailer and a drone training provider into working demos for the consultancy's prospective-client pitches. Built sign-in and database-backed workflows with Next.js App Router, Clerk OAuth and Convex.</p>
+
+            <h3>Full-Stack Developer - ByteCroniX</h3>
+            <p>Mar 2025 - Jun 2025</p>
+            <p>Traced a slow points-summary request to two independent scoring calls. After I ran them concurrently, response time fell from 26.7 s to 5.6 s in a local integration test. Worked on backend-for-frontend routes and REST integrations for web, Android and iOS clients. Implemented OpenAI function calling in Node.js and Express, and tested APIs with Postman, Jest and Supertest.</p>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Flickside - iPhone app</h3>
+                <p>Designed and built a React Native and Expo app where players check in with one tap, friends can ask to join, and completed throws become dated stamps in a personal journal.</p>
+            </div>
+
+            <div class="project">
+                <h3>Marshal - Self-hosted job-application workspace</h3>
+                <p>Replaced a multi-step approval workflow with two independent editors. Applicants can generate a résumé or cover letter from a saved job ad and the background facts they have approved for that use.</p>
+            </div>
+
+            <div class="project">
+                <h3>MoneyGuard - Local-first wage and cashflow planner</h3>
+                <p>Built a Next.js planner that shows what a shift leaves after expenses, how many paid hours a purchase costs and when cash runs short if payday moves.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <p>Master of Information Technology - The University of Melbourne | 2022 - 2023</p>
+            <p>BSc (Hons) Computer Science - University of Nottingham Ningbo China | 2016 - 2020</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Yuelin Liu</p>
+    </footer>
+
+</body>
+</html>

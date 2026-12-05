@@ -1,0 +1,12 @@
+PAIR: 0066
+REFERENCE: data/portfolios/0066.html (238 words)
+CANDIDATE: output/gemma3/v1/0066_output.html (355 words)
+BERTSCORE_MODEL: allenai/longformer-base-4096
+
+[ROUGE]
+rouge1: precision=0.3279 recall=0.4802 f1=0.3897
+rouge2: precision=0.0707 recall=0.1036 f1=0.0840
+rougeL: precision=0.1328 recall=0.1944 f1=0.1578
+
+[BERTScore]
+bertscore: precision=0.8409 recall=0.8542 f1=0.8475

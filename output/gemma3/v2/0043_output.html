@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhurima Rawat - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: #4CAF50;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #3498db;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #e0e0e0;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+                text-align: center;
+            }
+            section {
+                margin: 10px;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Madhurima Rawat</h1>
+        <p>Data Science & Machine Learning Enthusiast</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Passionate about continuous learning, I seek a dynamic environment to apply and expand my technical skills, leveraging strong communication, attention to detail, and confidence to contribute meaningfully to innovative projects.</p>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <ul>
+            <li>
+                <h3>IIT Roorkee & Diginique Techlabs - Student Intern (AI,ML and DS)</h3>
+                <p>July 2023 - Sep 2023</p>
+                <p>Developed a HypertuneML web app with hyperparameter tuning to optimize accuracy and reduce training time by 80%. Managed the GitHub repository for organizing and sharing project codes.</p>
+            </li>
+            <li>
+                <h3>Uptricks Services Pvt. Ltd - Data Science Intern</h3>
+                <p>Feb 2024 - Mar 2024</p>
+                <p>Built sales forecasting and credit card fraud detection models, achieving 95% accuracy. Successfully implemented predictive modeling techniques and received a Letter of Recommendation for outstanding performance.</p>
+            </li>
+            <li>
+                <h3>Mentorness - Machine Learning Intern</h3>
+                <p>Mar 2024 - Apr 2024</p>
+                <p>Developed a churn prediction model with 96.1% accuracy and conducted World Cup data analysis, resulting in a 10% engagement boost. Authored an insightful article on hyperparameter tuning techniques.</p>
+            </li>
+            <li>
+                <h3>IIT Bhilai - Project Intern (Datascience)</h3>
+                <p>Feb 2024 - June 2024</p>
+                <p>Contributed to the BSP Pre-Failure Alert Generation project by using matrix profiling to detect motifs and discords in PLC time series data, enabling precise identification of normal and anomalous patterns. Enhanced Grafana dashboards for better data visualization, making anomaly detection more accessible for non-technical users. These efforts led to a 20% improvement in model accuracy and enhanced predictive maintenance insights.</p>
+            </li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>HyperTuneML Platform</h3>
+            <p>Developed a Streamlit-based ML web app showcasing hyperparameter tuning for enhanced model accuracy on real-world datasets. Reduces training time by 80%, making ML workflows more efficient than traditional methods while offering practical insights into predictive analytics.</p>
+        </div>
+        <div class="project">
+            <h3>Web Scrapper</h3>
+            <p>Developed a Python web scraper using Streamlit to extract text, images, and PDFs from websites in zip format, making content access 40% more efficient. Features include embedded link extraction, comprehensive text PDF retrieval, and bulk downloads, offering an optimized, open-source, and user-friendly solution with no existing alternatives.</p>
+        </div>
+        <div class="project">
+            <h3>Stock Market Prediction</h3>
+            <p>Developed a hybrid model leveraging machine learning, NLP (NLTK, spaCy), and real-time visualization to predict stock trends with accuracy up to 0.99. Utilized InfluxDB for time-series data, Grafana for dynamic dashboards, and Streamlit for an interactive web app. Built predictive models, optimized data processing, and enhanced insights through text-based and numerical analysis.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+            <li>C</li>
+            <li>C++</li>
+            <li>Python</li>
+            <li>R</li>
+            <li>JavaScript</li>
+            <li>NumPy</li>
+            <li>Pandas</li>
+            <li>Scikit-Learn</li>
+            <li>MySQL</li>
+            <li>InfluxDB</li>
+            <li>Git</li>
+            <li>Docker</li>
+        </ul>
+    </section>
+
+    <section id="achievements">
+        <h2>Achievements & Certifications</h2>
+        <ul>
+            <li>NEP Conference Presenter</li>
+            <li>GitHub Profile</li>
+            <li>HackerRank Proficiency</li>
+            <li>Algorithmic Game Theory (NPTEL)</li>
+            <li>Management Information System (NPTEL)</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: rawatmadhurima4@gmail.com</p>
+        <p>GitHub: <a href="https://github.com/madhurimarawat">github.com/madhurimarawat</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/madhurima-rawat/">linkedin.com/in/madhurima-rawat</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Madhurima Rawat. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Simple animation for scrolling effect
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight * 0.8) {
+                    section.classList.add('visible');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

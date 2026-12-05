@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carlos Damian Rojas - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 2em 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        .container {
+            width: 80%;
+            margin: 2em auto;
+            background-color: #fff;
+            padding: 2em;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        section {
+            margin-bottom: 2em;
+        }
+
+        section h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 0.5em;
+            font-size: 1.8em;
+        }
+
+        .project {
+            margin-bottom: 1em;
+            border: 1px solid #ddd;
+            padding: 1em;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+            font-size: 1.4em;
+        }
+
+        .skills ul {
+            list-style: disc;
+            margin-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1em;
+            background-color: #2c3e50;
+            color: #fff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Carlos Damian Rojas</h1>
+        <p>Software Engineer | Robotics Enthusiast</p>
+    </header>
+
+    <div class="container">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I'm a highly motivated Electrical and Computer Engineering student at The University of Texas at Austin, with a passion for software development and robotics. I'm currently pursuing a Bachelor of Science degree, complemented by a minor in Robotics, and expect to graduate in May 2027.  I've gained valuable experience through internships, including roles focused on cybersecurity and machine learning research, where I've contributed to projects involving data analysis, algorithm development, and system optimization.</p>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <div>
+                <h3>Software Engineering Intern, Cybersecurity</h3>
+                <p>UT Regional Security Operations Center, Austin, TX (March 2025 – Present)</p>
+                <p>I've been actively involved in security operations, performing over 30 security triages weekly by analyzing Splunk SIEM logs and parsing more than 10,000 HTTP requests. I engineered Python CLI tools and Linux automation scripts that reduced investigation preparation time by 40%, and contributed to enhancing security telemetry pipelines through collaboration with analysts and engineers. I also built and executed workflows for web-app vulnerability analysis, identifying issues like SQL injection and parameter tampering.</p>
+            </div>
+            <div>
+                <h3>Machine Learning Research Intern</h3>
+                <p>UTSA Unmanned Systems Lab, San Antonio, TX (January 2024 – August 2024)</p>
+                <p>During my time at UTSA, I developed scalable reinforcement learning pipelines in PyTorch, running over 50 parallel experiments daily. I improved model accuracy in the MuJoCo physics environment by 30% through debugging and hyperparameter tuning, and performed large-scale data analysis with NumPy/Matplotlib for five novel AI algorithms as part of a three-person research team. I also collaborated on implementing modular Python APIs for real-time RL performance evaluation.</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Space Invaders Embedded System Recreation</h3>
+                <p>Programmed a bare-metal Space Invaders clone on the MSPM0 microcontroller using C and ARM Assembly, implementing a FSM architecture with 20 states. Integrated UART-based debugging and oscilloscope-driven signal tracing, and designed a custom PCB with 6+ input buttons and an LED display.</p>
+            </div>
+            <div class="project">
+                <h3>Custom Guitar Hero Controller</h3>
+                <p>Developed C firmware for the Raspberry Pi Pico to scan mechanical switches with sub 5ms latency. Designed and 3D-printed a fully custom Guitar Hero controller with a fretboard PCB integrating I2C/SPI components, debugging electrical issues with multimeters and logic analyzers.</p>
+            </div>
+            <div class="project">
+                <h3>Real-Time Telemetry Pipeline</h3>
+                <p>Built and deployed a full-stack real-time telemetry web app visualizing live and simulated sensor streams. Created an interactive dashboard with live device status, metric charts, and fault detection using lightweight rolling statistics, and implemented time-series data storage and querying using PostgreSQL.</p>
+            </div>
+            <div class="project">
+                <h3>Algorithms Visualizer Web App</h3>
+                <p>Developed a fullstack BFS/DFS visualizer using Next.js/Node.js, processing 625+ nodes in real time. Optimized data flow and rendering to sustain 100+ steps/sec, and deployed via Vercel with integrated CI/CD workflows.</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div>
+                <h3>Languages:</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>C</li>
+                    <li>C++</li>
+                    <li>Assembly</li>
+                    <li>bash</li>
+                    <li>HTML/CSS</li>
+                    <li>JavaScript</li>
+                    <li>Typescript</li>
+                    <li>SQL</li>
+                    <li>Verilog</li>
+                    <li>Matlab</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Technologies:</h3>
+                <ul>
+                    <li>Linux/Unix</li>
+                    <li>Git/GitHub</li>
+                    <li>REST APIs</li>
+                    <li>React</li>
+                    <li>Next/Node.JS</li>
+                    <li>Docker</li>
+                    <li>Agile/Scrum</li>
+                    <li>RTOS Concepts</li>
+                    <li>Networking</li>
+                </ul>
+            </div>
+            <div>
+                <h3>AI/ML Technologies:</h3>
+                <ul>
+                    <li>PyTorch</li>
+                    <li>Tensorboard</li>
+                    <li>TensorFlow</li>
+                    <li>pandas</li>
+                    <li>NumPy</li>
+                    <li>Matplotlib</li>
+                    <li>CUDA</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="leadership">
+            <h2>Leadership / Extracurricular</h2>
+            <div>
+                <h3>Texas Club Rugby Team</h3>
+                <p>Team Captain, Vice President (Fall 2024 – Present)</p>
+                <p>Led and represented 30+ teammates, coordinating practices and travel logistics. Captained the team to 3 in-state tournament victories and qualification for the national tournament in 2025, and represented the team in university athletics meetings.</p>
+            </div>
+            <div>
+                <h3>Engineering Student Advisory Council</h3>
+                <p>Freshman Class Representative (Fall 2023 – Spring 2024)</p>
+                <p>Represented 3,500+ students as Freshman Representative, leading 5 engagement initiatives and organizing 5 impactful events with attendance ranging from 70–100 people.</p>
+            </div>
+            <div>
+                <h3>Association of Computing Machinery</h3>
+                <p>Associate Vice President (Fall 2023 – Spring 2024)</p>
+                <p>Led the planning and execution of 5+ technical workshops and speaker events for 100+ CS students, coordinating logistics for hackathons and speaker panels.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2024 Carlos Damian Rojas.  <a href="mailto:rojasdamiancarlos@gmail.com">rojasdamiancarlos@gmail.com</a> | <a href="https://linkedin.com/in//carlos-d-rojas">LinkedIn</a></p>
+        </footer>
+
+    </div>
+
+    <script>
+        // You can add JavaScript here if needed
+    </script>
+
+</body>
+</html>

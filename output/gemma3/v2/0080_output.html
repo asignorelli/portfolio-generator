@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yechiel Kalmenson - Senior Backend Engineer</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #444;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px 0;
+            background: #fff;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #f0f0f0;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .project {
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .project:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Yechiel Kalmenson</h1>
+            <p>Senior Backend Engineer</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#speaking">Speaking & Writing</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Senior Backend Engineer with nearly a decade of polyglot experience (Go, Python, Kotlin, Ruby) specializing in high-performance distributed systems, cloud infrastructure, and Open Source Software (OSS) architecture. Proven track record of building highly reliable, self-healing platforms that facilitate the large-scale management of dynamic cloud resources. A champion of Extreme Programming (XP) and observability, dedicated to balancing speed, robust CI/CD pipelines, and long-term maintainability. Drawing on a unique background in technical education, I excel at cross-team communication, unblocking complex developer workflows, and driving architectural alignment.</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <h3>Rise8 | Senior Software Engineer | April 2025 - Present</h3>
+            <ul>
+                <li>Automate Release Quality: Built Playwright end-to-end regression suites on disposable, production-like multi-service environments shared across app teams, replacing manual regression cycles with traceable, CI-gated release evidence for mission-critical satellite applications.</li>
+                <li>Mission-Critical Distributed Systems: Engineered and optimized backend services for a critical satellite resource allocation system, ensuring high reliability and adherence to strict GovTech compliance and data integrity standards.</li>
+                <li>System Modernization & Technical Debt: Embedded directly with engineering squads to identify design limitations, spearheading the modernization of legacy components through rigorous interactive code reviews and paired programming.</li>
+                <li>Engineering Velocity & Tooling: Accelerated development velocity and augmented complex architectural decision-making by strategically integrating AI tools (Claude) into daily engineering workflows, modeling responsible usage for the broader team.</li>
+            </ul>
+
+            <h3>Broadcom - VMware - Pivotal Software | Software Engineer | November 2018 - September 2024</h3>
+            <ul>
+                <li>Kubernetes Operators: Built and maintained Kubernetes operators in Go for MySQL and Postgres, delivering high-availability, self-healing database services for Tanzu and Cloud Foundry.</li>
+                <li>Infrastructure & Cloud Management: Collaborated closely with the BOSH engineering team on infrastructure provisioning and lifecycle management, utilizing BOSH as an Infrastructure as Code (IaC) equivalent to automate manual operations and eliminate infrastructure toil across public cloud environments.</li>
+                <li>Open Source Contributor & Architect: Spearheaded the architectural effort to port Envoy Proxy to Windows to support internal cloud infrastructure needs. This required deep practical experience with RPC frameworks, HTTP routing, and operating system internals, working alongside core maintainers from Microsoft, Google, and Lyft to merge complex PRs.</li>
+                <li>XP Mentorship & Technical Leadership: Championed Extreme Programming (XP) and Test-Driven Development (TDD) across distributed teams. Ensured the delivery of high-quality, reliable code by enforcing rigorous unit and integration testing alongside clear, concise technical documentation.</li>
+                <li>Cloud Security & Tooling: Led the design and development of Davos, a custom internal cloud security and CVE tracking application integrated with external scanners (Black Duck, Trivy) to automate vulnerability management and ensure platform compliance.</li>
+            </ul>
+
+            <h3>Newtek Business Services | Full-Stack Developer | January 2018 - November 2018</h3>
+            <ul>
+                <li>Maintained legacy PHP applications, triaged bug reports, and remediated critical security vulnerabilities</li>
+            </ul>
+
+            <h3>Flatiron School | Technical Coach | June 2017 - September 2017</h3>
+            <ul>
+                <li>Delivered technical education in a bootcamp setting, guiding students through full-stack coding challenges (Ruby/Rails, JavaScript, React). Utilized live screen-sharing and the Socratic method to build independent problem-solving skills.</li>
+            </ul>
+
+            <h3>Fidelity Payment Services | Integration Specialist & Developer Support | June 2015 - January 2018</h3>
+            <ul>
+                <li>Built internal developer tools and documentation-adjacent web applications to map and track cross-platform compatibility. Raised the quality of technical documentation by translating deep architectural concepts into actionable steps to guide client engineers through complex REST API integrations.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>ICE E-Shop</h3>
+                <p>Java, Spring Boot, Docker, JWT Auth, React. Architected and developed the complete backend for a fully containerized E-Shop Application. Designed a secure RESTful API featuring JWT authentication, relational database mapping via Hibernate, integrated Swagger UI documentation, and connected a modern React frontend.</p>
+            </div>
+            <div class="project">
+                <h3>DiveScore</h3>
+                <p>Kotlin, Jetpack Compose, Retrofit, REST API. A native Android application utilizing modern development practices (Retrofit API) to search, browse, and display real-time movie data. Built entirely with Kotlin and Jetpack Compose, handling asynchronous network requests using the free OMDb API.</p>
+            </div>
+            <div class="project">
+                <h3>VibraCoach</h3>
+                <p>ESP32, BLE, Haptics, Accessibility. An accessibility-focused wearable system combining an ESP32, BLE and an Android application to deliver real-time haptic coaching for deaf and hard-of-hearing athletes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>Typescript</li>
+                <li>Angular</li>
+                <li>Playwright</li>
+                <li>Go</li>
+                <li>Python</li>
+                <li>Kotlin</li>
+                <li>Java</li>
+                <li>Ruby</li>
+                <li>C++</li>
+                <li>Kubernetes</li>
+                <li>SQL</li>
+                <li>CI/CD</li>
+                <li>XP</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="speaking">
+        <div class="container">
+            <h2>Speaking & Writing</h2>
+            <p>Technical Writing & Blogging: Author of the active Rabbi On Rails blog where I publish tutorials, overviews, and pontificate on matters related to tech, Judaism, career, ethical AI and more.</p>
+            <ul>
+                <li><b>Porting Envoy To Windows | KubeCon 2019</b> - <a href="https://youtu.be/FGBBeyZ-p1k">Video</a> | <a href="https://static.sched.com/hosted_files/kccncna19/4a/Porting%20Envoy%20To%20Windows.pdf">Slides</a></li>
+                <li><b>The Algorithm Ate My Homework | RubyConf 2021</b> - <a href="https://www.youtube.com/watch?v=iuVPObgoxF8">Video</a></li>
+                <li><b>Talmudic Gems For Rails Developers | RailsConf 2021</b> - <a href="https://www.youtube.com/watch?v=d08GFQDT824&t=1s">Video</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>347-500-0422 | <a href="mailto:hire@portfolio link removed">hire@portfolio link removed</a> | <a href="https://github.com/achasveachas">GitHub</a> | <a href="https://rabbionrails.io">Blog</a> | <a href="[portfolio link removed]">Website</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Yechiel Kalmenson</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for smooth scrolling (optional)
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('nav a');
+
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.hash.substring(1);
+                    const targetElement = document.getElementById(targetId);
+
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 50,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

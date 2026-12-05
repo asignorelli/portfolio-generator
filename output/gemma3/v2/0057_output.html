@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesh M - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #444;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .project {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin-top: 0;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #ddd;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            section {
+                margin: 10px;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        section {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Ganesh M</h1>
+        <p>Software Developer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I'm a passionate software developer currently pursuing a B.Tech in Computer Science and Engineering at VIT-AP University. I enjoy building innovative solutions and have a strong foundation in various technologies, including React, Node.js, and Python. I'm eager to contribute to challenging projects and continue learning in the ever-evolving world of technology.</p>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <h3>Software Developer Intern – Ignict Tech Private Limited</h3>
+        <p>Apr 2026 – Jun 2026, Vellore, TN (Hybrid)</p>
+        <ul>
+            <li>Developed 8+ features and resolved 20+ bugs across the application stack using React, Fastify, Python, and PostgreSQL.</li>
+            <li>Deployed applications on Microsoft Azure, automated CI/CD workflows, and performed functional and regression testing across 20+ scenarios.</li>
+        </ul>
+
+        <h3>Full-Stack Developer Intern – Feedine Foodworks Private Limited</h3>
+        <p>Jan 2025 – Jun 2025, Chennai, TN (Remote)</p>
+        <ul>
+            <li>Maintained and deployed a PHP–Laravel–Vue.js application with MySQL on cloud infrastructure, supporting application development and reliability.</li>
+            <li>Tested a Flutter application across 30+ scenarios, documented 20+ issues, and contributed to debugging and resolution.</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Support-Pilot – AI-Powered Customer Support Platform</h3>
+            <p>Built an AI-powered customer support platform processing 50+ tickets with automated classification, RAG-based response generation, and human-in-the-loop review using FastAPI and Pinecone. <a href="https://github.com/prodev717/support-pilot">GitHub</a></p>
+        </div>
+        <div class="project">
+            <h3>SiteIngest – Website Hosting & Monetization Platform</h3>
+            <p>Built a full-stack SaaS platform supporting 50+ website deployments with subdomains, automated ad injection, impression analytics, authentication, and ZIP-based deployment using a Flask microservice architecture. <a href="https://github.com/prodev717/siteingest">GitHub</a></p>
+        </div>
+        <div class="project">
+            <h3>AWFEX – Open-Source Workflow Automation Engine</h3>
+            <p>Developed an open-source visual workflow automation engine supporting 20 node types, custom function orchestration, HTTP triggers, and extensible automation pipelines through a node-based interface. <a href="https://github.com/prodev717/awfex">GitHub</a></p>
+        </div>
+        <div class="project">
+            <h3>GestureCall – AI-Powered Video Call Intercom for Inclusive Communication</h3>
+            <p>Developed a Raspberry Pi 4 video intercom supporting 24 sign gestures, speech-to-text, and vibration-based call alerts for deaf and hearing users over a local network at VIT-AP University. <a href="https://github.com/prodev717/GestureCall">GitHub</a></p>
+        </div>
+        <div class="project">
+            <h3>Web Embedded Python (WEP) – A Micro Framework</h3>
+            <p>Created a lightweight Python micro-framework with a custom template engine supporting embedded Python in HTML, simplifying server-side rendering and reducing boilerplate for rapid application development. <a href="https://github.com/prodev717/web-embedded-python">GitHub</a></p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+            <li>Python</li>
+            <li>JavaScript (ES6+)</li>
+            <li>Java</li>
+            <li>SQL</li>
+            <li>HTML/CSS</li>
+            <li>C/C++</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>Next.js</li>
+            <li>FastAPI</li>
+            <li>Flask</li>
+            <li>Tailwind CSS</li>
+            <li>PostgreSQL</li>
+            <li>MySQL</li>
+            <li>MongoDB</li>
+            <li>SQLite</li>
+            <li>Redis</li>
+            <li>Microsoft Azure</li>
+            <li>Docker</li>
+            <li>Git</li>
+            <li>GitHub Actions</li>
+        </ul>
+    </section>
+
+    <section id="certifications">
+        <h2>Certifications & Achievements</h2>
+        <ul>
+            <li>IBM – GenAI using Watsonx</li>
+            <li>HackerRank – Python</li>
+            <li>HackerRank – Java</li>
+            <li>HackerRank – React</li>
+            <li>HackerRank – REST API</li>
+            <li>9th Place – Great India Hackfest 2024, CSI VIT-AP</li>
+            <li>Java Host – 100 Days of Coding (taught to 600+ students)</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: 717m.ganesh@gmail.com</p>
+        <p>Phone: +91 63802 42237</p>
+        <p><a href="https://linkedin.com/in/ganesh717">LinkedIn</a> | <a href="https://github.com/prodev717">GitHub</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ganesh M. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

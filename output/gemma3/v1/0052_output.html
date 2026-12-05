@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gunjan Ghate - Portfolio</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: #fff;
+            padding: 2em 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        main {
+            padding: 2em;
+        }
+
+        section {
+            margin-bottom: 2em;
+            background-color: #fff;
+            padding: 1.5em;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 0.5em;
+            margin-top: 0;
+        }
+
+        .project-card {
+            border: 1px solid #ddd;
+            padding: 1em;
+            margin-bottom: 1em;
+            border-radius: 5px;
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 5px 10px;
+            background-color: #e0e0e0;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1em;
+            background-color: #333;
+            color: #fff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            main {
+                padding: 1em;
+            }
+
+            section {
+                padding: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Gunjan Ghate</h1>
+        <p>Software Engineer | Passionate about building scalable and efficient applications</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>About Me</h2>
+            <p>I'm a Computer Science and Engineering student at Ramdeobaba University, currently pursuing my B.Tech with a CGPA of 9.37. I'm enthusiastic about full-stack development and have experience building production-grade applications, including an AI-powered engineering challenge platform and a Git workflow assistant with over 3,500 downloads. I enjoy tackling complex problems and contributing to open-source projects.</p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <p>I've had the opportunity to contribute to several exciting projects through internships. As a Founding Engineer Intern at Margam Labs, I engineered frontend modules for an IELTS preparation platform using React, Next.js, and Tailwind CSS.  I also worked as a Full Stack Developer Intern at Dexmiq Solutions, where I developed backend REST APIs with Node.js and Express.js, and automated CI/CD pipelines using GitHub Actions.</p>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="project-card">
+                <h3>Irreplaceable — AI-Powered Engineering Challenge Platform</h3>
+                <p>I architected a distributed microservices platform using Next.js, Fastify, FastAPI, PostgreSQL, and Redis to power AI-powered engineering challenge workflows. I focused on improving system reliability through features like provider fallback, Redis caching, and centralized error handling. <a href="https://beirreplaceable.xyz">Live Demo</a></p>
+            </div>
+            <div class="project-card">
+                <h3>Sentinel Bot — Automated Pull Request Evaluation Platform</h3>
+                <p>I built an event-driven pull request evaluation platform processing over 30,000 pull requests across 200 repositories. This involved designing asynchronous processing pipelines using GitHub Webhooks, Redis, and background workers to automate contributor evaluation. <a href="https://github.com/apps/ecwoc-sentinel">GitHub Repository</a></p>
+            </div>
+            <div class="project-card">
+                <h3>GitGenie — Git Workflow Assistant</h3>
+                <p>I developed GitGenie, a Git workflow automation tool supporting AI-assisted commit generation, which has garnered over 3,500 downloads. The tool utilizes an extensible provider architecture with Factory and Strategy design patterns. <a href="https://gitgenie.vercel.app">Live Demo</a></p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <p><b>Ramdeobaba University, Nagpur, India</b><br>
+            B.Tech in Computer Science and Engineering (2023 – Present)<br>
+            CGPA: 9.37</p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>C++</li>
+                <li>Java</li>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>React.js</li>
+                <li>Next.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>Fastify</li>
+                <li>FastAPI</li>
+                <li>Tailwind CSS</li>
+                <li>PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>Redis</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>GitHub Actions</li>
+                <li>Docker</li>
+                <li>Linux</li>
+                <li>Postman</li>
+                <li>Vercel</li>
+                <li>Render</li>
+                <li>Data Structures & Algorithms</li>
+                <li>Object-Oriented Programming</li>
+                <li>Operating Systems</li>
+                <li>Database Management Systems</li>
+                <li>Computer Networks</li>
+                <li>Design Patterns</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Leadership & Achievements</h2>
+            <p>I served as Technical Co-Head of the Compusys Committee, leading the development of an RSVP platform supporting over 1,800 users. I also designed a round-robin email delivery system for reliable OTP distribution.  I've contributed to open-source with over 170 merged pull requests and achieved recognition as a Runner-Up in the Smart India Hackathon 2024 and Winner of Promptathon 2026. I've also solved over 500 DSA problems on LeetCode and CodeChef.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Gunjan Ghate. <a href="mailto:ghategunjan@gmail.com">ghategunjan@gmail.com</a> | <a href="[INSERT LINKEDIN LINK HERE]">LinkedIn</a> | <a href="[INSERT GITHUB LINK HERE]">GitHub</a> | <a href="[INSERT LEETCODE LINK HERE]">LeetCode</a> | <a href="[INSERT CODECHEF LINK HERE]">CodeChef</a></p>
+    </footer>
+
+    <script>
+        // You can add any JavaScript functionality here if needed
+    </script>
+
+</body>
+</html>
