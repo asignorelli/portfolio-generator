@@ -1,0 +1,11 @@
+PAIR: 0040
+RATER: Sharvi
+
+visual_fit (1-6): 2
+hireability (1-6): 2
+resume_fidelity (1-6): 6
+portfolio_fidelity (1-6): 5
+natural_language (1-6): 1
+factual_accuracy (1-6): 6
+
+NOTES: Design is very plain (same as 90 with name). All content is pasted directly from resume and portfolio and isn't in natural language.

@@ -1,0 +1,11 @@
+PAIR: 0038
+RATER: Sharvi
+
+visual_fit (1-6): 2
+hireability (1-6): 2
+resume_fidelity (1-6): 3
+portfolio_fidelity (1-6): 3
+natural_language (1-6): 1
+factual_accuracy (1-6): 4
+
+NOTES: Very simple design. An experience is missing and another from resume is put in the project section.
