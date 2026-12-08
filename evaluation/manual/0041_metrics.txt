@@ -1,0 +1,11 @@
+PAIR: 0041
+RATER: Aiden
+
+visual_fit (1-6): 3
+hireability (1-6): 4
+resume_fidelity (1-6): 6
+portfolio_fidelity (1-6): 2
+natural_language (1-6): 5
+factual_accuracy (1-6): 6
+
+NOTES: Simple design, has all details from the resume and reads naturally. The real portfolio has way more content and a better design.
