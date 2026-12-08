@@ -1,0 +1,32 @@
+{
+  "field": "Full-Stack Engineer",
+  "visual_fit": {
+    "notes": "The portfolio has a modern and professional design, with a dark theme and a gradient background. The sections are well-organized and the typography is clean. The layout is responsive and works well on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio presents Akash Sharma as a Full-Stack Engineer with significant experience in building production-grade web and mobile products. It highlights his skills and projects, making a strong impression on a recruiter in this field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections from the resume, including experience, projects, education, and skills. However, it omits some details like specific dates and exact numbers of projects and clients.",
+    "missing_from_resume": [
+      "specific dates",
+      "exact numbers of projects and clients"
+    ],
+    "score": 4
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including experience, projects, and skills. It overlaps in places, but important parts of the real portfolio are there.",
+    "score": 5
+  },
+  "natural_language": {
+    "notes": "The portfolio uses conversational sentences throughout, with a mix of bullet points and full sentences. It reads well and is not resume-style.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims to be a representation of Akash Sharma's work and experience. It does not contain any made-up facts or embellishments.",
+    "made_up_facts": [],
+    "score": 6
+  }
+}

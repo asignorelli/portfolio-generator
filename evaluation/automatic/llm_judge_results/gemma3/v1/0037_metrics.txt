@@ -1,0 +1,22 @@
+PAIR: 0037
+RATER: llm-judge (qwen2.5vl:7b)
+
+visual_fit (1-6): 5
+hireability (1-6): 4
+resume_fidelity (1-6): 6
+portfolio_fidelity (1-6): 6
+natural_language (1-6): 5
+factual_accuracy (1-6): 6
+
+NOTES:
+Field: Web Developer
+
+visual_fit: The portfolio looks professional and is well-suited for a web developer. The design is clean and the layout is responsive, making it easy to read on both desktop and mobile.
+hireability: The portfolio is well-structured and highlights the candidate's experience and skills effectively. It would make a good impression on a recruiter in the field.
+resume_fidelity: Every section from the resume is present in the portfolio, including experience, projects, education, skills, and languages. The portfolio captures the content of the resume accurately.
+portfolio_fidelity: The portfolio covers the same content as the real portfolio, including experience, projects, education, skills, and languages. There are no missing or added elements.
+natural_language: The portfolio is written in natural, conversational sentences, not resume-style bullet points. It reads like the person wrote it themselves.
+factual_accuracy: The portfolio claims are consistent with the resume. There are no made-up facts or invented details.
+
+Made-up facts:
+- none found

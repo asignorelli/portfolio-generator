@@ -1,0 +1,27 @@
+{
+  "field": "AI Engineer",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and professional design suitable for an AI engineer. The layout is simple and easy to navigate, with clear sections for About, Experience, Projects, Skills, Education, and Contact. The use of dark mode and light mode is a good touch, making it accessible on different devices.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio would make a strong first impression on a recruiter in the AI field. It highlights the candidate's experience, projects, and skills in a clear and concise manner, which is essential for an AI engineer.",
+    "score": 6
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections from the resume: About, Experience, Projects, Skills, Education, and Contact. It includes the candidate's experience at TD SYNNEX Corporation, Data Engineering & Analytics Internship, Arizona State University, and Anicca Data Science Solutions Ltd. The projects and skills sections are also well-matched to the resume.",
+    "score": 5
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the candidate's experience, projects, and skills. The projects and skills sections are consistent with the real portfolio, and the experience section includes the same details as the resume.",
+    "score": 5
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural, conversational sentences, not resume-style bullet points. It flows well and provides context for the candidate's experience and projects.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are consistent with the resume. The experience, projects, and skills sections are accurately described. There are no made-up facts or embellishments.",
+    "score": 6
+  }
+}

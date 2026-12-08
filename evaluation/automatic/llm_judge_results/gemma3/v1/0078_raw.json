@@ -1,0 +1,27 @@
+{
+  "field": "AI Engineer",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and professional design suitable for an AI Engineer. The color scheme and layout are consistent and easy to read on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's experience and projects, which would make a strong first impression on a recruiter in this field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including work experience, projects, education, and technical skills.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including projects and technical skills.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, making it easy to read and understand.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are consistent with the resume. There are no made-up facts or embellishments.",
+    "score": 6
+  }
+}

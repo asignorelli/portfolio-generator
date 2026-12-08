@@ -1,0 +1,22 @@
+PAIR: 0041
+RATER: llm-judge (qwen2.5vl:7b)
+
+visual_fit (1-6): 5
+hireability (1-6): 5
+resume_fidelity (1-6): 5
+portfolio_fidelity (1-6): 5
+natural_language (1-6): 5
+factual_accuracy (1-6): 6
+
+NOTES:
+Field: AI Training & Evaluation
+
+visual_fit: The portfolio looks professional and is well-suited for someone in AI. The design is clean and modern, with a good use of color and spacing. It is visually appealing and easy to read on both desktop and mobile.
+hireability: The portfolio would make a strong first impression on a recruiter in the AI field. It highlights relevant skills and experience, and the design is professional and polished.
+resume_fidelity: The portfolio captures the main sections and important details from the resume, including experience, projects, education, and skills. It includes the same projects and skills mentioned in the resume.
+portfolio_fidelity: The portfolio covers the same content as the real portfolio, including the same projects and skills. It overlaps with the real portfolio on the main points and does not miss any important details.
+natural_language: The portfolio is written in natural, conversational sentences, not resume-style bullet points. It reads smoothly and is easy to understand.
+factual_accuracy: The portfolio is factual and accurate, with no made-up facts. All claims are backed up by the resume.
+
+Made-up facts:
+- none found

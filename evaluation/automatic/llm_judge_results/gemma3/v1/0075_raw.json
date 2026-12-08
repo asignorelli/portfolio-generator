@@ -1,0 +1,27 @@
+{
+  "field": "Computer Science",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and professional design, suitable for a Computer Science student. The use of blue and white colors is typical for tech portfolios. The layout is well-organized and easy to read on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's skills and experience. It would make a good impression on a recruiter in the field, especially with the mention of a high GPA and relevant projects.",
+    "score": 4
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio: About Me, Work Experience, Projects, Education, and Technical Skills. The details are consistent with the resume.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including projects and work experience. The details are consistent with the resume.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, avoiding the resume-style bullet points. It reads like the person wrote it themselves.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio contains no made-up facts. All claims can be traced back to the resume.",
+    "score": 6
+  }
+}

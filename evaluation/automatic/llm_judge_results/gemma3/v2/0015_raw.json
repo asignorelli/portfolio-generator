@@ -1,0 +1,27 @@
+{
+  "field": "Software Engineering",
+  "visual_fit": {
+    "notes": "The portfolio looks clean and professional, with a simple and modern design. It uses a dark header and light content, which is suitable for a software engineer. The layout is well-organized and easy to read on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's experience and skills effectively. It would make a good impression on a recruiter in the software engineering field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio: About Me, Experience, Projects, Skills, and Education. The content is accurately captured.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the projects and skills. It overlaps in places but misses some details from the real portfolio.",
+    "score": 4
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, avoiding resume-style bullet points. It reads like the person wrote it themselves.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims that the candidate is a Software Engineer specializing in backend and Android development, with a strong foundation in Spring Boot, Kotlin, and AI integration. This aligns with the resume.",
+    "score": 6
+  }
+}

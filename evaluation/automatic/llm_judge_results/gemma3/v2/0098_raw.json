@@ -1,0 +1,27 @@
+{
+  "field": "Computer Science",
+  "visual_fit": {
+    "notes": "The portfolio has a modern and clean design with a dark theme, which is suitable for a Computer Science professional. The sections are well-organized and the typography is readable. The mobile layout is responsive and the content is easy to navigate.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's experience and skills effectively. It would make a strong first impression on a recruiter in this field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections from the resume, including About Me, Experience, Selected Projects, and Skills. However, it omits the Education section and the Awards & Honors section. The content is accurate and matches the resume.",
+    "score": 4
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the experience at HPC-AI Tech and ByteDance, the selected projects, and the skills. The content is accurate and matches the real portfolio.",
+    "score": 5
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, making it easy to read and understand. The language is conversational and avoids the resume-style bullet points.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio contains no made-up facts. All the information is accurate and can be traced back to the resume.",
+    "score": 6
+  }
+}

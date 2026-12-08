@@ -1,0 +1,27 @@
+{
+  "field": "Software Engineering",
+  "visual_fit": {
+    "notes": "The portfolio looks clean and professional, with a consistent design that suits a software engineer. The layout is well-organized and easy to read on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio would make a good impression on a recruiter in the field, highlighting the candidate's experience and skills effectively.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including experience, projects, education, skills, and certifications.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including experience, projects, education, skills, and certifications.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural, conversational sentences, not resume-style bullet points.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "Everything in the portfolio can be traced back to the resume, with no made-up facts.",
+    "score": 6
+  }
+}

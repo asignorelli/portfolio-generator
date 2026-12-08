@@ -1,0 +1,27 @@
+{
+  "field": "AI Training & Evaluation",
+  "visual_fit": {
+    "notes": "The portfolio looks professional and is well-suited for someone in AI. The design is clean and modern, with a good use of color and spacing. It is visually appealing and easy to read on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio would make a strong first impression on a recruiter in the AI field. It highlights relevant skills and experience, and the design is professional and polished.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections and important details from the resume, including experience, projects, education, and skills. It includes the same projects and skills mentioned in the resume.",
+    "score": 5
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the same projects and skills. It overlaps with the real portfolio on the main points and does not miss any important details.",
+    "score": 5
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural, conversational sentences, not resume-style bullet points. It reads smoothly and is easy to understand.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio is factual and accurate, with no made-up facts. All claims are backed up by the resume.",
+    "score": 6
+  }
+}

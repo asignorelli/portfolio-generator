@@ -1,0 +1,27 @@
+{
+  "field": "AI & Agentic Systems \u00b7 Frontend Architect",
+  "visual_fit": {
+    "notes": "The portfolio looks professional and is well-suited for someone in the AI and frontend development field. The design is clean and modern, with a good use of whitespace and a consistent color scheme. The layout is responsive, with a clear mobile version that doesn't have any layout issues.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio would make a strong first impression on a recruiter in this field. It highlights the candidate's experience, skills, and projects in a clear and professional manner, which would be appealing to hiring managers.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio: Profile, Skills, Experience, Projects, and Education. The content is consistent with the resume, with no missing details.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the same projects and experience. The skills and education sections are also consistent with the resume.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural, conversational sentences, not resume-style bullet points. The sentences flow well and provide context for the candidate's experience and skills.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are consistent with the resume. There are no made-up facts or embellishments. All details are backed by the resume.",
+    "score": 6
+  }
+}

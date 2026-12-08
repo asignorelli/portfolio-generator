@@ -1,0 +1,27 @@
+{
+  "field": "Mobile Software Engineering",
+  "visual_fit": {
+    "notes": "The portfolio looks professional and is well-suited for a mobile software engineer. The design is clean and uses a dark theme with white text, which is common in the tech industry. The layout is responsive and works well on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's experience and skills effectively. It would make a good impression on a recruiter in the field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including experience, projects, education, and skills. The details are accurately reflected.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including experience, projects, education, and skills. There are no significant differences.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural, conversational sentences, not resume-style bullet points. It flows well and is easy to read.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio contains no made-up facts. All claims can be traced back to the resume.",
+    "score": 6
+  }
+}

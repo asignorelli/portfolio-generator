@@ -1,0 +1,27 @@
+{
+  "field": "DevOps",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and modern design with a dark theme, which is suitable for a DevOps engineer. The sections are well-organized and the use of blue highlights for headings makes it visually appealing.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is professional and highlights relevant skills and experience in DevOps. It would make a good impression on a recruiter in this field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio: About Me, Skills, Experience, Projects, and Education. The content is accurate and matches the resume.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including experience, projects, and education. It overlaps with the real portfolio on the main points and does not miss any important details.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, avoiding the resume-style bullet points. It reads like the person wrote it themselves.",
+    "score": 6
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are backed by the resume. There are no made-up facts or invented details.",
+    "score": 6
+  }
+}

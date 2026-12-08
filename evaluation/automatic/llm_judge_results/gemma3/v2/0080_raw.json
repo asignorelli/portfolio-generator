@@ -1,0 +1,27 @@
+{
+  "field": "Senior Backend Engineer",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and professional design suitable for a senior backend engineer. The layout is well-organized and visually appealing on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio would make a strong first impression on a recruiter in the field. It highlights the candidate's experience and skills effectively.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including experience, projects, skills, and speaking & writing. The content is accurately captured.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including experience, projects, and skills. There are no missing or added elements.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, avoiding the resume-style bullet points. It reads like the person wrote it themselves.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are backed by the resume. There are no made-up facts or invented details.",
+    "score": 6
+  }
+}
