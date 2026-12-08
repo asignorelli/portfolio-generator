@@ -1,0 +1,27 @@
+{
+  "field": "Full-stack web development",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and modern design that is suitable for a full-stack developer. The use of a grid layout and consistent typography makes it visually appealing and easy to read.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's skills and experience effectively. It would make a good impression on a recruiter in this field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections of the resume, including experience, projects, and skills. However, it lacks some details from the resume, such as specific dates and titles for certain roles.",
+    "score": 4
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including experience, projects, and skills. However, it lacks some details from the real portfolio, such as specific dates and titles for certain roles.",
+    "score": 4
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural language throughout, with sentences that flow well and are easy to read. It avoids the resume-style bullet points.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio contains factual information that aligns with the resume. However, it lacks some details from the real portfolio, such as specific dates and titles for certain roles.",
+    "score": 4
+  }
+}

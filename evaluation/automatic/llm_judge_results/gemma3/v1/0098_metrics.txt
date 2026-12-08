@@ -1,0 +1,22 @@
+PAIR: 0098
+RATER: llm-judge (qwen2.5vl:7b)
+
+visual_fit (1-6): 5
+hireability (1-6): 5
+resume_fidelity (1-6): 6
+portfolio_fidelity (1-6): 6
+natural_language (1-6): 5
+factual_accuracy (1-6): 6
+
+NOTES:
+Field: AI Researcher | Computer Scientist
+
+visual_fit: The portfolio looks professional and matches the field of AI research and computer science. The design is clean and the content is well-organized, making it visually appealing.
+hireability: The portfolio would make a strong first impression on a recruiter in this field due to its professional design and clear presentation of the candidate's qualifications.
+resume_fidelity: Every section from the resume is present in the portfolio, including education, academic research experience, industry experience, and skills. The content is accurately captured.
+portfolio_fidelity: The portfolio covers the same content as the real portfolio, including education, academic research experience, industry experience, and skills. There are no missing or added elements.
+natural_language: The portfolio is written in natural, conversational sentences, not resume-style bullet points. It flows well and is easy to read.
+factual_accuracy: The portfolio claims are consistent with the resume. There are no made-up facts or embellishments.
+
+Made-up facts:
+- none found

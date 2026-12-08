@@ -1,0 +1,30 @@
+{
+  "field": "Software Developer",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and modern design, suitable for a software developer. The sections are well-organized and the use of color contrasts makes it visually appealing. The mobile layout is also responsive and readable.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-put-together and showcases the candidate's skills and experience effectively. It would likely make a strong first impression on a recruiter in the field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections from the resume: About, Experience, Projects, Skills, Education, and Contact. It includes the candidate's skills and projects, which are also mentioned in the resume. However, it doesn't include the exact dates and titles from the resume.",
+    "missing_from_resume": [
+      "Education details from the resume"
+    ],
+    "score": 4
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the candidate's skills, projects, and experience. It includes the same projects and skills as the real portfolio, which are also mentioned in the resume.",
+    "score": 5
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural language throughout, with sentences that flow well and are conversational. It avoids the resume-style bullet points and instead uses paragraphs to describe the candidate's skills and projects.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio is factual and accurate, with no made-up facts. All the details mentioned in the portfolio can be traced back to the resume.",
+    "score": 6
+  }
+}

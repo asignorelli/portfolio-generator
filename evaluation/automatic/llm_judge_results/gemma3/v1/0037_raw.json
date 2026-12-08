@@ -1,0 +1,27 @@
+{
+  "field": "Web Developer",
+  "visual_fit": {
+    "notes": "The portfolio looks professional and is well-suited for a web developer. The design is clean and the layout is responsive, making it easy to read on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's experience and skills effectively. It would make a good impression on a recruiter in the field.",
+    "score": 4
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including experience, projects, education, skills, and languages. The portfolio captures the content of the resume accurately.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including experience, projects, education, skills, and languages. There are no missing or added elements.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural, conversational sentences, not resume-style bullet points. It reads like the person wrote it themselves.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are consistent with the resume. There are no made-up facts or invented details.",
+    "score": 6
+  }
+}

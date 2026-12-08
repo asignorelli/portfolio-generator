@@ -1,0 +1,22 @@
+PAIR: 0092
+RATER: llm-judge (qwen2.5vl:7b)
+
+visual_fit (1-6): 5
+hireability (1-6): 5
+resume_fidelity (1-6): 6
+portfolio_fidelity (1-6): 5
+natural_language (1-6): 5
+factual_accuracy (1-6): 6
+
+NOTES:
+Field: Front End Development
+
+visual_fit: The portfolio looks professional and is well-suited for a front-end developer. The design is clean and modern, with a good use of color and spacing. It is visually appealing and easy to read on both desktop and mobile.
+hireability: The portfolio would make a strong first impression on a recruiter in this field. It highlights the candidate's skills and experience in a clear and concise manner, which would likely lead to further interest in the candidate.
+resume_fidelity: Every section from the resume is present in the portfolio, including the summary, skills, projects, experience, and education. The portfolio captures the content of the resume accurately.
+portfolio_fidelity: The portfolio covers the same content as the real portfolio, including the projects and experience. It overlaps in places, but important parts of the real portfolio are there.
+natural_language: The portfolio is written in natural, conversational sentences, not resume-style bullet points. It reads like the person wrote it themselves, with full sentences throughout.
+factual_accuracy: The portfolio claims are consistent with the resume. There are no made-up facts or invented details.
+
+Made-up facts:
+- none found

@@ -1,0 +1,31 @@
+{
+  "field": "Web Developer",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and professional design suitable for a web developer. The layout is simple and easy to navigate, with clear sections and a consistent color scheme. The mobile layout is also well-structured, with text and links not overlapping.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio presents the candidate as a skilled and professional web developer with relevant experience and education. It would make a good impression on a recruiter in this field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections of the resume, including Profile, Experience, Education, Skills, and Contact. It includes the candidate's name, title, and contact information. The main details from the resume are present, but it doesn't include the exact dates of employment or the full list of skills from the resume.",
+    "missing_from_resume": [
+      "Dates of employment",
+      "Full list of skills"
+    ],
+    "score": 4
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including projects and skills. However, it doesn't include the full list of skills from the resume and doesn't mention the dates of employment.",
+    "score": 4
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural language throughout, with sentences that flow well and provide context. It avoids resume-style bullet points and instead uses full sentences to describe the candidate's experience and skills.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio is factual and accurate, with no made-up facts. All claims are backed by the resume, including the candidate's name, title, experience, education, and contact information.",
+    "score": 6
+  }
+}

@@ -1,0 +1,22 @@
+PAIR: 0031
+RATER: llm-judge (qwen2.5vl:7b)
+
+visual_fit (1-6): 5
+hireability (1-6): 4
+resume_fidelity (1-6): 5
+portfolio_fidelity (1-6): 5
+natural_language (1-6): 5
+factual_accuracy (1-6): 6
+
+NOTES:
+Field: Software Engineering
+
+visual_fit: The portfolio looks like a typical software engineer's portfolio with a clean and professional design. It uses a dark header and light content, which is common in the field. The sections are well-organized and the typography is readable.
+hireability: The portfolio would make a good impression on a recruiter in the software engineering field. It highlights relevant experience and projects, which are important for hiring.
+resume_fidelity: The portfolio captures the main sections from the resume: About Me, Experience, Projects, Education, Technical Skills, and Achievements. It includes the same details and highlights the same projects and achievements.
+portfolio_fidelity: The portfolio covers the same content as the real portfolio, including the same projects and achievements. It overlaps with the real portfolio on the main points but misses the details of the projects and achievements.
+natural_language: The portfolio is written in natural sentences, with lists only where they make sense (like a skills list). It reads like the person wrote it themselves.
+factual_accuracy: The portfolio claims that Lakshya Jain is a Computer Science student at IIT Jodhpur, currently pursuing his B.Tech. He had the opportunity to work as a Quant Developer Intern at 26 Miles Capital, where he built an end-to-end quant research platform. He also founded and led the development of libr, a decentralized social network, attracting over 250 landing page visitors and 1,000 user posts. Additionally, he led a team at Inter IIT Tech Meet 14.0, developing an AI-powered image editing app. The portfolio also mentions his education, technical skills, and achievements. All these claims are consistent with the resume.
+
+Made-up facts:
+- none found

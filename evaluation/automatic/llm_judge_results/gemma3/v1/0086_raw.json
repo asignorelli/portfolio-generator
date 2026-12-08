@@ -1,0 +1,27 @@
+{
+  "field": "Full Stack Developer",
+  "visual_fit": {
+    "notes": "The portfolio looks clean and professional, with a consistent design that suits a developer. The use of light gray and white colors is typical for a tech portfolio. The layout is well-organized and easy to read on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's experience and skills effectively. It would make a good impression on a recruiter in the field.",
+    "score": 4
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including experience, education, and skills. The details are accurately reflected.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including projects and experience. The details are consistent with the resume.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, avoiding the resume-style bullet points. It reads like the person wrote it themselves.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are consistent with the resume. There are no made-up facts or exaggerations.",
+    "score": 6
+  }
+}

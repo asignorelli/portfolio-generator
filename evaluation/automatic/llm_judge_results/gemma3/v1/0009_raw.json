@@ -1,0 +1,31 @@
+{
+  "field": "Full Stack Engineering",
+  "visual_fit": {
+    "notes": "The portfolio looks like a typical portfolio for a Full Stack Engineer. It is clean and well-organized, suitable for the field. The design is simple and professional, with a good use of whitespace and readable text. The mobile layout is also responsive and easy to read.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's experience and skills effectively. It would make a good impression on a recruiter in the field, as it showcases the candidate's ability to build scalable applications and their experience with various technologies. The candidate's passion for problem-solving and their strong foundation in programming languages and frameworks are also highlighted.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections and important details from the resume, including experience, projects, education, and technical skills. However, it does not include the exact dates of the projects or the specific titles of the internships. The portfolio also does not mention the awards or the specific skills and tools listed in the resume.",
+    "missing_from_resume": [
+      "awards",
+      "specific skills and tools"
+    ],
+    "score": 4
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the projects, education, and technical skills. However, the portfolio does not include the exact dates of the projects or the specific titles of the internships. The portfolio also does not mention the awards or the specific skills and tools listed in the resume.",
+    "score": 4
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in a conversational style, with full sentences and natural language. However, it does not include the exact dates of the projects or the specific titles of the internships. The portfolio also does not mention the awards or the specific skills and tools listed in the resume.",
+    "score": 4
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio is factual and does not contain any made-up facts. All the information is backed up by the resume. The candidate's experience, projects, education, and technical skills are accurately represented in the portfolio.",
+    "score": 6
+  }
+}

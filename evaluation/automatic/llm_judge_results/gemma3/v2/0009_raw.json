@@ -1,0 +1,32 @@
+{
+  "field": "Full Stack Development",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and modern design with a dark theme, which is suitable for a full-stack developer. The use of animations and responsive design makes it visually appealing on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's skills and experience effectively. It would make a good impression on a recruiter in the field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections from the resume, including About Me, Experience, Projects, Skills, and Certifications. However, it omits the Education section and the Technical Skills list from the resume.",
+    "missing_from_resume": [
+      "Education",
+      "Technical Skills"
+    ],
+    "score": 4
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same main points as the real portfolio, such as the projects and skills, but it does not include the details from the resume, such as the dates and specific achievements.",
+    "score": 4
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, making it easy to read and understand. However, it does not include the conversational style of the resume.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims that the candidate is a Computer Science student at IIIT Jabalpur, specializing in full-stack development. This is accurate according to the resume. However, the portfolio does not include the dates of education or the specific skills and tools mentioned in the resume.",
+    "made_up_facts": [],
+    "score": 4
+  }
+}

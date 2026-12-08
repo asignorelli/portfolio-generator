@@ -1,0 +1,29 @@
+{
+  "field": "AgriTech and IT",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and professional design that is suitable for someone in the AgriTech and IT field. The use of blue and white colors is consistent with the field's branding. The layout is well-organized and easy to read on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio would make a strong first impression on a recruiter in the AgriTech and IT field. It clearly showcases the candidate's skills and experience in developing AgriTech solutions and working with various technologies.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including the candidate's background, professional experience, education, and skills. The portfolio captures the content of the resume accurately.",
+    "missing_from_resume": [],
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the candidate's professional experience, education, and skills. The portfolio overlaps with the real portfolio on the main points and does not miss any important details.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural, conversational sentences throughout, making it easy to read and understand. The language is consistent with the resume and does not include resume-style bullet points.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are backed up by the resume. There are no made-up facts or invented details. The portfolio accurately reflects the candidate's experience and skills as stated in the resume.",
+    "made_up_facts": [],
+    "score": 6
+  }
+}

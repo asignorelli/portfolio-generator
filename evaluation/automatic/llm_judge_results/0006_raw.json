@@ -1,0 +1,32 @@
+{
+  "field": "Software Engineering",
+  "visual_fit": {
+    "notes": "The portfolio has a modern and professional design with a dark theme and a clean layout. It uses a monospace font for the code snippets, which is appropriate for a software engineer. The design is consistent across desktop and mobile widths.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and clearly communicates the candidate's experience and skills. It would make a good impression on a recruiter in the field.",
+    "score": 4
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections of the resume, including experience, skills, and education. However, it omits the candidate's contact information and LinkedIn link, which are typically included in a portfolio.",
+    "missing_from_resume": [
+      "Contact information",
+      "LinkedIn link"
+    ],
+    "score": 4
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including experience, skills, and education. It overlaps in places, but important parts of the real portfolio are there.",
+    "score": 5
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, with a mix of paragraphs and lists. It reads like a personal website rather than a resume.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims that Akira Yoshiro is a Senior Full-Stack Engineer with 6+ years of experience. The resume also states this. The portfolio does not contain any made-up facts.",
+    "made_up_facts": [],
+    "score": 6
+  }
+}

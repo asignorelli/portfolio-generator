@@ -1,0 +1,27 @@
+{
+  "field": "Full-Stack Developer | AI Enthusiast",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and modern design that is suitable for a full-stack developer and AI enthusiast. The use of dark mode and light text on a dark background is visually appealing and easy on the eyes. The layout is well-organized and the sections are clearly defined.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's experience and projects. It would make a good impression on a recruiter in this field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections from the resume: About Me, Experience, Projects, Skills, and Education. It includes the candidate's name, title, and contact information. The content is accurate and matches the resume.",
+    "score": 5
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the candidate's experience, projects, and skills. It overlaps in places, but important parts of the real portfolio are there.",
+    "score": 5
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural, conversational sentences, not resume-style bullet points. It reads like the person wrote it themselves.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are backed up by the resume. There are no made-up facts or embellishments.",
+    "score": 6
+  }
+}

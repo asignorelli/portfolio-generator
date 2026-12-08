@@ -1,0 +1,27 @@
+{
+  "field": "AI Researcher | Computer Scientist",
+  "visual_fit": {
+    "notes": "The portfolio looks professional and matches the field of AI research and computer science. The design is clean and the content is well-organized, making it visually appealing.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio would make a strong first impression on a recruiter in this field due to its professional design and clear presentation of the candidate's qualifications.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including education, academic research experience, industry experience, and skills. The content is accurately captured.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including education, academic research experience, industry experience, and skills. There are no missing or added elements.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural, conversational sentences, not resume-style bullet points. It flows well and is easy to read.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are consistent with the resume. There are no made-up facts or embellishments.",
+    "score": 6
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "field": "Software Developer",
+  "visual_fit": {
+    "notes": "The portfolio looks clean and professional, with a good use of whitespace and a consistent layout. The color scheme and typography are suitable for a software developer.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's experience and skills effectively. It would make a good impression on a recruiter in the field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including work experience, projects, education, and technical skills. The portfolio also includes a section for certifications.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including work experience, projects, education, and technical skills. The projects and work experience sections are detailed and match the real portfolio.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, with a conversational tone. It avoids resume-style bullet points and instead uses full sentences to describe the candidate's experience and projects.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio contains no made-up facts. All claims are backed by the resume, including dates, companies, projects, and skills.",
+    "score": 6
+  }
+}

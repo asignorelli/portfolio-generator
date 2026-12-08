@@ -1,0 +1,22 @@
+PAIR: 0068
+RATER: llm-judge (qwen2.5vl:7b)
+
+visual_fit (1-6): 5
+hireability (1-6): 5
+resume_fidelity (1-6): 6
+portfolio_fidelity (1-6): 6
+natural_language (1-6): 5
+factual_accuracy (1-6): 6
+
+NOTES:
+Field: Software Engineering
+
+visual_fit: The portfolio looks clean and professional, with a consistent design that suits a software engineer. The layout is well-organized and easy to read on both desktop and mobile.
+hireability: The portfolio would make a good impression on a recruiter in the field, highlighting the candidate's experience and skills effectively.
+resume_fidelity: Every section from the resume is present in the portfolio, including experience, projects, education, skills, and certifications.
+portfolio_fidelity: The portfolio covers the same content as the real portfolio, including experience, projects, education, skills, and certifications.
+natural_language: The portfolio is written in natural, conversational sentences, not resume-style bullet points.
+factual_accuracy: Everything in the portfolio can be traced back to the resume, with no made-up facts.
+
+Made-up facts:
+- none found

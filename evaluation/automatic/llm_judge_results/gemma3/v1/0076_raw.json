@@ -1,0 +1,27 @@
+{
+  "field": "Full-Stack Engineering",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and professional design with a consistent color scheme and layout. The typography and spacing are well-organized, making it visually appealing and easy to read.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's skills and experience effectively. It would make a good impression on a recruiter in the field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections of the resume, including About Me, Skills, Experience, Products & Projects, Certifications & Training, and Education. It includes the candidate's name, contact information, and a brief description of their work.",
+    "score": 5
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the candidate's projects, skills, and education. It overlaps with the real portfolio on the main points but misses some details from the resume.",
+    "score": 4
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural sentences, not resume-style bullet points. It reads like the person wrote it themselves, making it more conversational and engaging.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio is factual and accurate, with no made-up facts. All the information is backed up by the resume.",
+    "score": 6
+  }
+}

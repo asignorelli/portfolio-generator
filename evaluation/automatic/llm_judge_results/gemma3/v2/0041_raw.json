@@ -1,0 +1,27 @@
+{
+  "field": "AI Evaluation & Benchmarking",
+  "visual_fit": {
+    "notes": "The portfolio looks professional and is well-suited for someone in AI evaluation and benchmarking. The design is clean and the layout is easy to navigate on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio would make a strong first impression on a recruiter in this field. It highlights relevant experience and skills, making it appealing for hiring.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including experience, projects, education, and skills. The content is accurately captured.",
+    "score": 5
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including experience, projects, and skills. It overlaps in places but does not miss important parts.",
+    "score": 5
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural, conversational sentences, not resume-style bullet points. It reads smoothly and is easy to understand.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are consistent with the resume. There are no made-up facts or invented details.",
+    "score": 5
+  }
+}

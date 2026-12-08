@@ -1,0 +1,27 @@
+{
+  "field": "Product Engineering",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and professional design, suitable for a Product Engineer. The layout is well-organized and the use of blue accents matches the resume's branding.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's experience and skills effectively. It would make a good impression on a recruiter in the field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including experience, projects, education, and skills. The portfolio captures the content of the resume accurately.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including projects and skills. It overlaps with the real portfolio on the main points but misses some details from the resume.",
+    "score": 4
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, with some sections formatted as lists where they make sense, such as the skills section.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are consistent with the resume. There are no made-up facts or exaggerations found in the generated content.",
+    "score": 6
+  }
+}

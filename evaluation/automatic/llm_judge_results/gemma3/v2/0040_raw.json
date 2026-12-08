@@ -1,0 +1,27 @@
+{
+  "field": "Front-End Development",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and professional design that is suitable for a front-end developer. The use of dark and light colors creates a modern look. The layout is well-organized and easy to navigate on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio presents the candidate as a skilled front-end developer with experience in modern web technologies. It would likely make a good impression on a recruiter in this field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections of the resume, including About Me, Experience, Skills, Education, and Contact. It includes the candidate's name, title, and key details from the resume.",
+    "score": 5
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including experience, skills, and projects. It overlaps with the real portfolio on the main points but misses some details from the resume.",
+    "score": 4
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, with a conversational tone. It reads like the person wrote it themselves.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are consistent with the resume. There are no made-up facts or invented details.",
+    "score": 6
+  }
+}

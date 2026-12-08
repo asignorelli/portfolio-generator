@@ -1,0 +1,27 @@
+{
+  "field": "Full-Stack Developer",
+  "visual_fit": {
+    "notes": "The portfolio has a clean and modern design with a dark theme, which is suitable for a Full-Stack Developer. The typography and layout are well-organized, making it visually appealing.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is professional and highlights the candidate's skills and experience, which would make a strong first impression on a recruiter in the field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio, including About Me, Skills, Experience, Projects, and Education. The details are accurately reflected.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the projects and experience details. The structure and content are consistent.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural sentences throughout, avoiding resume-style bullet points. The language is conversational and easy to read.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are consistent with the resume. There are no made-up facts or embellishments found in the generated content.",
+    "score": 6
+  }
+}

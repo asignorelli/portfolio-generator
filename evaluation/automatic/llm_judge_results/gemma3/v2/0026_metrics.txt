@@ -1,0 +1,22 @@
+PAIR: 0026
+RATER: llm-judge (qwen2.5vl:7b)
+
+visual_fit (1-6): 5
+hireability (1-6): 5
+resume_fidelity (1-6): 6
+portfolio_fidelity (1-6): 6
+natural_language (1-6): 5
+factual_accuracy (1-6): 6
+
+NOTES:
+Field: Full Stack Software Engineer | AI Specialist
+
+visual_fit: The portfolio looks clean and professional, with a clear layout and appropriate use of colors and fonts. It is well-suited for a software engineer, especially one specializing in AI. The mobile version is also well-organized and easy to read.
+hireability: The portfolio presents Raphael Giraud as a strong candidate with relevant skills and experience in AI and full-stack development. It would make a good impression on a recruiter in this field.
+resume_fidelity: Every section from the resume is present in the portfolio: About Me, Skills, Projects, and Experience. The details match the resume.
+portfolio_fidelity: The portfolio covers the same content as the real portfolio, including projects and experience. The details are consistent with the resume.
+natural_language: The portfolio uses natural sentences throughout, with a conversational tone. It avoids resume-style bullet points and instead uses paragraphs to describe skills and projects.
+factual_accuracy: The portfolio contains no made-up facts. All claims are backed by the resume.
+
+Made-up facts:
+- none found

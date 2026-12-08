@@ -1,0 +1,37 @@
+{
+  "field": "DevOps",
+  "visual_fit": {
+    "notes": "The portfolio looks clean and professional, with a consistent design that is suitable for a DevOps engineer. The use of blue and white colors is typical for tech-related portfolios. The layout is well-organized and easy to read on both desktop and mobile.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's experience and achievements in a clear and concise manner. It would likely make a good impression on a recruiter in the DevOps field.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections of the resume, including About Me, Experience & Achievements, Projects, Skills, and Education. It includes the candidate's name, title, and contact information. However, it does not include the specific details of the projects and achievements as mentioned in the resume.",
+    "missing_from_resume": [
+      "Software Engineering Intern at Kridtech",
+      "AI & Machine Learning Intern at Artsy Technologies Pvt Ltd",
+      "1st Place in an Intelligent System Hackathon",
+      "Fortis-CI project details",
+      "Fortis Ecosystem project details",
+      "Fortis-Tools project details",
+      "MY(suru) BUS project details",
+      "Portfolio Infrastructure project details"
+    ],
+    "score": 4
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including the candidate's name, title, experience, projects, skills, and education. However, it does not include the specific details of the projects and achievements as mentioned in the real portfolio.",
+    "score": 4
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural language throughout, with sentences that flow well and are easy to read. It avoids the resume-style bullet points and instead uses paragraphs to describe the candidate's experience and achievements.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio is factual and accurate, with no made-up facts. All the information provided is consistent with the resume and real portfolio.",
+    "score": 6
+  }
+}

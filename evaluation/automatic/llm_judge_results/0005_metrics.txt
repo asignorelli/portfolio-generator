@@ -1,0 +1,26 @@
+PAIR: 0005
+RATER: llm-judge (qwen2.5vl:7b)
+
+visual_fit (1-6): 5
+hireability (1-6): 5
+resume_fidelity (1-6): 4
+portfolio_fidelity (1-6): 5
+natural_language (1-6): 5
+factual_accuracy (1-6): 6
+
+NOTES:
+Field: Full-Stack Engineer
+
+visual_fit: The portfolio has a modern and professional design, with a dark theme and a gradient background. The sections are well-organized and the typography is clean. The layout is responsive and works well on both desktop and mobile.
+hireability: The portfolio presents Akash Sharma as a Full-Stack Engineer with significant experience in building production-grade web and mobile products. It highlights his skills and projects, making a strong impression on a recruiter in this field.
+resume_fidelity: The portfolio captures the main sections from the resume, including experience, projects, education, and skills. However, it omits some details like specific dates and exact numbers of projects and clients.
+portfolio_fidelity: The portfolio covers the same content as the real portfolio, including experience, projects, and skills. It overlaps in places, but important parts of the real portfolio are there.
+natural_language: The portfolio uses conversational sentences throughout, with a mix of bullet points and full sentences. It reads well and is not resume-style.
+factual_accuracy: The portfolio claims to be a representation of Akash Sharma's work and experience. It does not contain any made-up facts or embellishments.
+
+Made-up facts:
+- none found
+
+Missing from resume:
+- specific dates
+- exact numbers of projects and clients

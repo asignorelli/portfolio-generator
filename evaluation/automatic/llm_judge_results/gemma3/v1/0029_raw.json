@@ -1,0 +1,27 @@
+{
+  "field": "Computer Science",
+  "visual_fit": {
+    "notes": "The portfolio looks clean and professional, suitable for a computer science student. The design is simple and easy to read, with a good use of white space and a consistent layout. The color scheme is neutral and professional.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-structured and highlights the candidate's skills and projects. It would make a good impression on a recruiter in the field, especially with the inclusion of real projects and a clear summary of the candidate's experience.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "Every section from the resume is present in the portfolio: About Me, Experience, Projects, Education, Skills, Achievements & Certifications, and Extracurriculars & Coursework. The content is accurately reflected.",
+    "score": 6
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including projects, skills, and achievements. The projects are described in detail, and the skills and education sections are consistent with the resume.",
+    "score": 6
+  },
+  "natural_language": {
+    "notes": "The portfolio is written in natural, conversational sentences, not resume-style bullet points. The language is clear and engaging, making it easy to read and understand.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio claims are consistent with the resume. There are no made-up facts or invented details. The information is accurate and backed by the resume.",
+    "score": 6
+  }
+}

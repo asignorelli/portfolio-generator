@@ -1,0 +1,34 @@
+{
+  "field": "Software Engineering",
+  "visual_fit": {
+    "notes": "The portfolio has a modern and professional design with a dark theme and a clean layout. The use of a sonar-like graphic adds a tech-savvy touch, which is suitable for a software engineer. The typography and color scheme are consistent and visually appealing.",
+    "score": 5
+  },
+  "hireability": {
+    "notes": "The portfolio is well-organized and clearly presents the candidate's experience, projects, and skills. It would make a good impression on a recruiter in the field, as it showcases the candidate's technical abilities and achievements.",
+    "score": 5
+  },
+  "resume_fidelity": {
+    "notes": "The portfolio captures the main sections of the resume, including experience, projects, education, and skills. However, it does not include the exact dates of employment or the full details of the projects and awards mentioned in the resume.",
+    "missing_from_resume": [
+      "Education",
+      "Skills",
+      "Projects",
+      "Awards"
+    ],
+    "score": 4
+  },
+  "portfolio_fidelity": {
+    "notes": "The portfolio covers the same content as the real portfolio, including experience, projects, and skills. However, it does not include the full details of the projects and awards mentioned in the resume.",
+    "score": 4
+  },
+  "natural_language": {
+    "notes": "The portfolio uses natural language throughout, with sentences that flow well and provide context for the candidate's experience and projects. It avoids the resume-style bullet points and instead uses full sentences.",
+    "score": 5
+  },
+  "factual_accuracy": {
+    "notes": "The portfolio contains factual information that aligns with the resume. However, it does not include the exact dates of employment or the full details of the projects and awards mentioned in the resume.",
+    "made_up_facts": [],
+    "score": 4
+  }
+}

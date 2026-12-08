@@ -1,0 +1,22 @@
+PAIR: 0076
+RATER: llm-judge (qwen2.5vl:7b)
+
+visual_fit (1-6): 5
+hireability (1-6): 5
+resume_fidelity (1-6): 6
+portfolio_fidelity (1-6): 6
+natural_language (1-6): 6
+factual_accuracy (1-6): 6
+
+NOTES:
+Field: Full-Stack Developer
+
+visual_fit: The portfolio looks clean and professional, with a simple and modern design. The use of a dark header and light content makes it visually appealing. The layout is consistent across desktop and mobile widths, ensuring readability.
+hireability: The portfolio is well-structured and highlights the candidate's skills and experience effectively. It would make a good impression on a recruiter in the field, especially with the inclusion of specific projects and technical details.
+resume_fidelity: Every section from the resume is present in the portfolio: profile, skills, experience, projects, and education. The content is accurately captured.
+portfolio_fidelity: The portfolio covers the same content as the real portfolio, including projects and experience. The details are consistent with the resume.
+natural_language: The portfolio uses natural language throughout, with sentences that flow well and provide context. There are no resume-style bullet points.
+factual_accuracy: The portfolio contains no made-up facts. All claims are backed by the resume.
+
+Made-up facts:
+- none found
